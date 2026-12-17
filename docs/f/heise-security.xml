@@ -4,7 +4,15 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 12:13:21 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 14:47:27 +0000</lastBuildDate>
+<item>
+<title>PHP-Updates stopfen kritische Lücken – für untypische Installationen</title>
+<link>https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html</link>
+<guid isPermaLink="false">6a0d9eb619</guid>
+<pubDate>Thu, 17 Dec 2026 14:30:00 +0000</pubDate>
+<description><![CDATA[Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/4/4/3/shutterstock_1024804060-d7176dcc5753897b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>TeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien</title>
 <link>https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html</link>
