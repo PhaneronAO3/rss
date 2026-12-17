@@ -1,0 +1,20 @@
+[
+  {"slug": "pcgamer", "title": "PC Gamer", "category": "Games", "url": "https://www.pcgamer.com/rss/"},
+  {"slug": "computerbase", "title": "ComputerBase", "category": "Hard / Software", "url": "https://www.computerbase.de/rss/news.xml", "fullText": false},
+  {"slug": "deskmodder", "title": "Deskmodder.de", "category": "Hard / Software", "url": "https://www.deskmodder.de/blog/feed/"},
+  {"slug": "hardwareluxx", "title": "Hardwareluxx", "category": "Hard / Software", "url": "https://www.hardwareluxx.de/hwl.feed"},
+  {"slug": "techpowerup-news", "title": "TechPowerUp News", "category": "Hard / Software", "url": "https://www.techpowerup.com/rss/news"},
+  {"slug": "techpowerup-reviews", "title": "TechPowerUp Reviews", "category": "Hard / Software", "url": "https://www.techpowerup.com/rss/reviews"},
+  {"slug": "windowslatest", "title": "Windows Latest", "category": "Hard / Software", "url": "https://www.windowslatest.com/feed/"},
+  {"slug": "ghacks", "title": "gHacks", "category": "Hard / Software", "url": "https://www.ghacks.net/feed/"},
+  {"slug": "heise", "title": "heise online News", "category": "Hard / Software", "url": "https://www.heise.de/rss/heise.rdf"},
+  {"slug": "heise-security", "title": "heise security News", "category": "Hard / Software", "url": "https://www.heise.de/security/feed.xml"},
+  {"slug": "igorslab", "title": "igor'sLAB", "category": "Hard / Software", "url": "https://www.igorslab.de/feed/"},
+  {"slug": "all-geo", "title": "All-geo", "category": "Wissenschaft", "url": "https://all-geo.org/feed.php"},
+  {"slug": "skyandtelescope", "title": "Sky & Telescope", "category": "Wissenschaft", "url": "https://skyandtelescope.org/astronomy-news/feed/"},
+  {"slug": "eos", "title": "Eos", "category": "Wissenschaft", "url": "https://eos.org/feed"},
+  {"slug": "geolog", "title": "GeoLog", "category": "Wissenschaft", "url": "https://blogs.egu.eu/geolog/feed/"},
+  {"slug": "sciencedaily", "title": "ScienceDaily", "category": "Wissenschaft", "url": "https://rss.sciencedaily.com/all.xml"},
+  {"slug": "nasa-iotd", "title": "NASA Image of the Day", "category": "Wissenschaft", "url": "https://www.nasa.gov/feeds/iotd-feed/"},
+  {"slug": "universetoday", "title": "Universe Today", "category": "Wissenschaft", "url": "https://www.universetoday.com/rss.xml"}
+]
