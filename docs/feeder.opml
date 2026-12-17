@@ -22,12 +22,8 @@
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Sky &amp; Telescope" text="Sky &amp; Telescope" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/skyandtelescope.xml"/>
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Eos" text="Eos" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/eos.xml"/>
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="GeoLog" text="GeoLog" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/geolog.xml"/>
-<outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="ScienceDaily" text="ScienceDaily" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/sciencedaily.xml"/>
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="NASA Image of the Day" text="NASA Image of the Day" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/nasa-iotd.xml"/>
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Universe Today" text="Universe Today" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/universetoday.xml"/>
-</outline>
-<outline title="Filter-Kontrolle" text="Filter-Kontrolle">
-<outline feeder:notify="false" feeder:fullTextByDefault="false" title="Aussortiert (Kontrolle)" text="Aussortiert (Kontrolle)" type="rss" xmlUrl="https://phaneronao3.github.io/rss/aussortiert.xml"/>
 </outline>
 </body>
 </opml>

@@ -14,7 +14,6 @@
   {"slug": "skyandtelescope", "title": "Sky & Telescope", "category": "Wissenschaft", "url": "https://skyandtelescope.org/astronomy-news/feed/"},
   {"slug": "eos", "title": "Eos", "category": "Wissenschaft", "url": "https://eos.org/feed"},
   {"slug": "geolog", "title": "GeoLog", "category": "Wissenschaft", "url": "https://blogs.egu.eu/geolog/feed/"},
-  {"slug": "sciencedaily", "title": "ScienceDaily", "category": "Wissenschaft", "url": "https://rss.sciencedaily.com/all.xml"},
   {"slug": "nasa-iotd", "title": "NASA Image of the Day", "category": "Wissenschaft", "url": "https://www.nasa.gov/feeds/iotd-feed/"},
   {"slug": "universetoday", "title": "Universe Today", "category": "Wissenschaft", "url": "https://www.universetoday.com/rss.xml"}
 ]

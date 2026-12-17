@@ -35,7 +35,7 @@ Wissenschaft ab.
 
 ## Im Zweifel
 
-Aussortieren. Aussortierte Artikel bleiben im Kontroll-Feed sichtbar, ein
+Aussortieren. Aussortierte Artikel bleiben auf einer Kontrollseite sichtbar, ein
 Fehlgriff dort ist harmloser als eine belastende Meldung im Hauptfeed.
 
 ## Beispiele vom Leser

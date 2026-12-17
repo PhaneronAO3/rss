@@ -81,8 +81,18 @@ def main():
         if e["decision"] == "drop" and e["seen"] >= dcut:
             dropped.append({**e, "img": "", "title": f"[{names.get(e['feed'], e['feed'])}] {e['title']}",
                             "html": f"<p><b>Aussortiert:</b> {escape(e['reason'])}</p>"})
+    # The dropped articles are deliberately not a feed: a reader app would mix
+    # them into its overview. They are only listed on a page opened on purpose.
+    rows_html = "".join(
+        f'<li><a href="{escape(e["link"], {chr(34): "&quot;"})}">{escape(e["title"])}</a>'
+        f' <small>({escape(e["reason"])})</small></li>' for e in dropped[:400])
+    (DOCS / "aussortiert.html").write_text(
+        '<!DOCTYPE html><html lang="de"><meta charset="utf-8"><meta name="robots" content="noindex">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        "<title>Aussortierte Artikel</title><body style=\"font-family:sans-serif;max-width:45em;margin:2em auto;padding:0 1em\">"
+        f"<h1>Aussortierte Artikel</h1><p>Letzte {DROPPED_DAYS} Tage, mit Grund.</p><ul>{rows_html}</ul></body></html>\n")
     (DOCS / "aussortiert.xml").write_text(
-        rss("Aussortiert (Kontrolle)", BASE, "Vom Filter aussortierte Artikel der letzten Tage", dropped[:400]))
+        rss("Aussortiert (eingestellt)", BASE, "Dieser Feed wird nicht mehr befüllt", []))
 
     cats = {}
     for f in feeds:
@@ -98,10 +108,7 @@ def main():
                      f"title={quoteattr(f['title'])} text={quoteattr(f['title'])} type=\"rss\" "
                      f"xmlUrl=\"{BASE}/f/{f['slug']}.xml\"/>")
         o.append("</outline>")
-    o.append('<outline title="Filter-Kontrolle" text="Filter-Kontrolle">')
-    o.append('<outline feeder:notify="false" feeder:fullTextByDefault="false" title="Aussortiert (Kontrolle)" '
-             f'text="Aussortiert (Kontrolle)" type="rss" xmlUrl="{BASE}/aussortiert.xml"/>')
-    o += ["</outline>", "</body>", "</opml>", ""]
+    o += ["</body>", "</opml>", ""]
     (DOCS / "feeder.opml").write_text("\n".join(o))
 
     stamp = now.strftime("%Y-%m-%d %H:%M UTC")
@@ -112,7 +119,7 @@ def main():
         '<!DOCTYPE html><html lang="de"><meta charset="utf-8"><meta name="robots" content="noindex">'
         "<title>Gefilterte Feeds</title><body style=\"font-family:sans-serif;max-width:40em;margin:2em auto\">"
         f"<h1>Gefilterte Feeds</h1><p>Stand: {stamp}. Behalten: {n_keep}, aussortiert: {n_drop}.</p>"
-        '<p><a href="feeder.opml">OPML für Feeder</a> · <a href="aussortiert.xml">Aussortiert (Kontrolle)</a></p>'
+        '<p><a href="feeder.opml">OPML für Feeder</a> · <a href="aussortiert.html">Aussortierte Artikel</a></p>'
         f"<ul>{lis}</ul></body></html>\n")
     print(f"built {len(feeds)} feeds, kept {n_keep}, dropped {n_drop}")
 
