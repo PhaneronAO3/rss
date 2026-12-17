@@ -4,6 +4,657 @@
 <title>Hardwareluxx</title>
 <link>https://www.hardwareluxx.de/hwl.feed</link>
 <description>Hardwareluxx (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 10:42:58 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:45:37 +0000</lastBuildDate>
+<item>
+<title>GPT-6.3 Astra: DesignArena lässt die KI Smartphone-Codes erraten</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71345-gpt-6-3-astra-designarena-laesst-die-ki-smartphone-codes-erraten.html</link>
+<guid isPermaLink="false">9fe0e33ff3</guid>
+<pubDate>Thu, 17 Dec 2026 10:33:38 +0000</pubDate>
+<description><![CDATA[Auch wenn beim Entsperren eines Smartphones der Blick für Dritte auf das Display versperrt sein mag, so können die Bewegungen des Daumens trotzdem Hinweise auf den eingegebenen Code geben.]]></description>
+</item>
+<item>
+<title>Montech King 95 3D PRO im Test: Sieben RGB-Lüfter und drei Glasscheiben auf einen Streich</title>
+<link>https://www.hardwareluxx.de/index.php/artikel/hardware/gehaeuse/71296-montech-king-95-3d-pro-im-test-sieben-rgb-luefter-und-drei-glasscheiben-auf-einen-streich.html</link>
+<guid isPermaLink="false">71cd41d20c</guid>
+<pubDate>Thu, 17 Dec 2026 10:31:29 +0000</pubDate>
+<description><![CDATA[Zum zehnjährigen Firmenjubiläum hat Montech mit dem King 95 3D PRO ein besonders üppig ausgestattetes Showgehäuse entwickelt.]]></description>
+</item>
+<item>
+<title>Core Ultra 4 BFC: Rendering soll Details des Chipaufbaus mit riesigem Cache und CPU-Clustern zeigen</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71344-core-ultra-4-bfc-rendering-soll-details-des-chipaufbaus-mit-riesigem-cache-und-cpu-clustern.html</link>
+<guid isPermaLink="false">611e9d5fdf</guid>
+<pubDate>Thu, 17 Dec 2026 10:09:50 +0000</pubDate>
+<description><![CDATA[Ein einfaches Profilbild des für Intel-Leaks bekannten X-Nutzers Jaykihn offenbart den vermeintlichen Aufbau der Core-Ultra-4-Prozessoren von Intel.]]></description>
+</item>
+<item>
+<title>Diebstahl in Kalifornien: NVIDIA-Chips im Wert von über 200 Millionen US-Dollar sichergestellt</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71342-diebstahl-in-kalifornien-nvidia-chips-im-wert-von-ueber-200-millionen-us-dollar-sichergestellt.html</link>
+<guid isPermaLink="false">c383565870</guid>
+<pubDate>Thu, 17 Dec 2026 10:05:54 +0000</pubDate>
+<description><![CDATA[Der Polizei im Süden Kaliforniens ist es gelungen, gestohlene NVIDIA-Chips mit einem geschätzten Verkaufswert von mehr als 200 Millionen US-Dollar sicherzustellen.]]></description>
+</item>
+<item>
+<title>Externe Radeon-Grafikkarte: ASUS bringt das XG Core mit Radeon RX 9060 XT LP in den Handel</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71343-externe-radeon-grafikkarte-asus-bringt-das-xg-core-mit-radeon-rx-9060-xt-lp-in-den-handel.html</link>
+<guid isPermaLink="false">e591836431</guid>
+<pubDate>Thu, 17 Dec 2026 10:01:30 +0000</pubDate>
+<description><![CDATA[Bereits auf der Gamescom 2026 konnten wir einen ersten Blick auf das ASUS XG Core werfen.]]></description>
+</item>
+<item>
+<title>Abwärme von GPUs nutzen: Zwei GeForce RTX 4090 sorgen für warmes Wasser</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71341-abwaerme-von-gpus-nutzen-zwei-geforce-rtx-4090-sorgen-fuer-warmes-wasser.html</link>
+<guid isPermaLink="false">323bb027e3</guid>
+<pubDate>Thu, 17 Dec 2026 09:50:18 +0000</pubDate>
+<description><![CDATA[Nachdem das US-amerikanische Unternehmen Superheat bereits zur CES 2026 einen Warmwasserbereiter mit integriertem Bitcoin-Miner vorgestellt hatte, folgt zur CES 2027 ein ähnliches Konzept für KI-Anwendungen.]]></description>
+</item>
+<item>
+<title>Google zahlt: Konzern verständigt sich mit New York Times auf KI-Lizenzvertrag</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/netzpolitik/71336-google-zahlt-konzern-verstaendigt-sich-mit-new-york-times-auf-ki-lizenzvertrag.html</link>
+<guid isPermaLink="false">1bbafcdd68</guid>
+<pubDate>Thu, 17 Dec 2026 09:41:07 +0000</pubDate>
+<description><![CDATA[Die New York Times hat ihre Zusammenarbeit mit Google um ein mehrjähriges Lizenzabkommen zur Nutzung journalistischer Inhalte durch künstliche Intelligenz erweitert.]]></description>
+</item>
+<item>
+<title>TCOMAS-Lesertest: Testet die ANGL-Wasserkühlung!</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/wasserkuehlung/71303-tcomas-lesertest-testet-die-angl-wasserkuehlung.html</link>
+<guid isPermaLink="false">3b82ca3b3a</guid>
+<pubDate>Thu, 17 Dec 2026 08:23:05 +0000</pubDate>
+<description><![CDATA[In Zusammenarbeit mit TCOMAS suchen wir drei interessierte Hardwareluxx-Leser und Community-Mitglieder, die eine brandaktuelle All-In-One-Wasserkühlung des Herstellers zusammen mit ihrer eigenen Hardware ausführlich auf den Prüfstand stellen und einen umfangreichen Testbericht darüber in unserem Forum veröffentlichen möchten.]]></description>
+</item>
+<item>
+<title>Saudisches Gaming-Imperium nimmt Gestalt an: Electronic Arts und Savvy Games Group fusionieren</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71337-saudisches-gaming-imperium-nimmt-gestalt-an-electronic-arts-und-savvy-games-group-fusionieren.html</link>
+<guid isPermaLink="false">5b50162f58</guid>
+<pubDate>Thu, 17 Dec 2026 08:21:23 +0000</pubDate>
+<description><![CDATA[Knapp vier Monate nach der Übernahme von Electronic Arts (EA) durch ein vom saudischen Staatsfonds Public Investment Fund (PIF) angeführtes Investorenkonsortium steht dem US-amerikanischen Spielepublisher eine weitere Umstrukturierung bevor.]]></description>
+</item>
+<item>
+<title>Mehr als ein prominentes Gesicht: Lady Gaga spricht über ihr Engagement in The Witcher 4</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71338-mehr-als-ein-prominentes-gesicht-lady-gaga-spricht-ueber-ihr-engagement-in-the-witcher-4.html</link>
+<guid isPermaLink="false">c247cda7c5</guid>
+<pubDate>Thu, 17 Dec 2026 07:01:54 +0000</pubDate>
+<description><![CDATA[Im Rahmen der Game Awards 2026 sorgte CD Projekt RED mit der Ankündigung für Aufsehen, dass Lady Gaga eine zentrale Rolle in The Witcher 4 übernehmen wird.]]></description>
+</item>
+<item>
+<title>MacBook Neo: Linux läuft jetzt nativ auf Apples A18 Pro</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/betriebssysteme/71333-macbook-neo-linux-laeuft-jetzt-nativ-auf-apples-a18-pro.html</link>
+<guid isPermaLink="false">de40d110fe</guid>
+<pubDate>Thu, 17 Dec 2026 06:52:34 +0000</pubDate>
+<description><![CDATA[Anders als beispielsweise beim MacBook Air oder gar dem MacBook Pro setzt Apple bei seinem im März vorgestellten MacBook Neo nicht auf seine klassischen M-Chips, sondern auf den aus dem iPhone 16 Pro bekannten A18 Pro.]]></description>
+</item>
+<item>
+<title>Neue Absatzchancen für NVIDIA: USA und China signalisieren Entspannung im Chipkrieg</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71335-neue-absatzchancen-fuer-nvidia-usa-und-china-signalisieren-entspannung-im-chipkrieg.html</link>
+<guid isPermaLink="false">77734b367b</guid>
+<pubDate>Wed, 16 Dec 2026 17:25:33 +0000</pubDate>
+<description><![CDATA[Im Handelskonflikt zwischen den USA und China zeichnet sich eine mögliche Annäherung im Halbleitersektor ab.]]></description>
+</item>
+<item>
+<title>FRITZ!OS 8.55: FRITZ! schließt Sicherheitslücke mit CVSS-Score von 9,8</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/netzwerk/71334-fritz-os-8-55-fritz-schliesst-sicherheitsluecke-mit-cvss-score-von-9-8.html</link>
+<guid isPermaLink="false">f8a32b0e4e</guid>
+<pubDate>Wed, 16 Dec 2026 16:55:46 +0000</pubDate>
+<description><![CDATA[FRITZ! hat mit FRITZ!OS 8.55 ein weiteres Wartungs- und Sicherheitsupdate für seine Netzwerkgeräte veröffentlicht.]]></description>
+</item>
+<item>
+<title>Drohendes Aus für VirtualBox: Entwickler verlassen Oracle, Quellcode-Entwicklung stagniert</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71332-drohendes-aus-fuer-virtualbox-entwickler-verlassen-oracle-quellcode-entwicklung.html</link>
+<guid isPermaLink="false">4e957da4ef</guid>
+<pubDate>Wed, 16 Dec 2026 16:35:23 +0000</pubDate>
+<description><![CDATA[Die Zukunft der quelloffenen Virtualisierungssoftware VirtualBox ist ungewiss.]]></description>
+</item>
+<item>
+<title>Googles KI-Agent malträtiert SSDs: Fehlerhafte Protokollierung verursacht enorme Schreiblast</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71331-googles-ki-agent-maltraetiert-ssds-fehlerhafte-protokollierung-verursacht-enorme.html</link>
+<guid isPermaLink="false">67c81249b8</guid>
+<pubDate>Wed, 16 Dec 2026 16:04:07 +0000</pubDate>
+<description><![CDATA[Googles KI-Entwicklungsumgebung Antigravity hat aufgrund eines Fehlers bei der Protokollierung von Hintergrundprozessen wohl übermäßige Schreibzugriffe auf SSDs verursacht.]]></description>
+</item>
+<item>
+<title>Spieler müssen weiter warten: TrendForce sieht erste Entspannung bei DDR5-Servermodulen</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/arbeitsspeicher/71329-spieler-muessen-weiter-warten-trendforce-sieht-erste-entspannung-bei-ddr5-servermodulen.html</link>
+<guid isPermaLink="false">9469f6bd3a</guid>
+<pubDate>Wed, 16 Dec 2026 15:21:02 +0000</pubDate>
+<description><![CDATA[Gute Nachrichten vom Speichermarkt – zumindest auf den ersten Blick.]]></description>
+</item>
+<item>
+<title>Hoher Jugendschutzstandard: USK verlängert Anerkennung für Xbox-Jugendschutz</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71325-hoher-jugendschutzstandard-usk-verlaengert-anerkennung-fuer-xbox-jugendschutz.html</link>
+<guid isPermaLink="false">bfbfb07b3a</guid>
+<pubDate>Wed, 16 Dec 2026 14:27:47 +0000</pubDate>
+<description><![CDATA[Die Unterhaltungssoftware Selbstkontrolle, besser bekannt als USK, hat das Jugendschutzsystem von Microsofts Xbox-Konsolen erneut geprüft und dessen Anerkennung um weitere drei Jahre verlängert.]]></description>
+</item>
+<item>
+<title>MSI STRIKE 700 Wireless 8K HE im Test: Rapid Trigger trifft 8K Wireless</title>
+<link>https://www.hardwareluxx.de/index.php/artikel/hardware/eingabegeraete/71206-msi-strike-700-wireless-8k-he-rapid-trigger-trifft-8k-wireless.html</link>
+<guid isPermaLink="false">7fd3e2fcd3</guid>
+<pubDate>Wed, 16 Dec 2026 14:08:31 +0000</pubDate>
+<description><![CDATA[Magnetische Tastaturen sind längst kein Nischenprodukt mehr.]]></description>
+</item>
+<item>
+<title>Spielbarer Alien-Horror: They Are Here erscheint im Februar</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71326-spielbarer-alien-horror-they-are-here-erscheint-im-februar.html</link>
+<guid isPermaLink="false">20fd9b97be</guid>
+<pubDate>Wed, 16 Dec 2026 13:37:49 +0000</pubDate>
+<description><![CDATA[In They Are Here: Alien Abduction Horror ist der Name Programm.]]></description>
+</item>
+<item>
+<title>Magnetische Gaming-Tastatur: MSI präsentiert die STRIKE 700 WIRELESS 8K HE</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/eingabegeraete/71327-magnetische-gaming-tastatur-msi-praesentiert-die-strike-700-wireless-8k-he.html</link>
+<guid isPermaLink="false">f604b93a55</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:12 +0000</pubDate>
+<description><![CDATA[MSI hat die STRIKE 700 WIRELESS 8K HE vorgestellt.]]></description>
+</item>
+<item>
+<title>Optimierung auf Testmuster: TV-Hersteller unter Manipulationsverdacht</title>
+<link>https://www.hardwareluxx.de/index.php/news/consumer-electronics/heimkino/71324-optimierung-auf-testmuster-tv-hersteller-unter-manipulationsverdacht.html</link>
+<guid isPermaLink="false">5831d024c6</guid>
+<pubDate>Wed, 16 Dec 2026 12:58:28 +0000</pubDate>
+<description><![CDATA[Standardisierte Testverfahren sollen eine möglichst objektive und reproduzierbare Bewertung von Produkten ermöglichen.]]></description>
+</item>
+<item>
+<title>Zweiter US-Fabrikcampus: TSMC investiert 22,6 Milliarden US-Dollar in Texas</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71323-zweiter-us-fabrikcampus-tsmc-investiert-22-6-milliarden-us-dollar-in-texas.html</link>
+<guid isPermaLink="false">fb6e14af5d</guid>
+<pubDate>Wed, 16 Dec 2026 12:17:15 +0000</pubDate>
+<description><![CDATA[Nach dem Aufbau und der kontinuierlichen Erweiterung seiner Fertigungskapazitäten im US-Bundesstaat Arizona hat TSMC nun offiziell die Errichtung eines zweiten Fabrikcampus in den USA angekündigt.]]></description>
+</item>
+<item>
+<title>Getrennte Netze ohne Fachchinesisch: FRITZ! arbeitet an VLANs für die FRITZ!Box</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/netzwerk/71322-getrennte-netze-ohne-fachchinesisch-fritz-arbeitet-an-vlans-fuer-die-fritz-box.html</link>
+<guid isPermaLink="false">f934969eb5</guid>
+<pubDate>Wed, 16 Dec 2026 11:02:25 +0000</pubDate>
+<description><![CDATA[FRITZ! will der FRITZ!Box offenbar abseits des getrennten Gäste-Netz endlich VLANs beibringen, sodass die Nutzer die Netze feiner segmentieren können.]]></description>
+</item>
+<item>
+<title>ChatGPT als Lautsprecher: Vorstellung verschoben, Produktion für 2027 erwartet</title>
+<link>https://www.hardwareluxx.de/index.php/news/consumer-electronics/gadgets/71321-chatgpt-als-lautsprecher-vorstellung-verschoben-produktion-fuer-2027-erwartet.html</link>
+<guid isPermaLink="false">f11b26df7f</guid>
+<pubDate>Wed, 16 Dec 2026 10:57:12 +0000</pubDate>
+<description><![CDATA[Ein mögliches Smart-Home-Gerät von OpenAI kursiert schon längere Zeit, zuletzt verstummten jedoch die Gerüchte darüber.]]></description>
+</item>
+<item>
+<title>Fernwartung bis ins BIOS: Ubiquiti bringt mit der UniFi Remote KVM eigene KVM-Hardware</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/netzwerk/71320-fernwartung-bis-ins-bios-ubiquiti-bringt-mit-der-unifi-remote-kvm-eigene-kvm-hardware.html</link>
+<guid isPermaLink="false">88c2c0b6b3</guid>
+<pubDate>Wed, 16 Dec 2026 10:39:09 +0000</pubDate>
+<description><![CDATA[Ubiquiti hat gestern mit UniFi Remote eine eigene Fernwartungslösung vorgestellt.]]></description>
+</item>
+<item>
+<title>Teslas Fahrerassistenz: EU-Staaten machen Weg für Zulassung frei</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/auto/71318-teslas-fahrerassistenz-eu-staaten-machen-weg-fuer-zulassung-frei.html</link>
+<guid isPermaLink="false">cf5900c233</guid>
+<pubDate>Wed, 16 Dec 2026 07:06:38 +0000</pubDate>
+<description><![CDATA[Am Dienstag haben die EU-Staaten der Anerkennung einer niederländischen Ausnahmegenehmigung für Teslas Fahrerassistenzsystem "Assisted Driving" zugestimmt.]]></description>
+</item>
+<item>
+<title>Spielwelt in ständiger Bewegung: Atomic Heart - The Cube präsentiert erstes Gameplay</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71317-spielwelt-in-staendiger-bewegung-atomic-heart-the-cube-praesentiert-erstes-gameplay.html</link>
+<guid isPermaLink="false">147fc8ef72</guid>
+<pubDate>Wed, 16 Dec 2026 06:39:28 +0000</pubDate>
+<description><![CDATA[Im Rahmen der Game Awards 2026 hat das Entwicklerstudio Mundfish erstmals Gameplay-Aufnahmen zu Atomic Heart: The Cube veröffentlicht.]]></description>
+</item>
+<item>
+<title>Cyberkriminalität im industriellen Maßstab: Europol geht gegen Ransomware-Gruppe Akira vor</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/netzpolitik/71313-cyberkriminalitaet-im-industriellen-massstab-europol-geht-gegen-ransomware-gruppe-akira-vor.html</link>
+<guid isPermaLink="false">814e96786d</guid>
+<pubDate>Wed, 16 Dec 2026 06:30:49 +0000</pubDate>
+<description><![CDATA[Internationalen Ermittlungsbehörden ist ein umfangreicher Schlag gegen die mutmaßlich von Russland aus operierende Ransomware-Gruppe Akira gelungen.]]></description>
+</item>
+<item>
+<title>Frischzellenkur für WSL: Microsoft modernisiert Container-Verwaltung und Virtualisierung</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71316-frischzellenkur-fuer-wsl-microsoft-modernisiert-container-verwaltung-und-virtualisierung.html</link>
+<guid isPermaLink="false">fd3f09fe02</guid>
+<pubDate>Wed, 16 Dec 2026 06:10:49 +0000</pubDate>
+<description><![CDATA[Microsoft hat mit der Version 3.1.0 des Windows Subsystem for Linux (WSL) eine umfangreiche Aktualisierung seiner Linux-Umgebung für Windows veröffentlicht.]]></description>
+</item>
+<item>
+<title>GitHub Sponsors: Microsoft behielt jahrelang bis zu 100 Prozent einzelner Spenden ein</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/netzpolitik/71315-github-sponsors-microsoft-behielt-jahrelang-bis-zu-100-prozent-einzelner-spenden-ein.html</link>
+<guid isPermaLink="false">ce57634618</guid>
+<pubDate>Wed, 16 Dec 2026 06:04:17 +0000</pubDate>
+<description><![CDATA[Bei GitHubs Finanzierungsplattform GitHub Sponsors hat ein Abrechnungsfehler dazu geführt, dass die Microsoft-Tochter wohl über einen Zeitraum von mehr als zwei Jahren einen Großteil der betroffenen Einmalspenden an Open-Source-Entwickler einbehielt.]]></description>
+</item>
+<item>
+<title>NTT Frankfurt 6: Grundstückskauf für Rechenzentrum mit knapp 500 MW abgeschlossen</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71314-ntt-frankfurt-6-grundstueckskauf-fuer-rechenzentrum-mit-knapp-500-mw-abgeschlossen.html</link>
+<guid isPermaLink="false">1fa247716b</guid>
+<pubDate>Tue, 15 Dec 2026 17:33:30 +0000</pubDate>
+<description><![CDATA[Vor ziemlich genau einem Jahr berichteten wir erstmals über die Pläne des japanischen IT-Dienstleisters NTT DATA, auf dem Gelände einer ehemaligen US-Kaserne im rheinhessischen Nierstein eines der größten Rechenzentren Europas zu errichten.]]></description>
+</item>
+<item>
+<title>Anhaltend hohe Nachfrage: Seagates HDD-Produktion für 2027 bereits weitgehend verkauft</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/festplatten/71312-anhaltend-hohe-nachfrage-seagates-hdd-produktion-fuer-2027-bereits-weitgehend-verkauft.html</link>
+<guid isPermaLink="false">dd472d6cba</guid>
+<pubDate>Tue, 15 Dec 2026 17:33:09 +0000</pubDate>
+<description><![CDATA[Nicht nur bei DRAM und NAND-Flash sorgt der Ausbau der KI-Infrastruktur für eine angespannte Marktsituation.]]></description>
+</item>
+<item>
+<title>BSI warnt vor Sicherheitslücken im VBIOS: AMD veröffentlicht Details zu zahlreichen Schwachstellen</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71311-bsi-warnt-vor-sicherheitsluecken-im-vbios-amd-veroeffentlicht-details-zu-zahlreichen.html</link>
+<guid isPermaLink="false">39c1ffe699</guid>
+<pubDate>Tue, 15 Dec 2026 17:31:22 +0000</pubDate>
+<description><![CDATA[Bereits Anfang Dezember berichteten wir über die von Sapphire bereitgestellten VBIOS-Updates für Grafikkarten der Radeon-RX-7000-Serie.]]></description>
+</item>
+<item>
+<title>KI knackt HDMI-Kopierschutz: 303 Monitormodelle könnten unbrauchbar werden</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/monitore/71306-ki-knackt-hdmi-kopierschutz-303-monitormodelle-koennten-unbrauchbar-werden.html</link>
+<guid isPermaLink="false">565e9d26e8</guid>
+<pubDate>Tue, 15 Dec 2026 17:30:01 +0000</pubDate>
+<description><![CDATA[Mithilfe eines KI-Agenten ist es dem Sicherheitsforscher Xusheng Li gelungen, den über HDMI übertragenen Kopierschutz HDCP 2.x (High-bandwidth Digital Content Protection) auszuhebeln.]]></description>
+</item>
+<item>
+<title>Gigabyte MO27Q54G in China veröffentlicht: WOLED-Monitor mit WQHD, 540 Hz und Dual-Modus</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/monitore/71309-gigabyte-mo27q54g-in-china-veroeffentlicht-woled-monitor-mit-wqhd-540-hz-und-dual-modus.html</link>
+<guid isPermaLink="false">f0b2b4bd17</guid>
+<pubDate>Tue, 15 Dec 2026 13:28:16 +0000</pubDate>
+<description><![CDATA[In China ist seit Kurzem der Gigabyte MO27Q54G erhältlich, ein 26,5 Zoll großer Gaming-Bildschirm mit WOLED-Technologie.]]></description>
+</item>
+<item>
+<title>Nach Cloudflare: Auch Cisco zieht seinen DNS-Dienst aus Belgien zurück</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/browser-und-internet/71310-nach-cloudflare-auch-cisco-zieht-seinen-dns-dienst-aus-belgien-zurueck.html</link>
+<guid isPermaLink="false">4276ebb521</guid>
+<pubDate>Tue, 15 Dec 2026 13:18:42 +0000</pubDate>
+<description><![CDATA[Nach Cloudflare zieht sich auch Cisco mit seinem DNS-Dienst aus Belgien zurück.]]></description>
+</item>
+<item>
+<title>Mehr Luft für die untere Kammer: ESGAMING zeigt das Panorama-Gehäuse ENKIDO NEO</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/gehaeuse/71308-mehr-luft-fuer-die-untere-kammer-esgaming-zeigt-das-panorama-gehaeuse-enkido-neo.html</link>
+<guid isPermaLink="false">5860d2469a</guid>
+<pubDate>Tue, 15 Dec 2026 13:05:57 +0000</pubDate>
+<description><![CDATA[ESGAMING bei uns nicht mehr als unbekannter Hersteller geläufig, denn erst kürzlich hatten wir über das FLOAT M360 und die MeshRing-Lüfter berichtet.]]></description>
+</item>
+<item>
+<title>Elgato-Lesertest: Das sind die Tester des Elgato Wave Go!</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/multimedia/71302-elgato-lesertest-das-sind-die-tester-des-elgato-wave-go.html</link>
+<guid isPermaLink="false">d2ccb9c9f0</guid>
+<pubDate>Tue, 15 Dec 2026 12:25:28 +0000</pubDate>
+<description><![CDATA[Im November riefen wir unsere Leser und Community-Mitglieder auf, sich für unseren neusten Lesertest in Zusammenarbeit mit Elgato zu bewerben.]]></description>
+</item>
+<item>
+<title>KI am Telefon: Telekom startet Assistenten für Übersetzungen und Zusammenfassungen</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71305-ki-am-telefon-telekom-startet-assistenten-fuer-uebersetzungen-und-zusammenfassungen.html</link>
+<guid isPermaLink="false">6687712665</guid>
+<pubDate>Tue, 15 Dec 2026 12:21:48 +0000</pubDate>
+<description><![CDATA[Die Telekom startet heute einen KI-Assistenten für Mobilfunkgespräche.]]></description>
+</item>
+<item>
+<title>Rückkehr der Ampere-Generation: NVIDIA soll GeForce RTX 3070 Ti neu auflegen</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71304-rueckkehr-der-ampere-generation-nvidia-soll-geforce-rtx-3070-ti-neu-auflegen.html</link>
+<guid isPermaLink="false">044d26d55d</guid>
+<pubDate>Tue, 15 Dec 2026 09:49:40 +0000</pubDate>
+<description><![CDATA[Angesichts der anhaltend angespannten Versorgungslage auf dem Grafikkartenmarkt soll NVIDIA nach der GeForce RTX 3060 mit der GeForce RTX 3070 Ti ein weiteres Modell der inzwischen mehr als fünf Jahre alten Ampere-Generation neu auflegen.]]></description>
+</item>
+<item>
+<title>ASUS ProArt PA27USD im Test: Wenn ein Gaming-OLED zum Profi wird</title>
+<link>https://www.hardwareluxx.de/index.php/artikel/hardware/monitore/70828-asus-proart-pa27usd-im-test-wenn-ein-gaming-oled-zum-profi-wird.html</link>
+<guid isPermaLink="false">52a772ab79</guid>
+<pubDate>Tue, 15 Dec 2026 09:36:29 +0000</pubDate>
+<description><![CDATA[Während ASUS mit seinen beliebten ROG-Monitoren vorwiegend Gamer anspricht, richtet sich die ProArt-Reihe an eine ganz andere Zielgruppe: Kreative.]]></description>
+</item>
+<item>
+<title>Weniger Maus und Tastatur: OpenAI Skydive bedient den Mac per Sprache</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71300-weniger-maus-und-tastatur-openai-skydive-bedient-den-mac-per-sprache.html</link>
+<guid isPermaLink="false">b5a1a285f1</guid>
+<pubDate>Tue, 15 Dec 2026 09:24:02 +0000</pubDate>
+<description><![CDATA[In einem überraschenden und sehr kurzfristig angekündigten Livestream hat OpenAI am Montagabend mit Skydive eine Funktion vorgestellt, die einen Mac per Sprachbefehl bedienen kann und die Computersteuerung deutlich beschleunigt.]]></description>
+</item>
+<item>
+<title>Abschied vom Legacy-BIOS: Microsoft macht UEFI zur zwingenden Voraussetzung</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/betriebssysteme/71301-abschied-vom-legacy-bios-microsoft-macht-uefi-zur-zwingenden-voraussetzung.html</link>
+<guid isPermaLink="false">54ea2aa570</guid>
+<pubDate>Tue, 15 Dec 2026 08:29:28 +0000</pubDate>
+<description><![CDATA[Microsoft hat angekündigt, mit den kommenden Versionen von Windows 11 und Windows Server die Unterstützung des klassischen BIOS-Startmodus (Legacy BIOS) vollständig einzustellen.]]></description>
+</item>
+<item>
+<title>Apple veröffentlicht Systemupdates: Safari erhält vertikale Tabs und adaptiven Dunkelmodus</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/betriebssysteme/71298-apple-veroeffentlicht-systemupdates-safari-erhaelt-vertikale-tabs-und-adaptiven.html</link>
+<guid isPermaLink="false">1a98d5d5ae</guid>
+<pubDate>Tue, 15 Dec 2026 07:41:02 +0000</pubDate>
+<description><![CDATA[Seit Montagabend verteilt Apple iOS 27.3, macOS 27.3 und weitere Updates für seine Geräte.]]></description>
+</item>
+<item>
+<title>NAS, VM-Host und KI-Server in einem: QNAP bringt das QAI-16700 mit 16 Einschüben</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/netzwerk/71297-nas-vm-host-und-ki-server-in-einem-qnap-bringt-das-qai-16700-mit-16-einschueben.html</link>
+<guid isPermaLink="false">cac194c77d</guid>
+<pubDate>Tue, 15 Dec 2026 07:13:51 +0000</pubDate>
+<description><![CDATA[QNAP hat laut Pressemitteilung mit dem QAI-16700 ein neues NAS vorgestellt, das deutlich mehr sein will als ein reiner Datenspeicher.]]></description>
+</item>
+<item>
+<title>Erkundungs-Update 10.00: Neuer DLC und mehr für X4 kommen 2027</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71293-erkundungs-update-10-00-neuer-dlc-und-mehr-fuer-x4-kommen-2027.html</link>
+<guid isPermaLink="false">12b3f9e35a</guid>
+<pubDate>Mon, 14 Dec 2026 15:07:32 +0000</pubDate>
+<description><![CDATA[Acht Jahre ist die Veröffentlichung von X4 Foundations mittlerweile her.]]></description>
+</item>
+<item>
+<title>Neue Erweiterung im Januar: Forza Horizon 6 - Racers Paradise</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71292-neue-erweiterung-im-januar-forza-horizon-6-racers-paradise.html</link>
+<guid isPermaLink="false">421f0675ed</guid>
+<pubDate>Mon, 14 Dec 2026 14:26:04 +0000</pubDate>
+<description><![CDATA[Im Rahmen der Vergabe der diesjährigen Game Awards wurden nicht nur die besten Spiele des Jahres prämiert.]]></description>
+</item>
+<item>
+<title>Asymmetrisch &amp; ergonomisch: Endgame Gear zeigt EL1 Gaming Mouse</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/eingabegeraete/71294-asymmetrisch-ergonomisch-endgame-gears-zeigt-el1-gaming-mouse.html</link>
+<guid isPermaLink="false">45f9efd17f</guid>
+<pubDate>Mon, 14 Dec 2026 13:56:57 +0000</pubDate>
+<description><![CDATA[Mit der EL1 hat Endgame Gear seine erste asymmetrische und ergonomisch geformte Gaming-Maus vorgestellt.]]></description>
+</item>
+<item>
+<title>High-NA EUV: Samsung, imec und ASML demonstrieren gekrümmte Metallstrukturen mit 18 nm Pitch</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71295-high-na-euv-samsung-imec-und-asml-demonstrieren-gekruemmte-metallstrukturen-mit-18-nm-pitch.html</link>
+<guid isPermaLink="false">ea5f015036</guid>
+<pubDate>Mon, 14 Dec 2026 13:44:05 +0000</pubDate>
+<description><![CDATA[Auf dem International Electron Devices Meeting (IEDM) 2026 präsentieren Samsung, das belgische Halbleiterforschungsinstitut imec und der niederländische Lithografieanlagenhersteller ASML die Ergebnisse ihrer gemeinsamen Forschungsarbeit.]]></description>
+</item>
+<item>
+<title>Anno 117: Drei neue DLCs für 2027 angekündigt, erster bringt Kanalisation</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71291-anno-117-drei-neue-dlcs-fuer-2027-angekuendigt-erster-bringt-kanalisation.html</link>
+<guid isPermaLink="false">d1193d3348</guid>
+<pubDate>Mon, 14 Dec 2026 13:04:16 +0000</pubDate>
+<description><![CDATA[Nachdem es zuletzt um die Zukunft des Aufbauspiels sehr ruhig wurde, setzt Ubisoft die Erweiterungen für Anno 117: Pax Romana im kommenden Jahr fort und hat drei weitere DLCs für 2027 geplant.]]></description>
+</item>
+<item>
+<title>Netzteil im Lesertest: Testet das Edge Platinum V2 mit 1.350 W von Lian Li!</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/netzteile/71199-netzteil-im-lesertest-testet-das-edge-platinum-v2-mit-1-350-w-von-lian-li.html</link>
+<guid isPermaLink="false">fe44643235</guid>
+<pubDate>Mon, 14 Dec 2026 10:10:16 +0000</pubDate>
+<description><![CDATA[In Zusammenarbeit mit Lian LI suchen wir drei Hardwareluxx-Leser und Community-Mitglieder, die ein leistungsstarkes Netzteil des Herstellers mit einer Ausgangsleistung von stolzen 1.350 W zusammen mit ihrer Hardware ausführlich auf den Prüfstand und darüber einen umfangreichen Testbericht für unser Forum verfassen möchten.]]></description>
+</item>
+<item>
+<title>Welches Notebook fürs Studium: Warum das Acer Swift Air 14 mit Preis und Ausstattung punktet</title>
+<link>https://www.hardwareluxx.de/index.php/artikel/hardware/notebooks/71051-welches-notebook-fuers-studium-warum-das-acer-swift-air-14-mit-preis-und-ausstattung-punktet.html</link>
+<guid isPermaLink="false">63e14ed020</guid>
+<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+<description><![CDATA[Anzeige / Werbung:Ein Notebook für Studium, Büro und unterwegs sollte möglichst leicht sein, eine gute Akkulaufzeit bieten und genügend Leistung für alltägliche Anwendungen bieten - und ein tolles Preis-Leistungsverhältnis mitbringen.]]></description>
+</item>
+<item>
+<title>Nova Lake: Viel eigene Fertigung, Intel nutzt aber weiterhin TSMC</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71289-nova-lake-viel-eigene-fertigung-intel-nutzt-aber-weiterhin-tsmc.html</link>
+<guid isPermaLink="false">d836623738</guid>
+<pubDate>Mon, 14 Dec 2026 07:04:08 +0000</pubDate>
+<description><![CDATA[In der Vergangenheit war die Fertigung der einzelnen Tiles für Nova Lake bereits ein Thema.]]></description>
+</item>
+<item>
+<title>Leiser Wächter für die Grafikkarte: Das Corsair RM1200e (2026) im Kurztest</title>
+<link>https://www.hardwareluxx.de/index.php/artikel/hardware/netzteile/71073-leiser-waechter-fuer-die-grafikkarte-das-corsair-rm1200e-2026-im-kurztest.html</link>
+<guid isPermaLink="false">d7f139177f</guid>
+<pubDate>Sun, 13 Dec 2026 14:57:35 +0000</pubDate>
+<description><![CDATA[Wer bei Corsair ein RM1200e in den Warenkorb legt, sollte genauer hinschauen, als es der Name vermuten lässt.]]></description>
+</item>
+<item>
+<title>ThermalGrizzly WireBalance: Passives Balancing für den 12VHPWR/12V-2x6-Anschluss</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71287-thermalgrizzly-wirebalance-passives-ballancing-fuer-den-12vhpwr-12v-2x6-anschluss.html</link>
+<guid isPermaLink="false">ec9ad6bd17</guid>
+<pubDate>Sun, 13 Dec 2026 11:05:46 +0000</pubDate>
+<description><![CDATA[Nicht nur hat ThermalGrizzly heute das WireView Pro II Wired Noctua Edition in der Wired-Version vorgestellt, sondern per Video und entsprechender Produktseite auch das WireBalance.]]></description>
+</item>
+<item>
+<title>WireView Pro II Wired: Thermal Grizzly bringt Kabelversion mit Noctua-Kühlung</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71286-wireview-pro-ii-wired-thermal-grizzly-bringt-kabelversion-mit-noctua-kuehlung.html</link>
+<guid isPermaLink="false">12139a8aa1</guid>
+<pubDate>Sun, 13 Dec 2026 10:22:39 +0000</pubDate>
+<description><![CDATA[Thermal Grizzly und Noctua haben eine kabelgebundene Variante ihres Messgeräts für Grafikkarten mit 12V-2x6-Stromanschluss vorgestellt.]]></description>
+</item>
+<item>
+<title>Tastatur im Lesertest: Das sind die Tester der Sharkoon SKILLER SGK55W!</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/eingabegeraete/71285-tastatur-im-lesertest-das-sind-die-tester-der-sharkoon-skiller-sgk55w.html</link>
+<guid isPermaLink="false">b690167d52</guid>
+<pubDate>Sun, 13 Dec 2026 08:56:56 +0000</pubDate>
+<description><![CDATA[Ende Oktober riefen wir unsere Leser und Community-Mitglieder auf, sich für unseren neuesten Lesertest in Zusammenarbeit mit Sharkoon zu bewerben.]]></description>
+</item>
+<item>
+<title>KW50 / 2026: Unsere Artikel der letzten Woche</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/hardwareluxx/71272-kw50-2026-unsere-artikel-der-letzten-woche.html</link>
+<guid isPermaLink="false">ca940a8102</guid>
+<pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[Auch in dieser Woche gingen auf Hardwareluxx.de wieder einmal mehr zahlreiche spannende Artikel online.]]></description>
+</item>
+<item>
+<title>Lian-Li-Lesertest: Das sind die Tester HydroShift II OLED Curved!</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/wasserkuehlung/71283-lian-li-lesertest-das-sind-die-tester-hydroshift-ii-oled-curved.html</link>
+<guid isPermaLink="false">7d8fe4b535</guid>
+<pubDate>Sat, 12 Dec 2026 13:50:19 +0000</pubDate>
+<description><![CDATA[Bereits im September riefen wir unsere Leser und Community-Mitglieder auf, sich für unseren neusten Lesertest in Zusammenarbeit mit Lian Li zu bewerben.]]></description>
+</item>
+<item>
+<title>IEEE P802.3dj verabschiedet: Ethernet macht den Sprung von 800 Gbit/s auf 1,6 Tbit/s</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/netzwerk/71282-ieee-p802-3dj-verabschiedet-ethernet-macht-den-sprung-von-800-gbit-s-auf-1-6-tbit-s.html</link>
+<guid isPermaLink="false">f90709faa1</guid>
+<pubDate>Sat, 12 Dec 2026 08:50:21 +0000</pubDate>
+<description><![CDATA[Laut einem Bericht von The Register hat die IEEE-Standards-Association den Standard P802.3dj verabschiedet und Ethernet damit offiziell bis auf 1,6 Tbit/s gebracht.]]></description>
+</item>
+<item>
+<title>GPT-6.3 Astra: OpenAI bringt Audio- und Videoverständnis in sein Spitzenmodell</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71281-gpt-6-3-astra-openai-bringt-audio-und-videoverstaendnis-in-sein-spitzenmodell.html</link>
+<guid isPermaLink="false">084521e88f</guid>
+<pubDate>Fri, 11 Dec 2026 22:53:06 +0000</pubDate>
+<description><![CDATA[Keine vier Wochen nach der Vorstellung von GPT-6.2 Astra hat OpenAI am Abend mit Version 6.3 nachgelegt und ermöglicht damit erstmals die direkte Verarbeitung von Audio und Video bei seinen Spitzenmodellen.]]></description>
+</item>
+<item>
+<title>hrdwreblog x Hardwareluxx #9: Hyper-Threading zwischen Fehler und Comeback, Speicherkrise und NVIDIA Reflex 2</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/hardwareluxx/71253-hrdwreblog-x-hardwareluxx-9-hyper-threading-zwischen-fehler-und-comeback-speicherkrise-und.html</link>
+<guid isPermaLink="false">4acbf1a8e6</guid>
+<pubDate>Fri, 11 Dec 2026 18:45:38 +0000</pubDate>
+<description><![CDATA[Auch in der neunten Folge von hrdwreblog x Hardwareluxx beschäftigen sich Mark und Andreas mit den wichtigsten Hardware-News der vergangenen Tage.]]></description>
+</item>
+<item>
+<title>Integrierte Chipkühlung: TRUMPF fertigt Mikrostrukturen mittels Ultrakurzpulslasern</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71280-integrierte-chipkuehlung-trumpf-fertigt-mikrostrukturen-mittels-ultrakurzpulslasern.html</link>
+<guid isPermaLink="false">166c03fd4e</guid>
+<pubDate>Fri, 11 Dec 2026 18:06:57 +0000</pubDate>
+<description><![CDATA[Mit der zunehmenden Leistungsaufnahme von KI-Beschleunigern und dem Einsatz komplexer Packaging-Technologien steigen auch die Anforderungen an die Kühlung der Chips.]]></description>
+</item>
+<item>
+<title>11 Tage nach dem Start: Arkheron gibt Ende des Spiels und des Studios bekannt</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71270-11-tage-nach-dem-start-arkheron-gibt-ende-des-spiels-und-des-studios-bekannt.html</link>
+<guid isPermaLink="false">fbfcecd895</guid>
+<pubDate>Fri, 11 Dec 2026 16:02:16 +0000</pubDate>
+<description><![CDATA[Mit den Bonfire Studios hatte Rob Pardo sein eigenes Entwicklerstudio gegründet.]]></description>
+</item>
+<item>
+<title>Deutsche Bahn: ICE testet ab 2027 Satelliteninternet mit Starlink</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/browser-und-internet/71275-deutsche-bahn-ice-testet-ab-2027-satelliteninternet-mit-starlink.html</link>
+<guid isPermaLink="false">242cc5b1f0</guid>
+<pubDate>Fri, 11 Dec 2026 15:44:37 +0000</pubDate>
+<description><![CDATA[Die Deutsche Bahn will Anfang 2027 erstmals einen ICE mit Satelliteninternet im Fahrgastbetrieb einsetzen.]]></description>
+</item>
+<item>
+<title>The Game Awards 2026: Das sind die Gewinner</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71279-the-game-awards-2026-das-sind-die-gewinner.html</link>
+<guid isPermaLink="false">1a44691505</guid>
+<pubDate>Fri, 11 Dec 2026 15:35:24 +0000</pubDate>
+<description><![CDATA[Die Game Awards 2026 wurden heute Nacht vergeben.]]></description>
+</item>
+<item>
+<title>Statt Netzsperren: Cloudflare schaltet öffentlichen DNS am 2. Januar in Belgien ab</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/browser-und-internet/71276-statt-netzsperren-cloudflare-schaltet-1-1-1-1-am-2-januar-in-belgien-ab.html</link>
+<guid isPermaLink="false">b35b5756ba</guid>
+<pubDate>Fri, 11 Dec 2026 15:24:08 +0000</pubDate>
+<description><![CDATA[Wer in Belgien den öffentlichen DNS-Resolver von Cloudflare nutzt, muss sich bis Neujahr nach einer Alternative umsehen.]]></description>
+</item>
+<item>
+<title>Lian Li Vector U100R im Test: Schwebend, leuchtend, gläsern – und wandelbar</title>
+<link>https://www.hardwareluxx.de/index.php/artikel/hardware/gehaeuse/71240-lian-li-vector-u100r-im-test-schwebend-leuchtend-glaesern-und-wandelbar.html</link>
+<guid isPermaLink="false">9dcee29d79</guid>
+<pubDate>Fri, 11 Dec 2026 15:12:47 +0000</pubDate>
+<description><![CDATA[Das Lian Li Vector U100R ist auf den ersten Blick ein weiteres Showgehäuse mit Glas auf drei Seiten und mit umfangreichem Beleuchtungssystem.]]></description>
+</item>
+<item>
+<title>USB-C bis 80 Gbit/s und 10 GbE: Maxsun teasert das iCraft Z990 Vertex an</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/mainboards/71278-usb-c-bis-80-gbit-s-und-10-gbe-maxsun-teasert-das-icraft-z990-vertex-an.html</link>
+<guid isPermaLink="false">be129f8ab7</guid>
+<pubDate>Fri, 11 Dec 2026 14:28:01 +0000</pubDate>
+<description><![CDATA[Nachdem in den vergangenen Tagen bereits MSI, ASUS und Gigabyte erste Z990-Mainboards angeteasert hatten, legt nun auch Maxsun auf dem offiziellen X-Account nach.]]></description>
+</item>
+<item>
+<title>Neue Infos und Überraschungen: Diese Spiele wurden bei den Game Awards 2026 vorgestellt</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71277-neue-infos-und-ueberraschungen-diese-spiele-wurden-bei-den-game-awards-2026-vorgestellt.html</link>
+<guid isPermaLink="false">541226c31b</guid>
+<pubDate>Fri, 11 Dec 2026 13:46:44 +0000</pubDate>
+<description><![CDATA[Die Game Awards 2026 sind zu Ende.]]></description>
+</item>
+<item>
+<title>Headset im Lesertest: Das sind die Tester des Endorfy Viro Wireless!</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/multimedia/71271-headset-im-lesertest-das-sind-die-tester-des-endorfy-viro-wireless.html</link>
+<guid isPermaLink="false">b21d9c79a3</guid>
+<pubDate>Fri, 11 Dec 2026 13:37:40 +0000</pubDate>
+<description><![CDATA[Im Oktober riefen wir unsere Leser und Community-Mitglieder auf, sich für unseren neusten Lesertest in Zusammenarbeit mit ENDORFY zu bewerben.]]></description>
+</item>
+<item>
+<title>Lambda 51°: Volkswagen plant eine Chipfamilie für softwaredefinierte Fahrzeuge</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71273-lambda-51-volkswagen-plant-eine-chipfamilie-fuer-softwaredefinierte-fahrzeuge.html</link>
+<guid isPermaLink="false">b8ddebdbf8</guid>
+<pubDate>Fri, 11 Dec 2026 13:07:32 +0000</pubDate>
+<description><![CDATA[Volkswagen will gemeinsam mit internationalen Technologiepartnern eine Familie von Fahrzeugchips entwickeln, deren Aufbau auf die Anforderungen der Konzernsoftware abgestimmt ist.]]></description>
+</item>
+<item>
+<title>Für zukünftige Plattformen: Teamgroup kündigt T-Force Xtreem CKD DDR5 mit 10.400 MT/s an</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/arbeitsspeicher/71269-fuer-zukuenftige-plattformen-teamgroup-kuendigt-t-force-xtreem-ckd-ddr5-mit-10-400-mt-s-an.html</link>
+<guid isPermaLink="false">b0829a615a</guid>
+<pubDate>Fri, 11 Dec 2026 06:57:50 +0000</pubDate>
+<description><![CDATA[Teamgroup hat eine neue Variante seines Desktop-Arbeitsspeichers T-Force Xtreem CKD DDR5 angekündigt.]]></description>
+</item>
+<item>
+<title>The Witcher IV: Zweiter Trailer mit Geralt und Lady Gaga</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71268-the-witcher-iv-zeigt-im-zweiten-trailer-geralt-und-lady-gaga.html</link>
+<guid isPermaLink="false">a7fb42ee1c</guid>
+<pubDate>Fri, 11 Dec 2026 06:46:31 +0000</pubDate>
+<description><![CDATA[CD Projekt Red hat bei den Game Awards 2026 den zweiten Trailer zu The Witcher IV vorgestellt.]]></description>
+</item>
+<item>
+<title>MSI Claw 8 EX AI+: Neue Farbvariante Luminous Blue erhältlich</title>
+<link>https://www.hardwareluxx.de/index.php/news/consumer-electronics/gadgets/71266-msi-claw-8-ex-ai-neue-farbvariante-luminous-blue-erhaeltlich.html</link>
+<guid isPermaLink="false">de89b7cd0c</guid>
+<pubDate>Fri, 11 Dec 2026 06:09:34 +0000</pubDate>
+<description><![CDATA[MSI hat eine neue Version des hauseigenen Gaming-Handhelds vorgestellt. Der Claw 8 EX AI+ ist ab sofort in der Farbvariante Luminous Blue in Deutschland erhältlich.]]></description>
+</item>
+<item>
+<title>30 Jahre Battle.net: So feiert Blizzard das Jubiläum</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71267-30-jahre-battle-net-so-feiert-blizzard-das-jubilaeum.html</link>
+<guid isPermaLink="false">56721dd589</guid>
+<pubDate>Fri, 11 Dec 2026 06:08:05 +0000</pubDate>
+<description><![CDATA[Battle.net wird 30. Blizzard Entertainment hat zum Jubiläum einige Events für die Spiele des Konzerns angekündigt.]]></description>
+</item>
+<item>
+<title>Sammelklage gegen 1&amp;1: Auch ehemalige Kunden könnten Geld zurückbekommen</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/netzpolitik/71264-sammelklage-gegen-1-1-auch-ehemalige-kunden-koennten-geld-zurueckbekommen.html</link>
+<guid isPermaLink="false">ef96607b39</guid>
+<pubDate>Thu, 10 Dec 2026 19:00:51 +0000</pubDate>
+<description><![CDATA[Der Verbraucherzentrale Bundesverband (vzbv) strebt eine Sammelklage gegen den Telekommunikationsanbieter 1&amp;1 an.]]></description>
+</item>
+<item>
+<title>Digitaler Euro nur mit stärkerem Bargeldschutz: EU verständigt sich auf Rechtsrahmen</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/netzpolitik/71265-digitaler-euro-nur-mit-staerkerem-bargeldschutz-eu-verstaendigt-sich-auf-rechtsrahmen.html</link>
+<guid isPermaLink="false">250e9e75b2</guid>
+<pubDate>Thu, 10 Dec 2026 18:53:29 +0000</pubDate>
+<description><![CDATA[Die Einführung des digitalen Euro hat eine zentrale gesetzgeberische Hürde genommen.]]></description>
+</item>
+<item>
+<title>Deutschlands Spielebranche kürt ihre Besten: Anno 117 gewinnt die Hauptauszeichnung</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71261-deutschlands-spielebranche-kuert-ihre-besten-anno-117-gewinnt-die-hauptauszeichnung.html</link>
+<guid isPermaLink="false">7a8de2f0be</guid>
+<pubDate>Thu, 10 Dec 2026 16:31:44 +0000</pubDate>
+<description><![CDATA[Das Aufbaustrategiespiel Anno 117: Pax Romana (zum Angespielt) von Ubisoft Mainz ist beim Deutschen Entwicklerpreis (DEP) als bestes deutsches Spiel des Jahres 2026 ausgezeichnet worden.]]></description>
+</item>
+<item>
+<title>WhatsApp räumt auf: Lokale KI spürt überflüssige Screenshots auf</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71262-whatsapp-raeumt-auf-lokale-ki-spuert-ueberfluessige-screenshots-auf.html</link>
+<guid isPermaLink="false">bdc6b9ee40</guid>
+<pubDate>Thu, 10 Dec 2026 16:28:58 +0000</pubDate>
+<description><![CDATA[WhatsApp arbeitet an einer Erweiterung seiner Speicherverwaltung, die das Auffinden und Löschen nicht mehr benötigter Bildschirmaufnahmen erleichtern soll.]]></description>
+</item>
+<item>
+<title>Vom KI-Assistenten zum digitalen Kollegen: Google geht mit Gemini-Minis an den Start</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71263-vom-ki-assistenten-zum-digitalen-kollegen-google-geht-mit-gemini-minis-an-den-start.html</link>
+<guid isPermaLink="false">8d489768ad</guid>
+<pubDate>Thu, 10 Dec 2026 16:25:17 +0000</pubDate>
+<description><![CDATA[Google erweitert seine Bürosoftware-Suite Workspace um spezialisierte KI-Agenten, die den Namen "Minis" tragen.]]></description>
+</item>
+<item>
+<title>Chieftec VISTA Max White: Panoramagehäuse mit flexiblen Montageoptionen</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/gehaeuse/71248-chieftec-vista-max-white-panoramagehaeuse-mit-flexiblen-montageoptionen.html</link>
+<guid isPermaLink="false">566294d1ef</guid>
+<pubDate>Thu, 10 Dec 2026 15:48:53 +0000</pubDate>
+<description><![CDATA[Chieftec erweitert sein Gehäuseportfolio mit dem VISTA Max White (GX-30W-OP) um eine weiße Variante des bereits im Sommer vorgestellten Panoramagehäuses.]]></description>
+</item>
+<item>
+<title>Finanzierung nicht gesichert: Nscale unterbricht Bau eines KI-Rechenzentrums für Anthropic</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71259-finanzierung-nicht-gesichert-nscale-unterbricht-bau-eines-ki-rechenzentrums-fuer-anthropic.html</link>
+<guid isPermaLink="false">283e089c48</guid>
+<pubDate>Thu, 10 Dec 2026 13:37:57 +0000</pubDate>
+<description><![CDATA[Die hohen Investitionskosten für den Ausbau von KI-Infrastrukturen sorgen offenbar zunehmend für Schwierigkeiten bei deren Finanzierung.]]></description>
+</item>
+<item>
+<title>Nach fast zwei Jahren: NVIDIA Reflex 2 mit Frame Warp ist endlich verfügbar</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71250-nach-fast-zwei-jahren-nvidia-reflex-2-mit-frame-warp-ist-endlich-verfuegbar.html</link>
+<guid isPermaLink="false">cc332d843b</guid>
+<pubDate>Thu, 10 Dec 2026 10:00:11 +0000</pubDate>
+<description><![CDATA[Fast zwei Jahre sind seit der Ankündigung von Reflex 2 vergangen. Nun endlich wird die Technik in THE FINALS zum Einsatz kommen.]]></description>
+</item>
+<item>
+<title>Drei 8-Pin-EPS-Anschlüsse: Seasonic macht seine PRIME-Netzteile fit für Nova Lake-S</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/netzteile/71257-drei-8-pin-eps-anschluesse-seasonic-macht-seine-prime-netzteile-fit-fuer-nova-lake-s.html</link>
+<guid isPermaLink="false">27351d973b</guid>
+<pubDate>Thu, 10 Dec 2026 08:56:35 +0000</pubDate>
+<description><![CDATA[Nicht nur die Mainboard-Hersteller bereiten sich auf die Einführung von Intels nächster Desktop-Plattform Nova Lake-S vor, sondern auch die Hersteller von Netzteilen.]]></description>
+</item>
+<item>
+<title>Mehr Kapazitäten für klassischen DRAM: SK hynix plant Backend-Fertigung in Malaysia</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71256-mehr-kapazitaeten-fuer-klassischen-dram-sk-hynix-plant-backend-fertigung-in-malaysia.html</link>
+<guid isPermaLink="false">21274f01e0</guid>
+<pubDate>Thu, 10 Dec 2026 08:55:58 +0000</pubDate>
+<description><![CDATA[Angesichts der hohen Nachfrage nach DRAM und der damit verbundenen Ausweitung der Fertigungskapazitäten plant SK hynix offenbar auch einen erheblichen Ausbau der nachgelagerten Produktionsschritte.]]></description>
+</item>
+<item>
+<title>European Sovereign Cloud: Amazon plant weiteres Großrechenzentrum in Brandenburg</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71255-european-sovereign-cloud-amazon-plant-weiteres-grossrechenzentrum-in-brandenburg.html</link>
+<guid isPermaLink="false">f8fce76ab5</guid>
+<pubDate>Thu, 10 Dec 2026 08:39:14 +0000</pubDate>
+<description><![CDATA[Mit dem Ausbau seiner Cloud-Infrastruktur in Europa plant Amazon Web Services (AWS) die Errichtung eines weiteren großen Rechenzentrums in Brandenburg.]]></description>
+</item>
+<item>
+<title>Gaming-Stuhl im Lesertest: Das sind die Tester des Cougar Armor One V2 GOLD!</title>
+<link>https://www.hardwareluxx.de/index.php/news/consumer-electronics/gadgets/71254-gaming-stuhl-im-lesertest-das-sind-die-tester-des-cougar-armor-one-v2-gold.html</link>
+<guid isPermaLink="false">10ee71f2ef</guid>
+<pubDate>Thu, 10 Dec 2026 07:52:24 +0000</pubDate>
+<description><![CDATA[Bereits im Oktober riefen wir unsere Leser und Community-Mitglieder auf, sich für unseren neuesten Lesertest in Zusammenarbeit mit Cougar zu bewerben.]]></description>
+</item>
+<item>
+<title>Early-Access-Phase: Rollercoaster Tycoon Wonderworks startet im Januar</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71252-early-access-phase-rollercoaster-tycoon-wonderworks-startet-im-januar.html</link>
+<guid isPermaLink="false">477225d0d0</guid>
+<pubDate>Thu, 10 Dec 2026 06:04:41 +0000</pubDate>
+<description><![CDATA[Während der Opening Night Live der diesjährigen gamescom, wurde ein neuer Teil der beliebten RollerCoaster Tycoon Spiele angekündigt.]]></description>
+</item>
+<item>
+<title>City-Builder in Rom: Kalypso stellt Imperium Romanum II vor</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71251-city-builder-in-rom-kalypso-stellt-imperium-romanum-ii-vor.html</link>
+<guid isPermaLink="false">956609663a</guid>
+<pubDate>Thu, 10 Dec 2026 06:03:41 +0000</pubDate>
+<description><![CDATA[Kalypso Media und Glinda Games haben mit Imperium Romanum II ein neues historisches Städtebau-Strategiespiel angekündigt.]]></description>
+</item>
+<item>
+<title>Adaptive Super Resolution: Neues Patent verspricht massive Grafikleistung der PS6</title>
+<link>https://www.hardwareluxx.de/index.php/news/consumer-electronics/konsolen/71247-adaptive-super-resolution-neues-patent-verspricht-massive-grafikleistung-der-ps6.html</link>
+<guid isPermaLink="false">3b6c15992d</guid>
+<pubDate>Wed, 09 Dec 2026 16:53:09 +0000</pubDate>
+<description><![CDATA[Sony arbeitet offenbar an einem KI-gestützten Verfahren zur Verbesserung der Grafikqualität, das sich grundlegend von herkömmlichen Upscaling-Techniken unterscheidet.]]></description>
+</item>
+<item>
+<title>Lokale KI gegen Chat-Betrüger: WhatsApp legt Modellgewichte seiner Betrugserkennung offen</title>
+<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71246-lokale-ki-gegen-chat-betrueger-whatsapp-legt-modellgewichte-seiner-betrugserkennung.html</link>
+<guid isPermaLink="false">92b251089a</guid>
+<pubDate>Wed, 09 Dec 2026 16:50:46 +0000</pubDate>
+<description><![CDATA[Meta hat mit der Einführung einer neuen Sicherheitsfunktion für WhatsApp begonnen, die Anwender mithilfe künstlicher Intelligenz vor betrügerischen Nachrichten schützen soll.]]></description>
+</item>
+<item>
+<title>KI-Inferenz ohne eigene Grafikkarte: Hetzner startet eigene Inference API</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71238-ki-inferenz-ohne-eigene-grafikkarte-hetzner-startet-eigene-inference-api.html</link>
+<guid isPermaLink="false">0eaa914138</guid>
+<pubDate>Wed, 09 Dec 2026 16:46:08 +0000</pubDate>
+<description><![CDATA[Der deutsche Hosting- und Cloud-Anbieter Hetzner hat sein Produktportfolio um eine eigene Programmierschnittstelle für KI-Inferenz erweitert.]]></description>
+</item>
 </channel>
 </rss>

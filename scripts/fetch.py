@@ -65,7 +65,15 @@ def plain(s, limit=280):
 
 
 def parse(xml_bytes):
-    root = ET.fromstring(xml_bytes)
+    try:
+        root = ET.fromstring(xml_bytes)
+    except ET.ParseError:
+        # some feeds use HTML entities such as &nbsp; that XML does not know
+        text = xml_bytes.decode("utf-8", "replace")
+        text = re.sub(r"&(?!(?:amp|lt|gt|quot|apos);)([A-Za-z][A-Za-z0-9]*);",
+                      lambda m: html.unescape(m.group(0)) if html.unescape(m.group(0)) != m.group(0)
+                      else "", text)
+        root = ET.fromstring(text.encode("utf-8"))
     out = []
     for el in root.iter():
         if local(el.tag) not in ("item", "entry"):
