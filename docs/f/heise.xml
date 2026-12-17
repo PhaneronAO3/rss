@@ -4,13 +4,38 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 11:18:46 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:43:26 +0000</lastBuildDate>
+<item>
+<title>TeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien</title>
+<link>https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">c3fcdde375</guid>
+<pubDate>Thu, 17 Dec 2026 11:18:00 +0000</pubDate>
+<description><![CDATA[TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/5/8/shutterstock_1460605943-e2d3f450bf4ebcba.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken</title>
+<link>https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">defad6a630</guid>
+<pubDate>Thu, 17 Dec 2026 11:07:00 +0000</pubDate>
+<description><![CDATA[Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/7/7/Gemini-Titanium-1f86087c64f0d41c.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
+<item>
+<title>KI findet in einer Stunde Shakespeares unbekannte Schulden in Gerichtsakten</title>
+<link>https://www.heise.de/news/KI-findet-in-einer-Stunde-Shakespeares-unbekannte-Schulden-in-Gerichtsakten-11564084.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">05c42222ed</guid>
+<pubDate>Thu, 17 Dec 2026 11:04:00 +0000</pubDate>
+<description><![CDATA[Ein weiterer Fall zeigt, dass KI-Modelle in kürzester Zeit Forschungsarbeit erledigen können, für die Menschen bislang Monate oder gar Jahre gebraucht haben.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/2/1/Shakespeare-d6e49c7207165c85.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
 <item>
 <title>Neue PC-Spiele im Januar 2027: „Tropico 7“</title>
 <link>https://www.heise.de/news/Neue-PC-Spiele-im-Januar-2027-Tropico-7-11563320.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
 <guid isPermaLink="false">f490c7350c</guid>
 <pubDate>Thu, 17 Dec 2026 11:01:00 +0000</pubDate>
 <description><![CDATA[Im Januar gehen unter anderem „Warhammer 40,000: Dark Heresy“, „Stranger Than Heaven“ und „Tropico 7“ an den Start.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/9/3/3/Tropico_7_Aufmacher-86c0ed269f2be87a.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | MS-Office-Dateien in LibreOffice: Font-Probleme beheben</title>
@@ -18,6 +43,7 @@
 <guid isPermaLink="false">da37ab1461</guid>
 <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
 <description><![CDATA[Kaputte Layouts in MS-Office-Dokumenten, die in LibreOffice geladen werden, haben oft mit fehlenden Schriften zu tun. So greifen Sie kontrollierend ein.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/7/1/7/1/8/swi.MS_Office-2036981025-uwei_ONLINE-c0a4c883c6ee3cd9.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Interview: Über die Herausforderungen autonomer Roboter im Krankenhausbetrieb</title>
@@ -25,6 +51,7 @@
 <guid isPermaLink="false">515425f4c2</guid>
 <pubDate>Thu, 17 Dec 2026 10:46:00 +0000</pubDate>
 <description><![CDATA[In ersten Kliniken fahren Roboter verschiedener Hersteller. Elvios Gründer erklären, wie sie Aufzüge, Türen und Abläufe verbinden und wo die Grenzen liegen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/1/6/7/overlay-mixer-20261217-111617-bdf45a40af96f9cd.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>AWS: FinOps-Agent analysiert Kosten organisationsweit</title>
@@ -32,6 +59,7 @@
 <guid isPermaLink="false">e4f90047a2</guid>
 <pubDate>Thu, 17 Dec 2026 10:39:00 +0000</pubDate>
 <description><![CDATA[AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/5/3/cloud_finanz1__1_-e9355272d102e3c8.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Android 17 QPR3: Beta 6 mit Bugfixes für Pixel-Geräte</title>
@@ -39,6 +67,7 @@
 <guid isPermaLink="false">af4cdc75b7</guid>
 <pubDate>Thu, 17 Dec 2026 09:53:00 +0000</pubDate>
 <description><![CDATA[Google hat die sechste Beta von Android 17 QPR3 veröffentlicht. Das Update enthält vornehmlich Bugfixes.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/4/9/android-logo-auf-smartphone-c74bf7df8615b1e7.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | Projekt Pi: Minimaler Coding-Agent zum Ausbauen im Test</title>
@@ -46,6 +75,7 @@
 <guid isPermaLink="false">1ff1e39cd2</guid>
 <pubDate>Thu, 17 Dec 2026 09:30:00 +0000</pubDate>
 <description><![CDATA[Das freie Projekt Pi liefert einen einfachen, leicht zu erweiternden Agenten und darüber hinaus Komponenten, um eigene Agenten zu bauen. Wir haben es getestet.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/8/8/1/pi_agent_toolkit_aufmacher_digital-01a3c89424196947.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Programmiersprache C++: Implizite Typumwandlung bei consteval-Funktionen</title>
@@ -53,6 +83,7 @@
 <guid isPermaLink="false">ad0ddb5da8</guid>
 <pubDate>Thu, 17 Dec 2026 09:29:00 +0000</pubDate>
 <description><![CDATA[Wer sich fragt, ob eine constexpr-Funktion zu einer consteval-Funktion werden kann, findet in C++23 einen Weg.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/3/9/1/8/2/Heise-Blog-Werkstatt-Vektor-c75005bcc35c5a22.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Volkswagen will China-Elektronikarchitektur CEA für Europa anpassen</title>
@@ -60,6 +91,7 @@
 <guid isPermaLink="false">293158a339</guid>
 <pubDate>Thu, 17 Dec 2026 09:14:00 +0000</pubDate>
 <description><![CDATA[VW will seine mit XPeng entwickelte Elektronik CEA für Europa anpassen. Importe aus China wären damit möglich. Modelle wurden aber noch nicht genannt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/4/0/VW_ID._Unyx-6373dee8bc78aa5d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Ohne Kamera: Wie KI Kakerlaken durch Hindernisse lenkt</title>
@@ -67,6 +99,7 @@
 <guid isPermaLink="false">4f6cc8994a</guid>
 <pubDate>Thu, 17 Dec 2026 08:50:00 +0000</pubDate>
 <description><![CDATA[KI-gesteuerte Cyborg-Kakerlaken sollen in Katastrophenfällen nach verschütteten Menschen suchen. Die Steuerung kommt ohne externe Kameras aus.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/4/5/Cyborg-Kakerlake-d97cdf5bc86044ff.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Gmail: Google streicht Gmailify und POP-Abruf, „Senden als“ bleibt</title>
@@ -74,6 +107,7 @@
 <guid isPermaLink="false">49d7fc0b8e</guid>
 <pubDate>Thu, 17 Dec 2026 08:42:00 +0000</pubDate>
 <description><![CDATA[Google streicht zum Januar 2027 einige Funktionen aus seinem Maildienst Gmail. Gmailify und POP-Abruf fliegen raus, „Senden als“ bleibt jedoch.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/4/3/gmail-web-ad8e665ef5c075ed.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>„Marathon“: Bungie öffnet Extraction-Shooter 2027 für Gratis-Spieler</title>
@@ -81,6 +115,7 @@
 <guid isPermaLink="false">de5bbd1174</guid>
 <pubDate>Thu, 17 Dec 2026 08:36:00 +0000</pubDate>
 <description><![CDATA[Bungies Extraction-Shooter „Marathon“ bekommt im März 2027 eine Gratis-Version. Komplett Free2play wird das Spiel damit nicht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/1/7/ss_56d5dedc360ba2744057f5d58f577e40bcd1ac65.1920x1080-d580663797e06713.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Angriffe auf 22 Lücken etwa in Cisco ASA, FortiWeb, Veeam und SAP</title>
@@ -88,6 +123,7 @@
 <guid isPermaLink="false">e1f9ff87b4</guid>
 <pubDate>Thu, 17 Dec 2026 08:21:00 +0000</pubDate>
 <description><![CDATA[Die US-Behörde CISA hat in der Nacht Angriffe auf 22 Lücken gemeldet. Ziel sind etwa Backupsoftware, Firewalls und Webserver.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/2/0/2025-05-16-0101-Attack-bf65638d596f5b4b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | Meta Muse ausprobiert: Niedlicher KI-Freund oder gefährliche Datenkrake?</title>
@@ -95,6 +131,7 @@
 <guid isPermaLink="false">f793b82ee0</guid>
 <pubDate>Thu, 17 Dec 2026 08:15:00 +0000</pubDate>
 <description><![CDATA[Mit Muse will Meta KI-Assistenten alltagstauglich machen. Wir erklären, welche Daten Sie dafür preisgeben sollen und wie das Vibe-Coding-Feature funktioniert.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/6/7/muse-artikel-titelbild-final-1920x1080-5f6d517af1ec8c9d.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Weltraumspiel „Squadron 42“ soll am 30. Juni 2027 auf den Markt kommen</title>
@@ -102,6 +139,7 @@
 <guid isPermaLink="false">59e486b0df</guid>
 <pubDate>Thu, 17 Dec 2026 08:12:00 +0000</pubDate>
 <description><![CDATA[„Squadron 42“ soll am 30. Juni 2027 erscheinen. Ursprünglich war der „Star Citizen“-Ableger für 2016 geplant – nun scheint es wirklich ernst zu werden.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/0/3/ss_a36a5639521d8c9b3c41707ea4bf25a782117d39.1920x1080-aa862b3b89db18cf.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | Element statt Teams: Wie schlägt sich die Alternative der Matrix-Macher?</title>
@@ -109,6 +147,7 @@
 <guid isPermaLink="false">74e9c36d1e</guid>
 <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
 <description><![CDATA[Das Kommunikationstool Element basiert auf dem offenen Matrix-Standard. Zielgruppe sind Privatnutzer wie Großkunden; manches ist zunächst gewöhnungsbedürftig.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/6/7/9/4/5/gref.Videokonf-2036812517-jnac_ONLINE-bbcbff5274c8cefe.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | Solarertrag mit KI-Hilfe aus einem Balkonkraftwerk auslesen</title>
@@ -116,6 +155,7 @@
 <guid isPermaLink="false">ad01c7476e</guid>
 <pubDate>Thu, 17 Dec 2026 06:30:00 +0000</pubDate>
 <description><![CDATA[Wenn die Hersteller-App des Wechselrichters nicht ausreichend genaue Werte herausgibt, ruft man die KI zu Hilfe. Programmierkenntnisse braucht man dafür nicht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/2/1/5/3/7/aufmacher-aa150428365cbe57.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>„Das Ende von Anna’s Archive“: Schattenbibliothek verabschiedet sich</title>
@@ -123,6 +163,7 @@
 <guid isPermaLink="false">e21cd6e081</guid>
 <pubDate>Thu, 17 Dec 2026 06:16:00 +0000</pubDate>
 <description><![CDATA[Die Schattenbibliothek Anna’s Archive ist offline. Die Betreiber sind nach eigenen Angaben von ihren Servern ausgesperrt und rechnen mit dem Ende des Projekts.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/0/0/shutterstock_2672608397-dbe70ba3ece68f84.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Viele würden ihren Job gern aus dem Ausland erledigen</title>
@@ -130,6 +171,7 @@
 <guid isPermaLink="false">7b563fb939</guid>
 <pubDate>Thu, 17 Dec 2026 05:59:00 +0000</pubDate>
 <description><![CDATA[Viele Arbeitnehmer wünschen sich, Arbeit und Urlaub miteinander zu verbinden – besonders im Winter. Doch viele Arbeitgeber gestatten das nicht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/9/4/Homeoffice-e2f1ad5727d34241.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Beschwerde im Sampling-Streit um Kraftwerk-Beat unzulässig</title>
@@ -137,6 +179,7 @@
 <guid isPermaLink="false">d4ace56ead</guid>
 <pubDate>Thu, 17 Dec 2026 05:53:00 +0000</pubDate>
 <description><![CDATA[Seit fast 30 Jahren wandert der Streit um ein Kraftwerk-Sample durch die Instanzen. Das Bundesverfassungsgericht setzt wohl den Schlusspunkt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/9/6/shutterstock_1865015590-b8abe0fc3fca97da.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Teslas Cybercab-Robotaxi verirrt sich in Fußgängerpromenade</title>
@@ -144,6 +187,7 @@
 <guid isPermaLink="false">91991177b2</guid>
 <pubDate>Thu, 17 Dec 2026 05:34:00 +0000</pubDate>
 <description><![CDATA[Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/9/1/Cybercab_66-14a66d010fa60ac4.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher</title>
@@ -151,6 +195,7 @@
 <guid isPermaLink="false">3717871aa3</guid>
 <pubDate>Thu, 17 Dec 2026 05:15:00 +0000</pubDate>
 <description><![CDATA[Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/8/7/thursday-b2b802822207cc07.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>#heiseshow: Digitaler Führerschein, Bücherzerstörung und KI, Jahresrückblick</title>
@@ -158,6 +203,7 @@
 <guid isPermaLink="false">74fd45ca87</guid>
 <pubDate>Thu, 17 Dec 2026 05:11:00 +0000</pubDate>
 <description><![CDATA[In der #heiseshow: Was taugt der digitale Führerschein, warum zerstört Meta Bücher für KI und was waren unsere persönlichen Highlights 2026?]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/0/9/7/hs_thumb_26kw51-2a6d4ed8973f4bb7.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt</title>
@@ -165,6 +211,7 @@
 <guid isPermaLink="false">a65c240c1f</guid>
 <pubDate>Thu, 17 Dec 2026 04:04:00 +0000</pubDate>
 <description><![CDATA[Zwei gestohlene Sattelzüge voller Nvidia-Chips wurden vor der illegalen Ausfuhr sichergestellt. Chip-Exportverbote sorgen für einen kriminellen Wachstumsmarkt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/8/2/Uber-Freight-Lastwagen-LKW-bad0e50edaf0384d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren</title>
@@ -172,6 +219,7 @@
 <guid isPermaLink="false">4a330f602f</guid>
 <pubDate>Wed, 16 Dec 2026 20:06:00 +0000</pubDate>
 <description><![CDATA[Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/4/8/Grenze-bbfa749c388ec72d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Savvy Entertainment: Saudi-Arabien bringt EA und Savvy Games unter ein Dach</title>
@@ -179,6 +227,7 @@
 <guid isPermaLink="false">c3293be9d4</guid>
 <pubDate>Wed, 16 Dec 2026 19:29:00 +0000</pubDate>
 <description><![CDATA[Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/3/7/shutterstock_1687008259-85d01ec411ce350a.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Top 10: Das beste Tablet im Test – Samsung Galaxy Tab S12 Ultra vor iPad Pro M5</title>
@@ -186,6 +235,7 @@
 <guid isPermaLink="false">82f62b7d89</guid>
 <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
 <description><![CDATA[Auf der Couch surfen, spielen, arbeiten oder Netflix schauen: Das gelingt perfekt mit einem Tablet. Wir zeigen die zehn besten Modelle mit Android und iPadOS.]]></description>
+<enclosure url="https://ocdn.eu/pulscms-transforms/1/nrMk9kpTURBXy8wNWQ3ZTQzOTgwY2E3NTM2ODI4ZjhiZWRhZWY0ZWZkZi5qcGeSlQPMu80BQM0RWM0Jw5UCzQSwzQJ2w8PeAAGhMAI" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>FAQ: Grundlegende Fragen und Antworten zum digitalen Führerschein</title>
@@ -193,6 +243,7 @@
 <guid isPermaLink="false">dcb03a62c6</guid>
 <pubDate>Wed, 16 Dec 2026 17:57:00 +0000</pubDate>
 <description><![CDATA[Außer dem Fahrzeugschein kann man nun auch den Führerschein in der i-Kfz-App speichern. Wir beantworten die wichtigsten Fragen aus Nutzersicht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/3/1/2/0/digi_fuehrerschein2-3a142e62ade291c2.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Verbreitung und Risiken von ECC mit 256 Bit</title>
@@ -200,6 +251,7 @@
 <guid isPermaLink="false">fdd9a9ae52</guid>
 <pubDate>Wed, 16 Dec 2026 16:55:00 +0000</pubDate>
 <description><![CDATA[Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 schwindet rasant, wie auch allgemein in Kryptosysteme dieser Art – eine Bestandsaufnahme.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/3/2/9/shutterstock_1613079457-d05a720d57e431b8.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen</title>
@@ -207,6 +259,7 @@
 <guid isPermaLink="false">e9551b7f28</guid>
 <pubDate>Wed, 16 Dec 2026 16:30:00 +0000</pubDate>
 <description><![CDATA[Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/5/2/3/uma.Streitumd-2039023891-uwei_ONLINE-3e9573a9818e58c3.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Ubiquiti stellt UniFi Remote vor</title>
@@ -214,6 +267,7 @@
 <guid isPermaLink="false">1841926973</guid>
 <pubDate>Wed, 16 Dec 2026 16:12:00 +0000</pubDate>
 <description><![CDATA[Ubiquiti erweitert den UniFi Site Manager um Remote Desktop für PCs und Macs. Eine neue KVM-Box erlaubt den Zugriff bis ins BIOS.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/0/4/1/unifi_remote-9e07dc9408e8a1ba.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>i-Kfz-App: Schon 150.000 digitale Führerscheine</title>
@@ -221,6 +275,7 @@
 <guid isPermaLink="false">f16392e8fd</guid>
 <pubDate>Wed, 16 Dec 2026 16:08:00 +0000</pubDate>
 <description><![CDATA[150.000 Führerscheine haben Bundesbürger schon in die i-Kfz-App gefüttert – ganz zur Freude der verantwortlichen Minister. Fragen bleiben dennoch offen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/0/5/4/shared_image_ausschnitt-47d4dfee391dcee9.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Datenabfluss bei Abrechnungsdienstleister im Gesundheitswesen</title>
@@ -228,6 +283,7 @@
 <guid isPermaLink="false">1243d62c99</guid>
 <pubDate>Wed, 16 Dec 2026 16:04:00 +0000</pubDate>
 <description><![CDATA[Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/7/8/shutterstock_4229263739-14683363786b8dd2.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro</title>
@@ -235,6 +291,7 @@
 <guid isPermaLink="false">602d33fe68</guid>
 <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
 <description><![CDATA[Ryzen AI Max+ 395, 128 GB RAM und eine starke Radeon-iGPU: Der Workstation-Mini-PC Bosgame M5 bringt große KI-Modelle lokal auf den Schreibtisch.]]></description>
+<enclosure url="https://ocdn.eu/pulscms-transforms/1/hhwk9kpTURBXy9lYjgwMzYyNWM5MjY3MmRmMWFlYjkzMzg4MjAwYmM0ZC5qcGeRlQLNBLDNAnbDw94AAaEwAg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | Datenprodukte für agentische Analysen: Formal richtig, fachlich falsch</title>
@@ -242,6 +299,7 @@
 <guid isPermaLink="false">723e123316</guid>
 <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
 <description><![CDATA[Agenten liefern bei Datenanalysen oft plausible, aber fachlich falsche Antworten. Eine zertifizierte Semantikschicht mit Kontrollpunkt kann das verhindern.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/4/4/aufmacher-datenprodukte-analysieren-2b8c96327acdb486.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>KI-Update kompakt: Gesundheits-KI, Skydive, College-Abschluss, Bücher für KI</title>
@@ -249,6 +307,7 @@
 <guid isPermaLink="false">b2b2bf15bb</guid>
 <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
 <description><![CDATA[Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/2/1/1/heise_Podcasts_KIUpdate_ho_16_9-794748bc52f173fd.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Jira und Confluence: Anwender finanzieren ihren Plan B</title>
@@ -256,6 +315,7 @@
 <guid isPermaLink="false">3f889df40a</guid>
 <pubDate>Wed, 16 Dec 2026 13:56:00 +0000</pubDate>
 <description><![CDATA[Jira und Confluence Data Center verlieren 2029 den regulären Support. Anwender finanzieren deshalb gemeinsam den Ausbau von OpenProject und XWiki.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/9/2/7/opensource-c8945dc72e932a19.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt</title>
@@ -263,6 +323,7 @@
 <guid isPermaLink="false">8497063e65</guid>
 <pubDate>Wed, 16 Dec 2026 13:38:00 +0000</pubDate>
 <description><![CDATA[Das Schlüsselmaterial für HDCP ließ sich aus Firmwares von Fernsehern und PC-Monitoren extrahieren und mit KI-Hilfe entstand ein FPGA-Decoder.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/9/7/HDMI_Stecker2-c03f871bd5cd491d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Klassisches Outlook bleibt bis mindestens 2035</title>
@@ -270,6 +331,7 @@
 <guid isPermaLink="false">612f36a93e</guid>
 <pubDate>Wed, 16 Dec 2026 12:59:00 +0000</pubDate>
 <description><![CDATA[Seit längerem drängelt Microsoft Kunden zum „neuen Outlook“, das alle Daten in die Cloud verfrachtet. Nun folgt die Kehrtwende.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/8/5/2025-06-06-Startmenue-Neues-Outlook-6dd39aeb95c95d42.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | Jourist ScanFellow: Mobile Aufsichtkamera für schnelle Dokumentenscans im Test</title>
@@ -277,6 +339,7 @@
 <guid isPermaLink="false">6d9eddac29</guid>
 <pubDate>Wed, 16 Dec 2026 12:30:00 +0000</pubDate>
 <description><![CDATA[Die günstige Dokumentenkamera ScanFellow DS130 von Jourist ist samt Ablage einklappbar und braucht nur Strom von iPad oder Notebook. Wir haben sie getestet.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/9/0/5/9/3/rop.Aufsichts-2037924785-wod_mibu_frei_digi-da7908a1740a88e5.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Audi-Werk in Georgia: VW-Aufsichtsrat genehmigt 4-Milliarden-Dollar-Projekt</title>
@@ -284,6 +347,7 @@
 <guid isPermaLink="false">4b2972cccb</guid>
 <pubDate>Wed, 16 Dec 2026 12:30:00 +0000</pubDate>
 <description><![CDATA[Nach Audis Aufsichtsrat stimmt auch der von Volkswagen dem Werk in Georgia zu. Vier Milliarden Dollar sollen fließen, gebaut werden sollen große SUV-Modelle.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/5/8/zwischenablage-20261216-131859_ausschnitt-832c0e9e46ef25a9.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Android Canary: Google testet App-Badges mit Zählfunktion</title>
@@ -291,6 +355,7 @@
 <guid isPermaLink="false">d55d484bab</guid>
 <pubDate>Wed, 16 Dec 2026 11:55:00 +0000</pubDate>
 <description><![CDATA[Googles Canary-Channel für Android erhält ein Update: App-Icons zeigen die Anzahl von Benachrichtigungen an, zudem gibt es neue Barrierefreiheitsoptionen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/3/0/android-canary-2612-dad326e327a1c874.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>TSMC: Weltgrößter Chipauftragsfertiger baut zweiten US-Campus in Texas</title>
@@ -298,6 +363,7 @@
 <guid isPermaLink="false">640fa2cd3b</guid>
 <pubDate>Wed, 16 Dec 2026 11:38:00 +0000</pubDate>
 <description><![CDATA[Die Entscheidung ist gefallen: TSMC baut für 22,6 Milliarden US-Dollar eine Chipfabrik in Texas. Der Campus in Arizona wurde schon mehrfach erweitert.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/9/4/Fab16outc001_7274_W3wD-d75e49b3140d6b1b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Interview: Wireshark automatisieren und für forensische Analyse nutzen</title>
@@ -305,6 +371,7 @@
 <guid isPermaLink="false">65f80ee26e</guid>
 <pubDate>Wed, 16 Dec 2026 11:15:00 +0000</pubDate>
 <description><![CDATA[Das Capturetool Wireshark arbeitet auch in Pipelines und hilft beim Aufspüren von verdächtigem Traffic. Entwickler Gerald Combs verrät mehr dazu im Interview.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/7/2/shutterstock_683413615-1f47460d7af5fbc2.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>KI und Urheberrecht: New York Times schließt Abkommen mit Google</title>
@@ -312,6 +379,7 @@
 <guid isPermaLink="false">0ba0f9320e</guid>
 <pubDate>Wed, 16 Dec 2026 11:14:00 +0000</pubDate>
 <description><![CDATA[Die New York Times schließt einen KI-Lizenzvertrag mit Google. Der Urheberrechtsstreit des Verlags mit OpenAI und Microsoft dauert weiter an.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/0/3/shutterstock_453303865-d8452d09011df16d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>S3NS: So will Thales die souveräne Google-Cloud gegen US-Zugriffe absichern</title>
@@ -319,6 +387,7 @@
 <guid isPermaLink="false">d78c1935da</guid>
 <pubDate>Wed, 16 Dec 2026 11:06:00 +0000</pubDate>
 <description><![CDATA[Mit eigener Betreibergesellschaft, abgeschotteter Update-Schleuse und Notfallpuffer soll S3NS starten – mitten in der Debatte über hohe geopolitische Risiken.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/7/4/20261216_092718-a74f2d100899cb89.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>AI-Hulud: Dieser neuartige Virus zielt auf KI-Coding-Agenten</title>
@@ -326,6 +395,7 @@
 <guid isPermaLink="false">00469ff869</guid>
 <pubDate>Wed, 16 Dec 2026 11:04:00 +0000</pubDate>
 <description><![CDATA[IT-Security-Experten sind einem neuartigen Virus auf die Spur gekommen. Die AI-Hulud genannte Malware verbreitet sich über GitHub-Repositories.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/7/1/shutterstock_2290388447-c52a7de28d728ba4.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor</title>
@@ -333,6 +403,7 @@
 <guid isPermaLink="false">431d662c88</guid>
 <pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
 <description><![CDATA[KI-Assistenten suchen zunehmend im Auftrag von Menschen nach Produkten. Adobe CX Enterprise soll erkennen, was ein KI-Assistent auf einer Händlerseite vorhat.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/7/1/shutterstock_2633357099-c78edf08241df807.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Oracle verteilt 305 Softwareflicken am Dezember-Patchday</title>
@@ -340,6 +411,7 @@
 <guid isPermaLink="false">e0e6f34fce</guid>
 <pubDate>Wed, 16 Dec 2026 10:59:00 +0000</pubDate>
 <description><![CDATA[Oracle verteilt am Dezember-Patchday mehr als 300 Flicken, die teils kritische Sicherheitslücken in diverser Software schließen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/3/1/Oracle-Problem-Sicherheit-78d8bacfa443aefc.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>N-central: Schadcode-Attacken auf verwaltete Windows-PCs möglich</title>
@@ -347,6 +419,7 @@
 <guid isPermaLink="false">1b6ae5096a</guid>
 <pubDate>Wed, 16 Dec 2026 10:36:00 +0000</pubDate>
 <description><![CDATA[Angreifer können die Fernüberwachungs- und Verwaltungsplattform N-central attackieren. Noch fehlt der Patch für On-Premise-Installationen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/3/8/shutterstock_1864224370-c7e0ecf6cd31fed6.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten</title>
@@ -354,6 +427,7 @@
 <guid isPermaLink="false">9f679de4db</guid>
 <pubDate>Wed, 16 Dec 2026 10:27:00 +0000</pubDate>
 <description><![CDATA[Das BSI warnt auf Geräten, die mit der Malware Keenadu infiziert sind, mit einem Pop-up vor der Infektion. Der BfDI stimmt zu.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/5/4/2026-12-16-BSI-Meldung-Schadsoftware-Infektion_Keenadu-4fcb00247eb40758.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Xbox: USK verlängert Anerkennung für Jugendschutzsystem um drei Jahre</title>
@@ -361,6 +435,7 @@
 <guid isPermaLink="false">8bfd92f863</guid>
 <pubDate>Wed, 16 Dec 2026 09:54:00 +0000</pubDate>
 <description><![CDATA[Das Jugendschutzsystem der Xbox-Konsolen bleibt von der USK anerkannt. Derweil nutzen laut einer Umfrage mehr Eltern Jugendschutzeinstellungen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/8/6/shutterstock_1860770941-348a3ce8b0751f22.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Versuch: Kein KI-Modell kann vereinfachte Universen komplett beschreiben</title>
@@ -368,6 +443,7 @@
 <guid isPermaLink="false">f9ece08149</guid>
 <pubDate>Wed, 16 Dec 2026 09:47:00 +0000</pubDate>
 <description><![CDATA[Lässt man KI-Modelle Universen mit vereinfachten exotischen Physikgesetzen erforschen, trennt sich die Spreu vom Weizen. Das zeigt ein Experiment.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/0/3/shutterstock_1472679689-7f4930bf2b032817.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Lyria 4: Google baut seine Musik-KI zum Studioassistenten aus</title>
@@ -375,6 +451,7 @@
 <guid isPermaLink="false">c03ca8ab06</guid>
 <pubDate>Wed, 16 Dec 2026 09:37:00 +0000</pubDate>
 <description><![CDATA[Googles neues KI-Musikmodell Lyria 4 soll Passagen, Instrumentalspuren und Liedtexte gezielt ändern, ohne den restlichen Song anzutasten.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/9/0/Lyria-4_effekt_vignette-1c594de688cb9136.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Monitoring-Software Nagios XI: Angreifer können auf Passworthashes zugreifen</title>
@@ -382,6 +459,7 @@
 <guid isPermaLink="false">e3ab830bcc</guid>
 <pubDate>Wed, 16 Dec 2026 09:30:00 +0000</pubDate>
 <description><![CDATA[In der aktuellen Version von Nagios XI haben die Entwickler unter anderem zwei Sicherheitslücken geschlossen. Bislang gibt es keine Berichte zu Attacken.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/7/6/shutterstock_1862075341-6d718db0475394c5.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Bcachefs jetzt komplett in Rust</title>
@@ -389,6 +467,7 @@
 <guid isPermaLink="false">46810c47f1</guid>
 <pubDate>Wed, 16 Dec 2026 09:21:00 +0000</pubDate>
 <description><![CDATA[Bcachefs ist jetzt komplett in Rust geschrieben. Nach dem Umbau teilen sich Kernel-Modul und FUSE-Variante mehr Code.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/2/7/titel3_rust_js_digital__1__effekt_vignette-254ea8f359c38d78.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Alles verändert, nur nicht das Entscheidende: Ein Rückblick auf 2026</title>
@@ -396,6 +475,7 @@
 <guid isPermaLink="false">3f04a7608f</guid>
 <pubDate>Wed, 16 Dec 2026 09:11:00 +0000</pubDate>
 <description><![CDATA[Seit Monaten habe ich keine Zeile Code mehr von Hand geschrieben. Das, worauf es in der Softwareentwicklung ankommt, hat sich trotzdem nicht verändert.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/8/4/shutterstock_2691098877-df8cf09318e332a2.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern</title>
@@ -403,6 +483,7 @@
 <guid isPermaLink="false">a5b6cc4bce</guid>
 <pubDate>Wed, 16 Dec 2026 08:58:00 +0000</pubDate>
 <description><![CDATA[Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/2/3/shutterstock_2602293623-f08980add41e8127.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>CES: Antwort aufs iPhone Duo: Motorola teasert breites Foldable für die CES 2027 an</title>
@@ -410,6 +491,7 @@
 <guid isPermaLink="false">ada0aec190</guid>
 <pubDate>Wed, 16 Dec 2026 08:44:00 +0000</pubDate>
 <description><![CDATA[Motorola bereitet die Vorstellung seines eigenen breiten Foldables zur CES 2027 vor. Das Razr Flex 27 erinnert ans iPhone Duo und das Galaxy Z Fold 8.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/4/1/motorola-razr-flex-27_hero-cbb57a4dc930d56c.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>UBTech will humanoiden Walker-S3-Roboter in der Rettung einsetzen</title>
@@ -417,6 +499,7 @@
 <guid isPermaLink="false">0306475071</guid>
 <pubDate>Wed, 16 Dec 2026 08:40:00 +0000</pubDate>
 <description><![CDATA[UBTech plant, seinen humanoiden Walker S3 auch bei Rettungsmissionen einzusetzen, wie ein Demo-Video zeigt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/1/5/Walker_S3_Rettung-a5daa7fdec9216da.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter</title>
@@ -424,6 +507,7 @@
 <guid isPermaLink="false">2ad2c3fd8f</guid>
 <pubDate>Wed, 16 Dec 2026 08:15:00 +0000</pubDate>
 <description><![CDATA[Aktuell laufen Attacken auf Sicherheitslücken in OnlyOffice, NetScaler und VMware vCenter. Admins sollten rasch handeln.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-70050fcc1d8f0e72.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Firefox für Linux: Ein Skript für fünf Installationswege</title>
@@ -431,6 +515,7 @@
 <guid isPermaLink="false">cae151d273</guid>
 <pubDate>Wed, 16 Dec 2026 07:40:00 +0000</pubDate>
 <description><![CDATA[Fünf Installationswege, ein Terminalbefehl: Mozillas neues Skript wählt automatisch, wie es Firefox unter Linux installiert.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/8/9/Linux.width-1400-fb07ccec30e0f686.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Deutschlands Energieverbrauch fällt auf Rekordtief</title>
@@ -438,6 +523,7 @@
 <guid isPermaLink="false">48d41a4a68</guid>
 <pubDate>Wed, 16 Dec 2026 05:42:00 +0000</pubDate>
 <description><![CDATA[Deutschland verbraucht so wenig Energie wie seit der Wiedervereinigung nicht mehr. Doch der Rückgang verteilt sich höchst unterschiedlich auf die Energieträger.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/3/4/shutterstock_1026108619-b1c1cc03479bdfea.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Mittwoch: Millionenstrafe für Meta Platforms, Mac mini aus texanischer Fertigung</title>
@@ -445,6 +531,7 @@
 <guid isPermaLink="false">8edf9ad559</guid>
 <pubDate>Wed, 16 Dec 2026 05:15:00 +0000</pubDate>
 <description><![CDATA[Teure Abfuhr für Werbeprüfer + Verkauf US-produzierter Apple-PCs + Beschränkung des LinkedIn-Datenexports + Updates abgekündigter Microsoft-Apps + Bit-Rauschen]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/1/5/mittwoch-ed80ab7c6ae9cb92.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Bit-Rauschen, der Prozessor-Podcast: Quantensensoren messen supergenau</title>
@@ -452,6 +539,7 @@
 <guid isPermaLink="false">233fc071be</guid>
 <pubDate>Wed, 16 Dec 2026 05:10:00 +0000</pubDate>
 <description><![CDATA[Eine deutsche Start-up-Firma baut Quanten-Messtechnik für die Chipfertigung. In Folge 2025/25 des Podcasts Bit-Rauschen geht es auch um andere Super-Sensoren.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/1/5/1/5/Podcast_Bitrauschen_16_9-620594f3c6183ff3.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>„Avengers: Doomsday“: Seelenloser Slop</title>
@@ -459,6 +547,7 @@
 <guid isPermaLink="false">27461e23ae</guid>
 <pubDate>Wed, 16 Dec 2026 05:01:00 +0000</pubDate>
 <description><![CDATA[Marvel bringt Avengers, X-Men und die Fantastic Four zurück ins Kino. Leider fehlte dafür eine gute Idee: „Avengers: Doomsday“ ist seelenloser Slop.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/0/7/20261216-022237-53ee8991c2553a67.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Urheberrechtsabgabe: GMX streicht Österreichern die Gratis-Cloud</title>
@@ -466,6 +555,7 @@
 <guid isPermaLink="false">e9e7cf6b5d</guid>
 <pubDate>Wed, 16 Dec 2026 04:33:00 +0000</pubDate>
 <description><![CDATA[4 Gigabyte Online-Speicher gibt es bei gebührenfreien GMX-Konten gratis dazu. In Österreich ist bald Schluss damit. Grund ist eine neue Urheberrechtsabgabe.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/1/0/Harddrive-52622ff24d222511.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Apple liefert die ersten in den USA gebauten Mac mini aus</title>
@@ -473,6 +563,7 @@
 <guid isPermaLink="false">e88ecaccf8</guid>
 <pubDate>Wed, 16 Dec 2026 04:02:00 +0000</pubDate>
 <description><![CDATA[Die im texanischen Houston zusammengesetzten Mini-PCs mit M6- und M5-Pro-Chips sind für den US-Markt gedacht. Es kostet Apple mehr als 60 Milliarden US-Dollar.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/0/0/ternusmacmini-d1c9783929573d69.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Letzte Chance: LinkedIn beschränkt ab Sonntag den Kontaktexport</title>
@@ -480,6 +571,7 @@
 <guid isPermaLink="false">c8a257f240</guid>
 <pubDate>Tue, 15 Dec 2026 21:57:00 +0000</pubDate>
 <description><![CDATA[Wer eine Übersicht über seine LinkedIn-Kontakte herunterladen möchte, muss sich sputen. Ab Sonntag verschweigt LinkedIn die Informationen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/8/3/Uhr_Zeit-578fdc22559fe020.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Meta Platforms verhindert Überprüfung von Werbung: Millionenstrafe in Frankreich</title>
@@ -487,6 +579,7 @@
 <guid isPermaLink="false">3cc3fdc475</guid>
 <pubDate>Tue, 15 Dec 2026 21:03:00 +0000</pubDate>
 <description><![CDATA[Welche Online-Werbung wird von Menschen gesehen? Und in welchem Umfeld? Adloox wollte prüfen, Meta Platforms verweigerte. Jahre später gibt es eine Strafe.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/6/7/shutterstock_1969669600-e1d137baa74a541b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Top 10: Die beste Smartwatch mit EKG im Test – Herzgesundheit im Blick</title>
@@ -494,6 +587,7 @@
 <guid isPermaLink="false">531f815b01</guid>
 <pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
 <description><![CDATA[Vorhofflimmern bleibt oft unbemerkt, die richtige Gesundheitsuhr kann Hinweise darauf geben. Wir zeigen die besten Smartwatches mit EKG aus unseren Tests.]]></description>
+<enclosure url="https://ocdn.eu/pulscms-transforms/1/phfk9kpTURBXy9iZWUyOGUxMTA5ZmQ0NzgzMmRhNTRhNDNjY2QyMTdlYy5qcGeRlQLNBLDNAnbDw94AAaEwAg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>i-Kfz-App ist bereit für den digitalen Führerschein</title>
@@ -501,6 +595,7 @@
 <guid isPermaLink="false">6d5ffb0291</guid>
 <pubDate>Tue, 15 Dec 2026 17:51:00 +0000</pubDate>
 <description><![CDATA[Am Mittwoch will die Bundesregierung den digitalen Führerschein offiziell vorstellen, die i-Kfz-App ist jetzt schon so weit.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/2/6/Screenshot_2026-12-15_at_18.12.19-d251b2fea2afc2d5.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht</title>
@@ -508,6 +603,7 @@
 <guid isPermaLink="false">59310a6e82</guid>
 <pubDate>Tue, 15 Dec 2026 16:54:00 +0000</pubDate>
 <description><![CDATA[Das EU-Parlament hat Zahlungsdiensteverordnung und PSD3 verabschiedet: mehr Betrugsschutz, Transparenz und Pflichten für Banken und Plattformen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/2/9/4/shutterstock_2258159717-f89d14f906d360e7.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Vernetzte Medizingeräte: Warum der Standard SDC im Klinikalltag kaum ankommt</title>
@@ -515,6 +611,7 @@
 <guid isPermaLink="false">779e37d8b0</guid>
 <pubDate>Tue, 15 Dec 2026 16:25:00 +0000</pubDate>
 <description><![CDATA[An Klinikbetten hängen Geräte vieler Hersteller, die kaum miteinander sprechen. Der Standard SDC soll das ändern – doch der Weg in den Klinikalltag ist lang.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/0/1/6/Press-release-delier-D-3344-2024-1024x683-e2165ebfe5fc3655.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>BetterSPICE: Schaltungssimulator lässt Mikrocontroller-Code live mitlaufen</title>
@@ -522,6 +619,7 @@
 <guid isPermaLink="false">37ba4b070b</guid>
 <pubDate>Tue, 15 Dec 2026 16:18:00 +0000</pubDate>
 <description><![CDATA[BetterSPICE simuliert Schaltungen live beim Zeichnen und integriert Mikrocontroller. Im Browser oder als Desktop-App, kostenlos.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/1/6/4/Aufimachi-f5f364f90d3e3340.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Private Cloud Compute: Apple rüstet angeblich KI-Server massiv auf</title>
@@ -529,6 +627,7 @@
 <guid isPermaLink="false">abd48d1e63</guid>
 <pubDate>Tue, 15 Dec 2026 15:20:00 +0000</pubDate>
 <description><![CDATA[Laut einem Bericht will Apple 2027 seine Private Cloud Compute deutlich aufrüsten. Sie läuft bislang teils noch auf dem M2 Ultra.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/2/0/6/sstk-2796378879-das-siri-ai-logo-wird-am-8-juni-2026-in-bangalor-066061547b651f86.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>BKW-Speicher Maxxisun Maxxicharge V2+ im Test: 6900 Watt ins Haus – legal!</title>
@@ -536,6 +635,7 @@
 <guid isPermaLink="false">019d3bf3ab</guid>
 <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
 <description><![CDATA[Der Maxxicharge V2+ verbindet Solar- und Netzladen mit viel Ausbaureserve. Akkus der Vorgänger bleiben nutzbar. Sieht so das perfekte BKW aus?]]></description>
+<enclosure url="https://ocdn.eu/pulscms-transforms/1/Y5Rk9kpTURBXy8wMTI2ZGJhYzYyODg1MmM3NWFkZTQxZDdiNDM2YmEzZi5qcGeRlQLNBLDNAnbDw94AAaEwAg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Eclipse S-CORE 1.0: Autobranche veröffentlicht Open-Source-Plattform</title>
@@ -543,6 +643,7 @@
 <guid isPermaLink="false">a60b5f2bd2</guid>
 <pubDate>Tue, 15 Dec 2026 14:34:00 +0000</pubDate>
 <description><![CDATA[Die Eclipse Foundation veröffentlicht Eclipse S-CORE 1.0 – eine gemeinsam von Autoherstellern und Zulieferern entwickelte Open-Source-Plattform für Fahrzeuge.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/7/2/shutterstock_1095831881-593a5e2ddc10e19d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Digital Health: Digitalministerium will „Gesundheits-KI Made in Germany“</title>
@@ -550,6 +651,7 @@
 <guid isPermaLink="false">5edd1042bd</guid>
 <pubDate>Tue, 15 Dec 2026 13:30:00 +0000</pubDate>
 <description><![CDATA[Robert Heinrich vom Digitalministerium sieht große Chancen für Gesundheits-KI. Er fordert besser nutzbare Daten und mehr Rechenleistung.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/7/0/IMG_3139-56eb36df6d953f35.JPG?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Radlader fährt auf zwei Rädern: Wie KI einem Baufahrzeug Tricks beibringt</title>
@@ -557,6 +659,7 @@
 <guid isPermaLink="false">ac650d1c3f</guid>
 <pubDate>Tue, 15 Dec 2026 13:29:00 +0000</pubDate>
 <description><![CDATA[Forscher der ETH Zürich haben einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Das war mithilfe von Reinforcement Learning möglich.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/7/4/Radlader-Tricks-KI-Lorentz_et_al_-_Science_Robotics-DOI-10.1126_scirobotics.aef089-05c20e1ea2974a85.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>THG-Quote steigt auf 17,5 Prozent: ADAC erwartet keinen THG-Aufschlag</title>
@@ -564,6 +667,7 @@
 <guid isPermaLink="false">1640f81822</guid>
 <pubDate>Tue, 15 Dec 2026 13:24:00 +0000</pubDate>
 <description><![CDATA[Die THG-Quote steigt 2027 kräftig, Branchenvertreter warnen vor teurerem Sprit. Der ADAC hält das für unbegründet, ohne konkrete Marktdaten zu nennen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/4/6/zwischenablage-20261215-121744_ausschnitt-2d5fe31b3639d261.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Thunderbird für Android: So sieht der neue Kalender aus</title>
@@ -571,6 +675,7 @@
 <guid isPermaLink="false">9dc09d21eb</guid>
 <pubDate>Tue, 15 Dec 2026 13:23:00 +0000</pubDate>
 <description><![CDATA[Der Entwurf für Thunderbirds Android-Kalender ist fast fertig. Im Hochformat soll er wahlweise einen Tag, drei Tage oder eine Terminliste zeigen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/6/6/thunderbird_kalender-c2c736217ed5234a.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Mercedes-AMG GLC 53 4MATIC elektrisch vorgestellt: Das Wettrüsten geht weiter</title>
@@ -578,6 +683,7 @@
 <guid isPermaLink="false">c6253bdd21</guid>
 <pubDate>Tue, 15 Dec 2026 13:21:00 +0000</pubDate>
 <description><![CDATA[Mercedes stattet den derzeit sehr erfolgreichen elektrischen GLC nun mit bis zu 500 kW Antriebsleistung aus. Damit ist er kaum langsamer als die Limousinen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/4/0/01-e6a01bb396bf425f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>EU-Parlament stimmt für Lockerung des „Verbrenner-Aus“</title>
@@ -585,6 +691,7 @@
 <guid isPermaLink="false">cd941f1837</guid>
 <pubDate>Tue, 15 Dec 2026 13:08:00 +0000</pubDate>
 <description><![CDATA[Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden? Deutlich mehr als bislang vorgesehen, wenn es nach den Abgeordneten geht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/3/2/VW_Motor-4ccf27829e1b0b88.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Windows-Updates: Hotpatching-Maschinen erhalten ungeplantes Update</title>
@@ -592,6 +699,7 @@
 <guid isPermaLink="false">6d1b256db1</guid>
 <pubDate>Tue, 15 Dec 2026 12:59:00 +0000</pubDate>
 <description><![CDATA[Microsoft räumt Probleme mit den Patches aus dem Dezember auf Hotpatch-Maschinen aus. Cloud Rebuild bekommt zudem Datenbereinigung.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/8/9/win2-dffd0e5803b253a3.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>1.1.1.1 fällt in Belgien weg: Was Nutzer jetzt prüfen sollten</title>
@@ -599,6 +707,7 @@
 <guid isPermaLink="false">9882d829a1</guid>
 <pubDate>Tue, 15 Dec 2026 12:43:00 +0000</pubDate>
 <description><![CDATA[Cloudflare und OpenDNS verlassen Belgien: Ein Gericht verpflichtet DNS-Resolver zu Pirateriesperren, bei Verstoß drohen bis zu 100.000 Euro Strafe am Tag.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/8/7/shutterstock_1125949817-fefe8ce5a6951887.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Zahlen, bitte! Nahe Route 12 – Ursprung des weltberühmten XP-Hintergrundbilds</title>
@@ -606,6 +715,7 @@
 <guid isPermaLink="false">dbe842e9ad</guid>
 <pubDate>Tue, 15 Dec 2026 12:37:00 +0000</pubDate>
 <description><![CDATA[Charles O’Rear, Fotograf des berühmten XP-Hügels, ist gestorben. Wir erzählen daher noch einmal die Geschichte des meistgesehenen Windows-Hintergrundbilds.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/7/3/Overlay_Zahlenbitte_1_143_-8816eb77583009eb-1a95436cec05ba2f.webp?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/webp"/>
 </item>
 <item>
 <title>VMware-Support: Broadcom sperrt KB-Artikel hinter Login-Pflicht</title>
@@ -613,6 +723,7 @@
 <guid isPermaLink="false">1749851e23</guid>
 <pubDate>Tue, 15 Dec 2026 12:24:00 +0000</pubDate>
 <description><![CDATA[Früher reichte meist eine Google-Suche. Jetzt verlangt Broadcom für VMware-Supportartikel ein Enterprise-Konto mit passender Produktberechtigung.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/8/0/shutterstock_1224746881_ausschnitt-6d8ca485c287a365.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Modellpflege für die Triumph Tiger 900: Mehr Kraft, Komfort und Assistenz</title>
@@ -620,6 +731,7 @@
 <guid isPermaLink="false">daa49806c3</guid>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description><![CDATA[Triumph überarbeitet die Reiseenduro Tiger 900 und gibt ihr mehr Kraft und Komfort, drei Versionen, Radar und ein 7-Zoll-Touchscreen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/1/9/01-54528eaa8bb9c721.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>State of CMS: WordPress verliert, stirbt aber nicht</title>
@@ -627,6 +739,7 @@
 <guid isPermaLink="false">a596b2eb37</guid>
 <pubDate>Tue, 15 Dec 2026 11:42:00 +0000</pubDate>
 <description><![CDATA[Jeder Vierte wechselte 2026 sein CMS – die Hälfte davon weg von WordPress. Und 92 Prozent setzen inzwischen KI ein.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/5/1/shutterstock_1301676742-004ab1aa7dc6fecc.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>EU: grünes Licht für Teslas neues Fahrassistenzsystem</title>
@@ -634,6 +747,7 @@
 <guid isPermaLink="false">698bf52035</guid>
 <pubDate>Tue, 15 Dec 2026 10:57:00 +0000</pubDate>
 <description><![CDATA[Jahre nach dem US-Start steht Teslas verbessertes Fahrassistenzsystem kurz vor der Zulassung in der gesamten EU: Ein Fachausschuss spricht sich dafür aus.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/5/0/040-f4c4aa5ff521532b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Collabora Office: Vom Browser auf den Desktop</title>
@@ -641,6 +755,7 @@
 <guid isPermaLink="false">4401b28aa5</guid>
 <pubDate>Tue, 15 Dec 2026 10:19:00 +0000</pubDate>
 <description><![CDATA[Collabora Office für den Desktop für Unternehmen ist da: Das Paket kombiniert Offline-Arbeit mit Echtzeit-Kollaboration und unterstützt mehrere Cloudanbieter.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/4/4/Collabora-Office-for-Desktop-Enterprise-Background-3-2048x1152-4266b965e9e4ea09.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Gemini Agent ist Googles Antwort auf dots, Muse und Claude Duet</title>
@@ -648,6 +763,7 @@
 <guid isPermaLink="false">2b3ab6d337</guid>
 <pubDate>Tue, 15 Dec 2026 10:12:00 +0000</pubDate>
 <description><![CDATA[Gemini Agent, Googles persönlicher KI-Agent, ist kostenlos nutzbar und eng mit Googles Diensten verzahnt. Deutschland bleibt vorerst außen vor.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/9/5/2/google-gemini-shutterstock-b6ad79f9c613a260.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Angreifer fälschten über 100 Marken durch Exchange-Online-Spoofing-Lücke</title>
@@ -655,6 +771,7 @@
 <guid isPermaLink="false">cf120c3a3a</guid>
 <pubDate>Tue, 15 Dec 2026 09:56:00 +0000</pubDate>
 <description><![CDATA[Seit Oktober lief eine Phishing-Kampagne, die mehr als 100 Marken gefälscht hat. Das gelang durch eine Exchange-Online-Schwachstelle.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/7/6/shutterstock_2209661657-4b7d5936d8259df9.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Selbstheilende Polymere ermöglichen flexible Gitterstrukturen im 3D-Druck</title>
@@ -662,6 +779,7 @@
 <guid isPermaLink="false">fc476fdfa2</guid>
 <pubDate>Tue, 15 Dec 2026 09:19:00 +0000</pubDate>
 <description><![CDATA[3D-gedruckte Objekte weisen herkömmlicherweise spezifische Eigenschaften auf. Wie können sie nachträglich verändert werden?]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/0/3/3d-Struktur-8c81b9f1d68a5f40.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Software Testing: Der KI-Agent bekam den Test nicht grün, also änderte er ihn</title>
@@ -669,6 +787,7 @@
 <guid isPermaLink="false">bc04bbd011</guid>
 <pubDate>Tue, 15 Dec 2026 09:14:00 +0000</pubDate>
 <description><![CDATA[Wie Test First mit KI-Agenten gelingt und warum Tests und Features strikt getrennt bleiben müssen, erklärt Jonas Wangelin im Gespräch.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/0/1/test-first-agentische-entwicklung-2560x1440-7c20f7d3ce63253d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus</title>
@@ -676,6 +795,7 @@
 <guid isPermaLink="false">1d840644d1</guid>
 <pubDate>Tue, 15 Dec 2026 09:11:00 +0000</pubDate>
 <description><![CDATA[Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/4/6/apksim-mac-8ff4d4dc84b2c8b5.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>„Star Trek“: HBO arbeitet offenbar an einer neuen Serie</title>
@@ -683,6 +803,7 @@
 <guid isPermaLink="false">618ce7cf3a</guid>
 <pubDate>Tue, 15 Dec 2026 09:02:00 +0000</pubDate>
 <description><![CDATA[HBO spricht laut Deadline mit Autoren über eine neue „Star Trek“-Serie. Der bisherige Franchise-Chef Alex Kurtzman verlässt derweil CBS Studios.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/6/3/shutterstock_2711542077-1b8f5b697c88a4e4.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>UEFI-Zwang: Microsoft wirft Legacy-BIOS-Unterstützung über Bord</title>
@@ -690,6 +811,7 @@
 <guid isPermaLink="false">67841cdbe0</guid>
 <pubDate>Tue, 15 Dec 2026 08:33:00 +0000</pubDate>
 <description><![CDATA[Künftige Windows-Versionen unterstützen kein Legacy-BIOS mehr. Grund ist die fehlende Secure-Boot-Unterstützung. UEFI wird Pflicht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/8/1/2025-05-14-Collage-Windows-Update-de1504bc13aec2ff.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Neue ChatGPT-Funktion steuert Computer in Echtzeit</title>
@@ -697,6 +819,7 @@
 <guid isPermaLink="false">556707c35f</guid>
 <pubDate>Tue, 15 Dec 2026 08:25:00 +0000</pubDate>
 <description><![CDATA[Mit Skydive beschleunigt OpenAI die Computersteuerung durch ChatGPT. Privatkunden in der EU müssen sich noch gedulden.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/5/3/OpenAI-Skydive-36d6aa601d1f2981.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Warum die Gitex in Dubai boomt, während sie in Berlin scheiterte</title>
@@ -704,6 +827,7 @@
 <guid isPermaLink="false">5341773823</guid>
 <pubDate>Tue, 15 Dec 2026 08:20:00 +0000</pubDate>
 <description><![CDATA[Gitex ist eine IT-Messe vor allem für den Mittleren Osten, bietet aber viel allgemein Interessantes. heise online war vor Ort und quetschte sich in die Metro.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/0/7/Titel_Option1-1d969c55b10126ef.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>FreeBSD 15.2: 10 GBit/s mit Realtek – ohne Zusatzpaket</title>
@@ -711,6 +835,7 @@
 <guid isPermaLink="false">a7bd079b55</guid>
 <pubDate>Tue, 15 Dec 2026 07:25:00 +0000</pubDate>
 <description><![CDATA[FreeBSD 15.2 bringt einen neuen Realtek-Treiber und verbessert SR-IOV. Wine und Proton können Threads nun direkt im Kernel synchronisieren.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/7/5/shutterstock_455827546_ausschnitt-f5a76ebfa492749f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Microsoft verpennt Support-Ende und deinstalliert MS365-App-Updates</title>
@@ -718,6 +843,7 @@
 <guid isPermaLink="false">6b7105cf37</guid>
 <pubDate>Tue, 15 Dec 2026 06:50:00 +0000</pubDate>
 <description><![CDATA[Aus Versehen hat Microsoft Updates für MS365-Apps auf nicht mehr unterstütztem Windows verteilt. Nun deinstalliert Microsoft sie.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/6/2/shutterstock_2108335628-6216df12420aae70.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>EU-Abgeordnete: Öffentliche Gelder sollen an „Made in Europe“ gekoppelt werden</title>
@@ -725,6 +851,7 @@
 <guid isPermaLink="false">25ff43fe9c</guid>
 <pubDate>Tue, 15 Dec 2026 06:41:00 +0000</pubDate>
 <description><![CDATA[Mit dem Industrial Accelerator Act soll die europäische Industrie vor Konkurrenz aus China und den USA geschützt werden.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/5/8/30-f8e27fb505baa00c.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Dienstag: Neues Design für Euro-Scheine steht fest, Niederlage für Apple</title>
@@ -732,6 +859,7 @@
 <guid isPermaLink="false">421b7bda87</guid>
 <pubDate>Tue, 15 Dec 2026 05:15:00 +0000</pubDate>
 <description><![CDATA[EZB wählt Design für Euro-Banknoten + Apple blitzt beim Supreme Court ab + Nvidia mit Mietmodell + Preisvergleichsportale unter Druck + Wero an der Ladenkasse]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/2/6/Wochentage-source-sans-ba5c6301577dbba1.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Aus für GSM in Frankreich</title>
@@ -739,6 +867,7 @@
 <guid isPermaLink="false">e601f6ada6</guid>
 <pubDate>Tue, 15 Dec 2026 04:44:00 +0000</pubDate>
 <description><![CDATA[Die letzten französischen GSM-Netze gehen am Dienstag außer Betrieb. Vorgeschrieben wäre das nicht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/3/9/Mobilfunk-0fba95ebc50f2ed1.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>300 Server offline: Schlag gegen Ransomwarebande Akira</title>
@@ -746,6 +875,7 @@
 <guid isPermaLink="false">034f3f8b3f</guid>
 <pubDate>Tue, 15 Dec 2026 04:05:00 +0000</pubDate>
 <description><![CDATA[3 Jahre Vorbereitung, koordinierte Zugriffe in 13 Ländern: Behörden beschlagnahmen Hunderte Server und Millionen in Kryptowährung der Ransomwarebande Akira.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/3/4/261214-AKIRA-4.jpeg-dc8e17473410be45.webp?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/webp"/>
 </item>
 <item>
 <title>Design für die nächste Serie von Euro-Banknoten steht fest</title>
@@ -753,6 +883,7 @@
 <guid isPermaLink="false">5b42319300</guid>
 <pubDate>Mon, 14 Dec 2026 21:23:00 +0000</pubDate>
 <description><![CDATA[Der EZB-Rat entscheidet sich für den Entwurf eines Regensburger Designerpaars. Die ersten neuen Banknoten sollen Anfang der 2030er Jahre in Umlauf kommen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/1/2/20261214_Banknotes-design-reveal__FXA2564-d718a04efd90b72b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>12V-2x-6-Kabel mit Lastverteilung und Notabschaltung</title>
@@ -760,6 +891,7 @@
 <guid isPermaLink="false">a7b963e813</guid>
 <pubDate>Mon, 14 Dec 2026 20:35:00 +0000</pubDate>
 <description><![CDATA[Ein spezielles Kabel von Thermal Grizzly soll schmelzende Stecker bei Grafikkarten und Netzteilen verhindern. Es ist nicht gerade billig.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/0/4/WireBalance-Aufrmacher-e5302e9e86b2317b.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Google Shopping: „Todesurteil“ für unabhängige Preisvergleichsportale?</title>
@@ -767,6 +899,7 @@
 <guid isPermaLink="false">19fb56243c</guid>
 <pubDate>Mon, 14 Dec 2026 20:32:00 +0000</pubDate>
 <description><![CDATA[Jahrelang kämpften Preisvergleicher um faire Behandlung bei Google. Nun warnt ein Ex-Idealo-Manager vor einem „Todesurteil“ durch Googles DMA-Umbau.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/8/7/shutterstock_1711140016-5f7e852e0ba02825.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Niederlage für Apple: Oberstes Gericht der USA lehnt Einspruch ab</title>
@@ -774,6 +907,7 @@
 <guid isPermaLink="false">6bf2155b3f</guid>
 <pubDate>Mon, 14 Dec 2026 20:07:00 +0000</pubDate>
 <description><![CDATA[Der US Supreme Court wird Apple im Patentstreit um eine Blutsauerstoffmessfunktion der Apple Watch nicht anhören. Die Umgehungslösung bleibt somit bestehen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/8/9/United_States_Supreme_Court_Building_on_a_Clear_Day-f2e17da5577f18ad.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Die 10 besten In-Ear-Kopfhörer im Test – Technics vor Airpods Pro 3, Sony &amp; JBL</title>
@@ -781,6 +915,7 @@
 <guid isPermaLink="false">3c7e29596c</guid>
 <pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
 <description><![CDATA[Wir haben fast 50 In-Ear-Kopfhörer getestet. Hier sind die zehn besten, von Hi-Res bis zum ANC-Modell für unter 50 Euro.]]></description>
+<enclosure url="https://ocdn.eu/pulscms-transforms/1/gmok9kpTURBXy8xZWQ2Zjg4NDk4MTZmYTFjYmMzZTIyN2UxOTFkYjMwMi5qcGeSlQPNAuXNBEnNB_fNBByVAs0EsM0CdsPD3gABoTAC" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>iOS 27.3: Diese Neuerungen gibt es jetzt für iPhone &amp; Co.</title>
@@ -788,6 +923,7 @@
 <guid isPermaLink="false">b75f1271d2</guid>
 <pubDate>Mon, 14 Dec 2026 18:19:00 +0000</pubDate>
 <description><![CDATA[Mit den Updates liefert Apple neue Funktionen – auch umstrittene. Im Zentrum stehen das iPhone Duo und KI, in Deutschland fehlt manches davon.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/1/2/shutterstock_1739408351-a3e075244d073095.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Rhysida-Hack: ITDZ kritisiert Crowdstrike-Einsatz der Senatskanzlei</title>
@@ -795,6 +931,7 @@
 <guid isPermaLink="false">aac9448acf</guid>
 <pubDate>Mon, 14 Dec 2026 17:10:00 +0000</pubDate>
 <description><![CDATA[Monate nach dem Angriff von Rhysida auf die Berliner Verwaltungs-IT wird weiter über Ausmaß und Krisenmanagement gestritten.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/3/3/shutterstock_2353324769-8739658abfc88d57.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>KI-Hardware: Nvidia plant Mietmodell für einige Cloud-Betreiber</title>
@@ -802,6 +939,7 @@
 <guid isPermaLink="false">0d7219ffa8</guid>
 <pubDate>Mon, 14 Dec 2026 16:36:00 +0000</pubDate>
 <description><![CDATA[Nvidia will KI-Chips teils nur noch vermieten. Für Neoclouds ist das eine Chance, Großanbieter dürfen jedoch eher die laufende Abokosten fürchten.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/3/2/shutterstock_1606529806-faa2a0bf1b0bf81c.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Fehlerhafte Firmware: Ältere Micron-SSDs quittieren ohne Update den Dienst</title>
@@ -809,6 +947,7 @@
 <guid isPermaLink="false">e0c65def67</guid>
 <pubDate>Mon, 14 Dec 2026 16:32:00 +0000</pubDate>
 <description><![CDATA[Die Firmware einiger Micron-SSDs enthält einen fehlerhaften Zähler, der nach 65.535 Betriebsstunden zum Leistungseinbruch führt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/4/3/41CongeKZUL_effekt_rand-5c14fb192c213468.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Apple klagt gegen Milliardenstrafe wegen App-Store-Regeln</title>
@@ -816,6 +955,7 @@
 <guid isPermaLink="false">d23a79922b</guid>
 <pubDate>Mon, 14 Dec 2026 16:29:00 +0000</pubDate>
 <description><![CDATA[Vor dem EU-Gericht in Luxemburg wurde mündlich über Apples Klage gegen die 1,84-Milliarden-Euro-Strafe wegen App-Store-Praktiken verhandelt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/9/6/shutterstock_2050120502-437afb8fb519cf1f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>EU-Blaupause gegen Desinformation: Mehr Resilienz und neue Russland-Sanktionen</title>
@@ -823,6 +963,7 @@
 <guid isPermaLink="false">8873fc5cdd</guid>
 <pubDate>Mon, 14 Dec 2026 16:27:00 +0000</pubDate>
 <description><![CDATA[Brüssel will Manipulationen im Informationsraum systematischer begegnen und setzt auf Vertrauen, Früherkennung sowie schärfere Sanktionen gegen Kreml-Akteure.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/5/4/shutterstock_2431357105-e4fc6777dfe939ed.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Indien: Gericht weist Volkswagen-Klage gegen Milliardenforderung zurück</title>
@@ -830,6 +971,7 @@
 <guid isPermaLink="false">52f7f61b8c</guid>
 <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
 <description><![CDATA[Volkswagen will eine milliardenschwere Steuernachforderung in Indien abwehren, doch das Obergericht in Mumbai weist die Klage zurück.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/5/0/25-7249055048a8c757.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Bahnchefin räumt anhaltende Probleme im Konzern ein</title>
@@ -837,6 +979,7 @@
 <guid isPermaLink="false">ffa6ed83aa</guid>
 <pubDate>Mon, 14 Dec 2026 14:14:00 +0000</pubDate>
 <description><![CDATA[Marodes Netz, Baustellen, unpünktliche Fernzüge: Kurz vor Ende eines „fordernden Jahres“ wendet sich Bahnchefin Evelyn Palla an die Belegschaft.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/3/5/DB222179-7e53e6fe78695409.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>AWS testet den Antwortturbo: Bis zu 2200 Token pro Sekunde bei Ergo</title>
@@ -844,6 +987,7 @@
 <guid isPermaLink="false">6292c578a0</guid>
 <pubDate>Mon, 14 Dec 2026 14:07:00 +0000</pubDate>
 <description><![CDATA[Ein Zusatzchip für schnellere KI-Antworten, sechs weitere Graviton5-Instanzen und die siebte Nitro-Generation: AWS baut seine eigenen Chipfamilien aus.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/0/3/Trainium3SR-d62573708568eb02.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | TheA1200 im Test: Wie viel Amiga im neuen, großen Amiga steckt</title>
@@ -851,6 +995,7 @@
 <guid isPermaLink="false">5bbca68dd3</guid>
 <pubDate>Mon, 14 Dec 2026 14:05:00 +0000</pubDate>
 <description><![CDATA[Nach dem TheA500 Mini folgt ein Amiga 1200 in Originalgröße mit vollwertiger Tastatur. Wir testen, wie nahe der TheA1200 dem vielseitigen Heimcomputer kommt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/4/8/4/1/4/6/3/A1200Fotoaufmacher-wod_scaled-7136cdf7c83c74b6.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom</title>
@@ -858,6 +1003,7 @@
 <guid isPermaLink="false">32f27079bb</guid>
 <pubDate>Mon, 14 Dec 2026 14:00:00 +0000</pubDate>
 <description><![CDATA[Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/1/9/7/heise_Podcasts_KIUpdate_ho_16_9-794748bc52f173fd.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>heise+ | Geländewagen Geely Project K011: Defender-Gegner kommt nach Europa</title>
@@ -865,6 +1011,7 @@
 <guid isPermaLink="false">110344668a</guid>
 <pubDate>Mon, 14 Dec 2026 13:05:00 +0000</pubDate>
 <description><![CDATA[Mit dem K011 will Geely den Geländewagen von Land Rover und Mercedes Konkurrenz machen. Die technischen Daten sind beeindruckend.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/1/4/3/haben-defender-g-klasse-und-land-cruiser-jetzt-ausgedient-te-0-21__2_-757d4dead7ea57d1.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Android 18 soll kontaktloses Bezahlen sicherer machen</title>
@@ -872,6 +1019,7 @@
 <guid isPermaLink="false">b6e8347143</guid>
 <pubDate>Mon, 14 Dec 2026 12:54:00 +0000</pubDate>
 <description><![CDATA[Android 18 soll beim kontaktlosen Bezahlen sicherer werden. Google baut einen Schutz gegen NFC-Relay-Phishing-Angriffe ein.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/2/1/3/Bildschirmfoto_2026-12-05_um_11.20.21_effekt_vignette-4a2e962da9a7d088.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Webserver Apache und nginx: Updates stopfen Sicherheitslecks</title>
@@ -879,6 +1027,7 @@
 <guid isPermaLink="false">158edd449f</guid>
 <pubDate>Mon, 14 Dec 2026 12:48:00 +0000</pubDate>
 <description><![CDATA[Apache schließt teils kritische Lücken im gleichnamigen Webserver. Nginx stopft ebenfalls Lücken, jedoch nur mittelschwere.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/2/5/0/2026-05-06-Apache-http-server-Sicherheit-Problem-569dd9126f873a6f.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Wero startet an der Ladenkasse: Praxistest bei Edeka</title>
@@ -886,6 +1035,7 @@
 <guid isPermaLink="false">e9b023b798</guid>
 <pubDate>Mon, 14 Dec 2026 11:52:00 +0000</pubDate>
 <description><![CDATA[Mit Wero kann man nun auch an der Ladenkasse bezahlen. Den Start macht Edeka in der hauseigenen App. Wir haben uns das Verfahren angesehen und ordnen ein.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/6/2/shutterstock_2662120999-5a9d2b1736fbc13b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>AWS sucht Schlupflöcher in den Regeln für KI-Agenten</title>
@@ -893,6 +1043,7 @@
 <guid isPermaLink="false">4372007279</guid>
 <pubDate>Mon, 14 Dec 2026 11:33:00 +0000</pubDate>
 <description><![CDATA[Mit Greenlight will AWS Regeln für KI-Agenten vor dem Einsatz mathematisch prüfen. Zudem erhalten Agenten eigene Identitäten in IAM.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/1/4/0/26-IDP-NON-AWSGreenlightThumbnail-SocialMedia-YouTube-Illustration-en-US-1280x720-FINAL.2fd66c08f83d083925352c02ea329da16715a626-5e9662ad021a9013.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>MIT: Roboter navigiert ohne GPS mittels geografischer Kartierung</title>
@@ -900,6 +1051,7 @@
 <guid isPermaLink="false">3f93a3b42f</guid>
 <pubDate>Mon, 14 Dec 2026 11:26:00 +0000</pubDate>
 <description><![CDATA[Ohne GPS geht bei der Navigation kaum etwas. Das MIT ändert das mit einer speziellen Art der Cross-View-Geolokalisierung.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/1/0/9/MIT_Meridian-a89a0e40e8d950ee.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>1000 US-Dollar gespendet, 60 angekommen: GitHub zahlt Maintainern nach</title>
@@ -907,6 +1059,7 @@
 <guid isPermaLink="false">eed463e3c7</guid>
 <pubDate>Mon, 14 Dec 2026 10:58:00 +0000</pubDate>
 <description><![CDATA[Bei einmaligen Spenden landete in einigen Fällen nur der Gebührenanteil oder gar nichts bei den Empfängern. GitHub hat den Fehler behoben und zahlt nach.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/0/0/shutterstock_1569354004-42eff2fc6e8e8a4b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Teils kritische Lücken in Citrix NetScaler und SecurAccess gestopft</title>
@@ -914,6 +1067,7 @@
 <guid isPermaLink="false">36e545d1e5</guid>
 <pubDate>Mon, 14 Dec 2026 10:28:00 +0000</pubDate>
 <description><![CDATA[Citrix hat seinen ersten Patchday begangen und stopft diverse Sicherheitslücken in mehreren Produkten. Einige ermöglichen Codeeinschleusung.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/9/9/7/shutterstock_2200566215-e0765c8d767a7163.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

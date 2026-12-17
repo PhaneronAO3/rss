@@ -33,7 +33,8 @@ def rss(title, link, desc, entries):
            f"<title>{escape(title)}</title>", f"<link>{escape(link)}</link>",
            f"<description>{escape(desc)}</description>", f"<lastBuildDate>{now}</lastBuildDate>"]
     for e in entries:
-        img = e.get("img") or ""
+        # every item carries an image, otherwise Feeder fetches the article page
+        img = e.get("img") or f"{BASE}/img/placeholder.png"
         ext = img.split("?")[0].rsplit(".", 1)[-1].lower()
         mime = {"png": "image/png", "webp": "image/webp", "gif": "image/gif"}.get(ext, "image/jpeg")
         enc = [f'<enclosure url={quoteattr(img)} length="0" type="{mime}"/>'] if img else []
@@ -79,7 +80,7 @@ def main():
     dropped = []
     for e in rows:
         if e["decision"] == "drop" and e["seen"] >= dcut:
-            dropped.append({**e, "img": "", "title": f"[{names.get(e['feed'], e['feed'])}] {e['title']}",
+            dropped.append({**e, "title": f"[{names.get(e['feed'], e['feed'])}] {e['title']}",
                             "html": f"<p><b>Aussortiert:</b> {escape(e['reason'])}</p>"})
     # The dropped articles are deliberately not a feed: a reader app would mix
     # them into its overview. They are only listed on a page opened on purpose.

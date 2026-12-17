@@ -4,13 +4,30 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 11:18:46 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:43:26 +0000</lastBuildDate>
+<item>
+<title>TeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien</title>
+<link>https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html</link>
+<guid isPermaLink="false">1f704f6168</guid>
+<pubDate>Thu, 17 Dec 2026 11:18:00 +0000</pubDate>
+<description><![CDATA[TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/5/8/shutterstock_1460605943-e2d3f450bf4ebcba.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken</title>
+<link>https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html</link>
+<guid isPermaLink="false">cbd623bf11</guid>
+<pubDate>Thu, 17 Dec 2026 11:07:00 +0000</pubDate>
+<description><![CDATA[Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/7/7/Gemini-Titanium-1f86087c64f0d41c.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
 <item>
 <title>Angriffe auf 22 Lücken etwa in Cisco ASA, FortiWeb, Veeam und SAP</title>
 <link>https://www.heise.de/news/Angriffe-auf-22-Luecken-etwa-in-Cisco-ASA-FortiWeb-Veeam-und-SAP-11563882.html</link>
 <guid isPermaLink="false">19ed914acf</guid>
 <pubDate>Thu, 17 Dec 2026 08:21:00 +0000</pubDate>
 <description><![CDATA[Die US-Behörde CISA hat in der Nacht Angriffe auf 22 Lücken gemeldet. Ziel sind etwa Backupsoftware, Firewalls und Webserver.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/2/0/2025-05-16-0101-Attack-bf65638d596f5b4b.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren</title>
@@ -18,6 +35,7 @@
 <guid isPermaLink="false">3ca37b87be</guid>
 <pubDate>Wed, 16 Dec 2026 20:06:00 +0000</pubDate>
 <description><![CDATA[Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/4/8/Grenze-bbfa749c388ec72d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Verbreitung und Risiken von ECC mit 256 Bit</title>
@@ -25,6 +43,7 @@
 <guid isPermaLink="false">956d2cb895</guid>
 <pubDate>Wed, 16 Dec 2026 16:55:00 +0000</pubDate>
 <description><![CDATA[Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 schwindet rasant, wie auch allgemein in Kryptosysteme dieser Art – eine Bestandsaufnahme.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/3/2/9/shutterstock_1613079457-d05a720d57e431b8.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Datenabfluss bei Abrechnungsdienstleister im Gesundheitswesen</title>
@@ -32,6 +51,7 @@
 <guid isPermaLink="false">fca1018a34</guid>
 <pubDate>Wed, 16 Dec 2026 16:04:00 +0000</pubDate>
 <description><![CDATA[Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/7/8/shutterstock_4229263739-14683363786b8dd2.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt</title>
@@ -39,6 +59,7 @@
 <guid isPermaLink="false">17950b431c</guid>
 <pubDate>Wed, 16 Dec 2026 13:38:00 +0000</pubDate>
 <description><![CDATA[Das Schlüsselmaterial für HDCP ließ sich aus Firmwares von Fernsehern und PC-Monitoren extrahieren und mit KI-Hilfe entstand ein FPGA-Decoder.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/9/7/HDMI_Stecker2-c03f871bd5cd491d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Oracle verteilt 305 Softwareflicken am Dezember-Patchday</title>
@@ -46,6 +67,7 @@
 <guid isPermaLink="false">be761c3e13</guid>
 <pubDate>Wed, 16 Dec 2026 10:59:00 +0000</pubDate>
 <description><![CDATA[Oracle verteilt am Dezember-Patchday mehr als 300 Flicken, die teils kritische Sicherheitslücken in diverser Software schließen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/3/1/Oracle-Problem-Sicherheit-78d8bacfa443aefc.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>N-central: Schadcode-Attacken auf verwaltete Windows-PCs möglich</title>
@@ -53,6 +75,7 @@
 <guid isPermaLink="false">ccc3548cd1</guid>
 <pubDate>Wed, 16 Dec 2026 10:36:00 +0000</pubDate>
 <description><![CDATA[Angreifer können die Fernüberwachungs- und Verwaltungsplattform N-central attackieren. Noch fehlt der Patch für On-Premise-Installationen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/3/8/shutterstock_1864224370-c7e0ecf6cd31fed6.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten</title>
@@ -60,6 +83,7 @@
 <guid isPermaLink="false">3bd4ed7c40</guid>
 <pubDate>Wed, 16 Dec 2026 10:27:00 +0000</pubDate>
 <description><![CDATA[Das BSI warnt auf Geräten, die mit der Malware Keenadu infiziert sind, mit einem Pop-up vor der Infektion. Der BfDI stimmt zu.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/5/4/2026-12-16-BSI-Meldung-Schadsoftware-Infektion_Keenadu-4fcb00247eb40758.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Monitoring-Software Nagios XI: Angreifer können auf Passworthashes zugreifen</title>
@@ -67,6 +91,7 @@
 <guid isPermaLink="false">fbeb4e5853</guid>
 <pubDate>Wed, 16 Dec 2026 09:30:00 +0000</pubDate>
 <description><![CDATA[In der aktuellen Version von Nagios XI haben die Entwickler unter anderem zwei Sicherheitslücken geschlossen. Bislang gibt es keine Berichte zu Attacken.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/7/6/shutterstock_1862075341-6d718db0475394c5.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern</title>
@@ -74,6 +99,7 @@
 <guid isPermaLink="false">4e2180b26e</guid>
 <pubDate>Wed, 16 Dec 2026 08:58:00 +0000</pubDate>
 <description><![CDATA[Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/2/3/shutterstock_2602293623-f08980add41e8127.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter</title>
@@ -81,6 +107,7 @@
 <guid isPermaLink="false">0c1ee18ee7</guid>
 <pubDate>Wed, 16 Dec 2026 08:15:00 +0000</pubDate>
 <description><![CDATA[Aktuell laufen Attacken auf Sicherheitslücken in OnlyOffice, NetScaler und VMware vCenter. Admins sollten rasch handeln.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-70050fcc1d8f0e72.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht</title>
@@ -88,6 +115,7 @@
 <guid isPermaLink="false">06a01b2951</guid>
 <pubDate>Tue, 15 Dec 2026 16:54:00 +0000</pubDate>
 <description><![CDATA[Das EU-Parlament hat Zahlungsdiensteverordnung und PSD3 verabschiedet: mehr Betrugsschutz, Transparenz und Pflichten für Banken und Plattformen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/2/9/4/shutterstock_2258159717-f89d14f906d360e7.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Windows-Updates: Hotpatching-Maschinen erhalten ungeplantes Update</title>
@@ -95,6 +123,7 @@
 <guid isPermaLink="false">4f3dcc854b</guid>
 <pubDate>Tue, 15 Dec 2026 12:59:00 +0000</pubDate>
 <description><![CDATA[Microsoft räumt Probleme mit den Patches aus dem Dezember auf Hotpatch-Maschinen aus. Cloud Rebuild bekommt zudem Datenbereinigung.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/8/9/win2-dffd0e5803b253a3.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>Angreifer fälschten über 100 Marken durch Exchange-Online-Spoofing-Lücke</title>
@@ -102,6 +131,7 @@
 <guid isPermaLink="false">f2a0ae16af</guid>
 <pubDate>Tue, 15 Dec 2026 09:56:00 +0000</pubDate>
 <description><![CDATA[Seit Oktober lief eine Phishing-Kampagne, die mehr als 100 Marken gefälscht hat. Das gelang durch eine Exchange-Online-Schwachstelle.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/7/6/shutterstock_2209661657-4b7d5936d8259df9.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>UEFI-Zwang: Microsoft wirft Legacy-BIOS-Unterstützung über Bord</title>
@@ -109,6 +139,7 @@
 <guid isPermaLink="false">ba7d157ffd</guid>
 <pubDate>Tue, 15 Dec 2026 08:33:00 +0000</pubDate>
 <description><![CDATA[Künftige Windows-Versionen unterstützen kein Legacy-BIOS mehr. Grund ist die fehlende Secure-Boot-Unterstützung. UEFI wird Pflicht.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/8/1/2025-05-14-Collage-Windows-Update-de1504bc13aec2ff.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 <item>
 <title>FreeBSD 15.2: 10 GBit/s mit Realtek – ohne Zusatzpaket</title>
@@ -116,6 +147,7 @@
 <guid isPermaLink="false">c9cfde0fab</guid>
 <pubDate>Tue, 15 Dec 2026 07:25:00 +0000</pubDate>
 <description><![CDATA[FreeBSD 15.2 bringt einen neuen Realtek-Treiber und verbessert SR-IOV. Wine und Proton können Threads nun direkt im Kernel synchronisieren.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/7/5/shutterstock_455827546_ausschnitt-f5a76ebfa492749f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Microsoft verpennt Support-Ende und deinstalliert MS365-App-Updates</title>
@@ -123,6 +155,7 @@
 <guid isPermaLink="false">7f340ea17d</guid>
 <pubDate>Tue, 15 Dec 2026 06:50:00 +0000</pubDate>
 <description><![CDATA[Aus Versehen hat Microsoft Updates für MS365-Apps auf nicht mehr unterstütztem Windows verteilt. Nun deinstalliert Microsoft sie.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/6/2/shutterstock_2108335628-6216df12420aae70.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

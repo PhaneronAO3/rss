@@ -4459,7 +4459,9 @@
 "date": "2026-12-16T22:00:04+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Lenovo-Legion-7n-gaming-laptop-with-NVIDIA-RTX-Spark-shown-in-white-with-a-hinge-speaker-grille-and-backlit-keyboard.jpg",
+"img_tried": true
 },
 "7e6dc5127c": {
 "feed": "windowslatest",
@@ -4470,7 +4472,9 @@
 "date": "2026-12-16T18:02:42+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Outlook-for-Windows-update.jpg",
+"img_tried": true
 },
 "254c21f96c": {
 "feed": "windowslatest",
@@ -4481,7 +4485,9 @@
 "date": "2026-12-16T13:55:15+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsofts-new-Rust-Xbox-app-skips-WinUI-for-the-GPUI.jpg",
+"img_tried": true
 },
 "a77c82763c": {
 "feed": "windowslatest",
@@ -4492,7 +4498,9 @@
 "date": "2026-12-16T11:05:15+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-Clipchamp-is-a-web-app-that-asks-money-to-do-basic-stuff.jpg",
+"img_tried": true
 },
 "cad6e91a5d": {
 "feed": "windowslatest",
@@ -4503,7 +4511,9 @@
 "date": "2026-12-15T21:12:53+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/This-PC-cant-run-Windows-11.jpg",
+"img_tried": true
 },
 "ad952e5304": {
 "feed": "windowslatest",
@@ -4514,7 +4524,9 @@
 "date": "2026-12-15T14:25:05+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsofts-new-Outlook-is-a-web-app-with-ads.jpg",
+"img_tried": true
 },
 "f0e72a0f5b": {
 "feed": "windowslatest",
@@ -4525,7 +4537,9 @@
 "date": "2026-12-15T10:25:58+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-EVP-Charles-Lamanna-explains-how-Copilot-agents-could-move-beyond-chat-prompts.jpg",
+"img_tried": true
 },
 "6d9201c383": {
 "feed": "windowslatest",
@@ -4536,7 +4550,9 @@
 "date": "2026-12-14T19:40:26+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Lenovos-Legion-Go-Gen-2-is-getting-an-Intel-version-with-Arc-G3-Extreme.jpg",
+"img_tried": true
 },
 "3b99b81149": {
 "feed": "windowslatest",
@@ -4547,7 +4563,9 @@
 "date": "2026-12-14T14:28:51+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-7-desktop-gadgets.jpg",
+"img_tried": true
 },
 "3f3371a35f": {
 "feed": "windowslatest",
@@ -4558,7 +4576,9 @@
 "date": "2026-12-14T13:20:08+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-shows-off-the-WinUI-based-Apple-apps-in-Windows-11.jpg",
+"img_tried": true
 },
 "de79b1afc2": {
 "feed": "ghacks",
@@ -4569,7 +4589,9 @@
 "date": "2026-12-16T15:57:09+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/whatsapp-rival-ai-agents-cma-meta-order-alt-3.webp",
+"img_tried": true
 },
 "06f5a50be3": {
 "feed": "ghacks",
@@ -4580,7 +4602,9 @@
 "date": "2026-12-16T15:55:33+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/backblaze-drive-stats-q3-2026-failure-rates.webp",
+"img_tried": true
 },
 "14c1aa2178": {
 "feed": "ghacks",
@@ -4591,7 +4615,9 @@
 "date": "2026-12-16T15:40:15+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/Radeon.webp",
+"img_tried": true
 },
 "79922accf9": {
 "feed": "ghacks",
@@ -4602,7 +4628,9 @@
 "date": "2026-12-16T15:33:18+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/roblox-pre-roll-video-ads-loading-screens.webp",
+"img_tried": true
 },
 "8255041722": {
 "feed": "ghacks",
@@ -4613,7 +4641,9 @@
 "date": "2026-12-15T13:47:20+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/4-world-of-warcraft-drops-its-eight-week-patch-sched-option1.webp",
+"img_tried": true
 },
 "8b5a06b0c9": {
 "feed": "ghacks",
@@ -4624,7 +4654,9 @@
 "date": "2026-12-15T13:44:47+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/3-fujifilm-warns-modified-camera-firmware-can-brick-option1.webp",
+"img_tried": true
 },
 "9580a748a5": {
 "feed": "ghacks",
@@ -4635,7 +4667,9 @@
 "date": "2026-12-15T13:42:14+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/1-windows-11-pcs-without-tpm-2-0-can-freeze-after-no-option3.webp",
+"img_tried": true
 },
 "73508ec004": {
 "feed": "ghacks",
@@ -4646,7 +4680,9 @@
 "date": "2026-12-15T13:41:43+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/2-google-launches-the-free-gemini-agent-that-runs-er-option3.webp",
+"img_tried": true
 },
 "8d9f601dee": {
 "feed": "ghacks",
@@ -4657,7 +4693,9 @@
 "date": "2026-12-14T15:28:44+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-14T222700.575.webp",
+"img_tried": true
 },
 "370b09e9f4": {
 "feed": "ghacks",
@@ -4679,7 +4717,9 @@
 "date": "2026-12-14T15:13:37+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-14T221147.557.webp",
+"img_tried": true
 },
 "4e4940dffa": {
 "feed": "ghacks",
@@ -4690,7 +4730,9 @@
 "date": "2026-12-14T15:10:58+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-14T220232.139.webp",
+"img_tried": true
 },
 "45fde01432": {
 "feed": "ghacks",
@@ -4701,7 +4743,9 @@
 "date": "2026-12-13T16:55:59+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-13T235506.354.webp",
+"img_tried": true
 },
 "87943d3a5c": {
 "feed": "ghacks",
@@ -4712,7 +4756,9 @@
 "date": "2026-12-13T16:53:59+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-13T234909.206-1.webp",
+"img_tried": true
 },
 "d3cb7f6c09": {
 "feed": "ghacks",
@@ -4723,7 +4769,9 @@
 "date": "2026-12-13T16:48:28+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-13T234052.714.webp",
+"img_tried": true
 },
 "31e213fd9b": {
 "feed": "ghacks",
@@ -4734,7 +4782,9 @@
 "date": "2026-12-13T16:39:54+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-13T233809.631.webp",
+"img_tried": true
 },
 "cd42dd5062": {
 "feed": "ghacks",
@@ -4745,7 +4795,9 @@
 "date": "2026-12-11T16:33:56+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T232715.602.webp",
+"img_tried": true
 },
 "6bfe1e62e6": {
 "feed": "ghacks",
@@ -4756,7 +4808,9 @@
 "date": "2026-12-11T16:33:34+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T233245.095.webp",
+"img_tried": true
 },
 "7802b272de": {
 "feed": "ghacks",
@@ -4767,7 +4821,9 @@
 "date": "2026-12-11T16:32:19+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/1-cloudflare-will-shut-off-1-1-1-1-dns-in-belgium-on-option1.webp",
+"img_tried": true
 },
 "efd1eaac3a": {
 "feed": "ghacks",
@@ -4778,7 +4834,9 @@
 "date": "2026-12-11T16:29:12+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T232637.712.webp",
+"img_tried": true
 },
 "746db9a6db": {
 "feed": "ghacks",
@@ -4789,7 +4847,9 @@
 "date": "2026-12-10T17:34:56+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T003428.597.webp",
+"img_tried": true
 },
 "89d0849e4c": {
 "feed": "ghacks",
@@ -4800,7 +4860,9 @@
 "date": "2026-12-10T17:33:13+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T003223.271.webp",
+"img_tried": true
 },
 "c992d718b2": {
 "feed": "ghacks",
@@ -4811,7 +4873,9 @@
 "date": "2026-12-10T17:31:39+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T003031.409.webp",
+"img_tried": true
 },
 "fba25ec3ac": {
 "feed": "ghacks",
@@ -4822,7 +4886,9 @@
 "date": "2026-12-10T17:28:29+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T002718.612.webp",
+"img_tried": true
 },
 "ecba0e4045": {
 "feed": "ghacks",
@@ -4833,7 +4899,9 @@
 "date": "2026-12-09T15:46:22+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/4-war-thunder-s-official-forum-goes-read-only-decemb-option3-1.webp",
+"img_tried": true
 },
 "7e8fad8813": {
 "feed": "ghacks",
@@ -4844,7 +4912,9 @@
 "date": "2026-12-09T15:46:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/3-raspberry-pi-5-gets-suspend-to-ram-in-a-preview-th-option3-1.webp",
+"img_tried": true
 },
 "28213b531d": {
 "feed": "ghacks",
@@ -4855,7 +4925,9 @@
 "date": "2026-12-09T15:33:16+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/2-openwrt-cuts-security-support-to-one-stable-releas-option3.webp",
+"img_tried": true
 },
 "376c5459a5": {
 "feed": "ghacks",
@@ -4866,7 +4938,9 @@
 "date": "2026-12-09T15:22:33+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/1-libreoffice-downloads-near-6-million-a-month-as-do-option1.webp",
+"img_tried": true
 },
 "f595322e80": {
 "feed": "ghacks",
@@ -4877,7 +4951,9 @@
 "date": "2026-12-08T08:45:31+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/hhh.webp",
+"img_tried": true
 },
 "a9c4b25b2d": {
 "feed": "ghacks",
@@ -4888,7 +4964,9 @@
 "date": "2026-12-08T08:44:20+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/3-chrome-160-will-be-the-last-version-for-windows-10-option1.webp",
+"img_tried": true
 },
 "a376f7eb38": {
 "feed": "ghacks",
@@ -4899,7 +4977,9 @@
 "date": "2026-12-08T08:33:31+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/2-corsair-halts-nautilus-ii-cooler-shipments-over-co-option3.webp",
+"img_tried": true
 },
 "091167ec86": {
 "feed": "ghacks",
@@ -4910,7 +4990,9 @@
 "date": "2026-12-08T08:31:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/1-teamviewer-fixes-a-maximum-severity-flaw-chain-tha-option3.webp",
+"img_tried": true
 },
 "9b6891277c": {
 "feed": "ghacks",
@@ -4932,7 +5014,9 @@
 "date": "2026-12-07T09:32:13+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/3-grapheneos-delays-its-android-17-qpr2-release-over-option2.webp",
+"img_tried": true
 },
 "6819929258": {
 "feed": "ghacks",
@@ -4943,7 +5027,9 @@
 "date": "2026-12-07T09:30:28+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/2-linus-torvalds-releases-linux-7-4-rc6-and-tells-de-option1.webp",
+"img_tried": true
 },
 "fd82d12683": {
 "feed": "ghacks",
@@ -4954,7 +5040,9 @@
 "date": "2026-12-07T09:29:09+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/1-microsoft-warns-of-an-exploited-exchange-server-ze-option2.webp",
+"img_tried": true
 },
 "f447f7f37c": {
 "feed": "ghacks",
@@ -4965,7 +5053,9 @@
 "date": "2026-12-06T17:03:04+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/pennsylvania-Pennsylvania-sweepstakes-casino-ban-bill-HB-2801-expires.webp",
+"img_tried": true
 },
 "6c41521402": {
 "feed": "ghacks",
@@ -4976,7 +5066,9 @@
 "date": "2026-12-06T09:36:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/4-drake-s-fortnite-concert-sets-a-19-million-player-option1.webp",
+"img_tried": true
 },
 "8df4437db5": {
 "feed": "ghacks",
@@ -4987,7 +5079,9 @@
 "date": "2026-12-06T09:30:26+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/2-intel-lists-a-hyper-threading-bug-in-12th-to-14th-option1.webp",
+"img_tried": true
 },
 "30c6c75d30": {
 "feed": "ghacks",
@@ -4998,7 +5092,9 @@
 "date": "2026-12-06T09:25:54+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/1-chrome-and-edge-will-stop-trusting-p-256-certifica-option1.webp",
+"img_tried": true
 },
 "af4cdc75b7": {
 "feed": "heise",
@@ -5009,7 +5105,9 @@
 "date": "2026-12-17T09:53:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/4/9/android-logo-auf-smartphone-c74bf7df8615b1e7.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4fd3930da4": {
 "feed": "heise",
@@ -5031,7 +5129,9 @@
 "date": "2026-12-17T09:30:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/8/8/1/pi_agent_toolkit_aufmacher_digital-01a3c89424196947.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "ad0ddb5da8": {
 "feed": "heise",
@@ -5042,7 +5142,9 @@
 "date": "2026-12-17T09:29:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/3/9/1/8/2/Heise-Blog-Werkstatt-Vektor-c75005bcc35c5a22.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "293158a339": {
 "feed": "heise",
@@ -5053,7 +5155,9 @@
 "date": "2026-12-17T09:14:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/4/0/VW_ID._Unyx-6373dee8bc78aa5d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "25a82959e1": {
 "feed": "heise",
@@ -5086,7 +5190,9 @@
 "date": "2026-12-17T08:50:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/4/5/Cyborg-Kakerlake-d97cdf5bc86044ff.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "49d7fc0b8e": {
 "feed": "heise",
@@ -5097,7 +5203,9 @@
 "date": "2026-12-17T08:42:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/4/3/gmail-web-ad8e665ef5c075ed.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "de5bbd1174": {
 "feed": "heise",
@@ -5108,7 +5216,9 @@
 "date": "2026-12-17T08:36:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/1/7/ss_56d5dedc360ba2744057f5d58f577e40bcd1ac65.1920x1080-d580663797e06713.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "53ce5ecab0": {
 "feed": "heise",
@@ -5130,7 +5240,9 @@
 "date": "2026-12-17T08:21:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/2/0/2025-05-16-0101-Attack-bf65638d596f5b4b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "f793b82ee0": {
 "feed": "heise",
@@ -5141,7 +5253,9 @@
 "date": "2026-12-17T08:15:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/6/7/muse-artikel-titelbild-final-1920x1080-5f6d517af1ec8c9d.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "59e486b0df": {
 "feed": "heise",
@@ -5152,7 +5266,9 @@
 "date": "2026-12-17T08:12:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/0/3/ss_a36a5639521d8c9b3c41707ea4bf25a782117d39.1920x1080-aa862b3b89db18cf.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "74e9c36d1e": {
 "feed": "heise",
@@ -5163,7 +5279,9 @@
 "date": "2026-12-17T08:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/6/7/9/4/5/gref.Videokonf-2036812517-jnac_ONLINE-bbcbff5274c8cefe.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "1a9ed7ed90": {
 "feed": "heise",
@@ -5185,7 +5303,9 @@
 "date": "2026-12-17T06:30:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/2/1/5/3/7/aufmacher-aa150428365cbe57.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e21cd6e081": {
 "feed": "heise",
@@ -5196,7 +5316,9 @@
 "date": "2026-12-17T06:16:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/0/0/shutterstock_2672608397-dbe70ba3ece68f84.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "7b563fb939": {
 "feed": "heise",
@@ -5207,7 +5329,9 @@
 "date": "2026-12-17T05:59:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/9/4/Homeoffice-e2f1ad5727d34241.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "d4ace56ead": {
 "feed": "heise",
@@ -5218,7 +5342,9 @@
 "date": "2026-12-17T05:53:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/9/6/shutterstock_1865015590-b8abe0fc3fca97da.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "91991177b2": {
 "feed": "heise",
@@ -5229,7 +5355,9 @@
 "date": "2026-12-17T05:34:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/9/1/Cybercab_66-14a66d010fa60ac4.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "3717871aa3": {
 "feed": "heise",
@@ -5240,7 +5368,9 @@
 "date": "2026-12-17T05:15:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/8/7/thursday-b2b802822207cc07.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "74fd45ca87": {
 "feed": "heise",
@@ -5251,7 +5381,9 @@
 "date": "2026-12-17T05:11:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/0/9/7/hs_thumb_26kw51-2a6d4ed8973f4bb7.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "a65c240c1f": {
 "feed": "heise",
@@ -5262,7 +5394,9 @@
 "date": "2026-12-17T04:04:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/8/2/Uber-Freight-Lastwagen-LKW-bad0e50edaf0384d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4c9d3fbd5a": {
 "feed": "heise",
@@ -5284,7 +5418,9 @@
 "date": "2026-12-16T20:06:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/4/8/Grenze-bbfa749c388ec72d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "c3293be9d4": {
 "feed": "heise",
@@ -5295,7 +5431,9 @@
 "date": "2026-12-16T19:29:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/3/7/shutterstock_1687008259-85d01ec411ce350a.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "82f62b7d89": {
 "feed": "heise",
@@ -5306,7 +5444,9 @@
 "date": "2026-12-16T19:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://ocdn.eu/pulscms-transforms/1/nrMk9kpTURBXy8wNWQ3ZTQzOTgwY2E3NTM2ODI4ZjhiZWRhZWY0ZWZkZi5qcGeSlQPMu80BQM0RWM0Jw5UCzQSwzQJ2w8PeAAGhMAI",
+"img_tried": true
 },
 "dcb03a62c6": {
 "feed": "heise",
@@ -5317,7 +5457,9 @@
 "date": "2026-12-16T17:57:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/3/1/2/0/digi_fuehrerschein2-3a142e62ade291c2.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "c5a115da06": {
 "feed": "heise",
@@ -5339,7 +5481,9 @@
 "date": "2026-12-16T16:55:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/3/2/9/shutterstock_1613079457-d05a720d57e431b8.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e9551b7f28": {
 "feed": "heise",
@@ -5350,7 +5494,9 @@
 "date": "2026-12-16T16:30:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/5/2/3/uma.Streitumd-2039023891-uwei_ONLINE-3e9573a9818e58c3.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "064a30bf55": {
 "feed": "heise",
@@ -5372,7 +5518,9 @@
 "date": "2026-12-16T16:12:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/0/4/1/unifi_remote-9e07dc9408e8a1ba.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "f16392e8fd": {
 "feed": "heise",
@@ -5383,7 +5531,9 @@
 "date": "2026-12-16T16:08:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/0/5/4/shared_image_ausschnitt-47d4dfee391dcee9.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "1243d62c99": {
 "feed": "heise",
@@ -5394,7 +5544,9 @@
 "date": "2026-12-16T16:04:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/7/8/shutterstock_4229263739-14683363786b8dd2.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "602d33fe68": {
 "feed": "heise",
@@ -5405,7 +5557,9 @@
 "date": "2026-12-16T15:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://ocdn.eu/pulscms-transforms/1/hhwk9kpTURBXy9lYjgwMzYyNWM5MjY3MmRmMWFlYjkzMzg4MjAwYmM0ZC5qcGeRlQLNBLDNAnbDw94AAaEwAg",
+"img_tried": true
 },
 "d749955273": {
 "feed": "heise",
@@ -5427,7 +5581,9 @@
 "date": "2026-12-16T14:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/4/4/aufmacher-datenprodukte-analysieren-2b8c96327acdb486.jpeg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "b2b2bf15bb": {
 "feed": "heise",
@@ -5438,7 +5594,9 @@
 "date": "2026-12-16T14:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/2/1/1/heise_Podcasts_KIUpdate_ho_16_9-794748bc52f173fd.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "3f889df40a": {
 "feed": "heise",
@@ -5449,7 +5607,9 @@
 "date": "2026-12-16T13:56:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/9/2/7/opensource-c8945dc72e932a19.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "8497063e65": {
 "feed": "heise",
@@ -5460,7 +5620,9 @@
 "date": "2026-12-16T13:38:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/9/7/HDMI_Stecker2-c03f871bd5cd491d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "fded78b46b": {
 "feed": "heise",
@@ -5482,7 +5644,9 @@
 "date": "2026-12-16T12:59:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/8/5/2025-06-06-Startmenue-Neues-Outlook-6dd39aeb95c95d42.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "6d9eddac29": {
 "feed": "heise",
@@ -5493,7 +5657,9 @@
 "date": "2026-12-16T12:30:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/9/0/5/9/3/rop.Aufsichts-2037924785-wod_mibu_frei_digi-da7908a1740a88e5.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4b2972cccb": {
 "feed": "heise",
@@ -5504,7 +5670,9 @@
 "date": "2026-12-16T12:30:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/5/8/zwischenablage-20261216-131859_ausschnitt-832c0e9e46ef25a9.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "d55d484bab": {
 "feed": "heise",
@@ -5515,7 +5683,9 @@
 "date": "2026-12-16T11:55:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/3/0/android-canary-2612-dad326e327a1c874.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "640fa2cd3b": {
 "feed": "heise",
@@ -5526,7 +5696,9 @@
 "date": "2026-12-16T11:38:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/9/4/Fab16outc001_7274_W3wD-d75e49b3140d6b1b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "65f80ee26e": {
 "feed": "heise",
@@ -5537,7 +5709,9 @@
 "date": "2026-12-16T11:15:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/7/2/shutterstock_683413615-1f47460d7af5fbc2.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "0ba0f9320e": {
 "feed": "heise",
@@ -5548,7 +5722,9 @@
 "date": "2026-12-16T11:14:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/0/3/shutterstock_453303865-d8452d09011df16d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "d78c1935da": {
 "feed": "heise",
@@ -5559,7 +5735,9 @@
 "date": "2026-12-16T11:06:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/7/4/20261216_092718-a74f2d100899cb89.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "00469ff869": {
 "feed": "heise",
@@ -5570,7 +5748,9 @@
 "date": "2026-12-16T11:04:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/7/1/shutterstock_2290388447-c52a7de28d728ba4.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "f3b7b11c0f": {
 "feed": "heise",
@@ -5592,7 +5772,9 @@
 "date": "2026-12-16T11:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/7/1/shutterstock_2633357099-c78edf08241df807.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e0e6f34fce": {
 "feed": "heise",
@@ -5603,7 +5785,9 @@
 "date": "2026-12-16T10:59:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/3/1/Oracle-Problem-Sicherheit-78d8bacfa443aefc.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "1b6ae5096a": {
 "feed": "heise",
@@ -5614,7 +5798,9 @@
 "date": "2026-12-16T10:36:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/3/8/shutterstock_1864224370-c7e0ecf6cd31fed6.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "9f679de4db": {
 "feed": "heise",
@@ -5625,7 +5811,9 @@
 "date": "2026-12-16T10:27:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/5/4/2026-12-16-BSI-Meldung-Schadsoftware-Infektion_Keenadu-4fcb00247eb40758.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4ef6dbd8d8": {
 "feed": "heise",
@@ -5647,7 +5835,9 @@
 "date": "2026-12-16T09:54:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/8/6/shutterstock_1860770941-348a3ce8b0751f22.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "f9ece08149": {
 "feed": "heise",
@@ -5658,7 +5848,9 @@
 "date": "2026-12-16T09:47:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/0/3/shutterstock_1472679689-7f4930bf2b032817.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "c03ca8ab06": {
 "feed": "heise",
@@ -5669,7 +5861,9 @@
 "date": "2026-12-16T09:37:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/9/0/Lyria-4_effekt_vignette-1c594de688cb9136.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e3ab830bcc": {
 "feed": "heise",
@@ -5680,7 +5874,9 @@
 "date": "2026-12-16T09:30:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/7/6/shutterstock_1862075341-6d718db0475394c5.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "46810c47f1": {
 "feed": "heise",
@@ -5691,7 +5887,9 @@
 "date": "2026-12-16T09:21:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/2/7/titel3_rust_js_digital__1__effekt_vignette-254ea8f359c38d78.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "3f04a7608f": {
 "feed": "heise",
@@ -5702,7 +5900,9 @@
 "date": "2026-12-16T09:11:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/8/4/shutterstock_2691098877-df8cf09318e332a2.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "b6616abaf7": {
 "feed": "heise",
@@ -5724,7 +5924,9 @@
 "date": "2026-12-16T08:58:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/2/3/shutterstock_2602293623-f08980add41e8127.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "ada0aec190": {
 "feed": "heise",
@@ -5735,7 +5937,9 @@
 "date": "2026-12-16T08:44:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/4/1/motorola-razr-flex-27_hero-cbb57a4dc930d56c.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "0306475071": {
 "feed": "heise",
@@ -5746,7 +5950,9 @@
 "date": "2026-12-16T08:40:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/1/5/Walker_S3_Rettung-a5daa7fdec9216da.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "2ad2c3fd8f": {
 "feed": "heise",
@@ -5757,7 +5963,9 @@
 "date": "2026-12-16T08:15:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-70050fcc1d8f0e72.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "cae151d273": {
 "feed": "heise",
@@ -5768,7 +5976,9 @@
 "date": "2026-12-16T07:40:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/8/9/Linux.width-1400-fb07ccec30e0f686.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "aa549096a2": {
 "feed": "heise",
@@ -5834,7 +6044,9 @@
 "date": "2026-12-16T05:42:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/3/4/shutterstock_1026108619-b1c1cc03479bdfea.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "8edf9ad559": {
 "feed": "heise",
@@ -5845,7 +6057,9 @@
 "date": "2026-12-16T05:15:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/1/5/mittwoch-ed80ab7c6ae9cb92.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "233fc071be": {
 "feed": "heise",
@@ -5856,7 +6070,9 @@
 "date": "2026-12-16T05:10:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/1/5/1/5/Podcast_Bitrauschen_16_9-620594f3c6183ff3.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "27461e23ae": {
 "feed": "heise",
@@ -5867,7 +6083,9 @@
 "date": "2026-12-16T05:01:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/0/7/20261216-022237-53ee8991c2553a67.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e9e7cf6b5d": {
 "feed": "heise",
@@ -5878,7 +6096,9 @@
 "date": "2026-12-16T04:33:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/1/0/Harddrive-52622ff24d222511.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e88ecaccf8": {
 "feed": "heise",
@@ -5889,7 +6109,9 @@
 "date": "2026-12-16T04:02:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/0/0/ternusmacmini-d1c9783929573d69.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "c8a257f240": {
 "feed": "heise",
@@ -5900,7 +6122,9 @@
 "date": "2026-12-15T21:57:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/8/3/Uhr_Zeit-578fdc22559fe020.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "3cc3fdc475": {
 "feed": "heise",
@@ -5911,7 +6135,9 @@
 "date": "2026-12-15T21:03:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/6/7/shutterstock_1969669600-e1d137baa74a541b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "531f815b01": {
 "feed": "heise",
@@ -5922,7 +6148,9 @@
 "date": "2026-12-15T19:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://ocdn.eu/pulscms-transforms/1/phfk9kpTURBXy9iZWUyOGUxMTA5ZmQ0NzgzMmRhNTRhNDNjY2QyMTdlYy5qcGeRlQLNBLDNAnbDw94AAaEwAg",
+"img_tried": true
 },
 "6d5ffb0291": {
 "feed": "heise",
@@ -5933,7 +6161,9 @@
 "date": "2026-12-15T17:51:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/2/6/Screenshot_2026-12-15_at_18.12.19-d251b2fea2afc2d5.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "59310a6e82": {
 "feed": "heise",
@@ -5944,7 +6174,9 @@
 "date": "2026-12-15T16:54:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/2/9/4/shutterstock_2258159717-f89d14f906d360e7.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "127bfa1e1b": {
 "feed": "heise",
@@ -5966,7 +6198,9 @@
 "date": "2026-12-15T16:25:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/0/1/6/Press-release-delier-D-3344-2024-1024x683-e2165ebfe5fc3655.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "37ba4b070b": {
 "feed": "heise",
@@ -5977,7 +6211,9 @@
 "date": "2026-12-15T16:18:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/1/6/4/Aufimachi-f5f364f90d3e3340.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "abd48d1e63": {
 "feed": "heise",
@@ -5988,7 +6224,9 @@
 "date": "2026-12-15T15:20:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/2/0/6/sstk-2796378879-das-siri-ai-logo-wird-am-8-juni-2026-in-bangalor-066061547b651f86.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "019d3bf3ab": {
 "feed": "heise",
@@ -5999,7 +6237,9 @@
 "date": "2026-12-15T15:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://ocdn.eu/pulscms-transforms/1/Y5Rk9kpTURBXy8wMTI2ZGJhYzYyODg1MmM3NWFkZTQxZDdiNDM2YmEzZi5qcGeRlQLNBLDNAnbDw94AAaEwAg",
+"img_tried": true
 },
 "a60b5f2bd2": {
 "feed": "heise",
@@ -6010,7 +6250,9 @@
 "date": "2026-12-15T14:34:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/7/2/shutterstock_1095831881-593a5e2ddc10e19d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "5edd1042bd": {
 "feed": "heise",
@@ -6021,7 +6263,9 @@
 "date": "2026-12-15T13:30:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/7/0/IMG_3139-56eb36df6d953f35.JPG?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "ac650d1c3f": {
 "feed": "heise",
@@ -6032,7 +6276,9 @@
 "date": "2026-12-15T13:29:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/7/4/Radlader-Tricks-KI-Lorentz_et_al_-_Science_Robotics-DOI-10.1126_scirobotics.aef089-05c20e1ea2974a85.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "1640f81822": {
 "feed": "heise",
@@ -6043,7 +6289,9 @@
 "date": "2026-12-15T13:24:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/4/6/zwischenablage-20261215-121744_ausschnitt-2d5fe31b3639d261.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "9dc09d21eb": {
 "feed": "heise",
@@ -6054,7 +6302,9 @@
 "date": "2026-12-15T13:23:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/6/6/thunderbird_kalender-c2c736217ed5234a.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "c6253bdd21": {
 "feed": "heise",
@@ -6065,7 +6315,9 @@
 "date": "2026-12-15T13:21:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/4/0/01-e6a01bb396bf425f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "cd941f1837": {
 "feed": "heise",
@@ -6076,7 +6328,9 @@
 "date": "2026-12-15T13:08:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/3/2/VW_Motor-4ccf27829e1b0b88.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "814d7c0d35": {
 "feed": "heise",
@@ -6098,7 +6352,9 @@
 "date": "2026-12-15T12:59:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/8/9/win2-dffd0e5803b253a3.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "9882d829a1": {
 "feed": "heise",
@@ -6109,7 +6365,9 @@
 "date": "2026-12-15T12:43:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/8/7/shutterstock_1125949817-fefe8ce5a6951887.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "dbe842e9ad": {
 "feed": "heise",
@@ -6120,7 +6378,9 @@
 "date": "2026-12-15T12:37:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/7/3/Overlay_Zahlenbitte_1_143_-8816eb77583009eb-1a95436cec05ba2f.webp?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "1749851e23": {
 "feed": "heise",
@@ -6131,7 +6391,9 @@
 "date": "2026-12-15T12:24:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/8/0/shutterstock_1224746881_ausschnitt-6d8ca485c287a365.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "daa49806c3": {
 "feed": "heise",
@@ -6142,7 +6404,9 @@
 "date": "2026-12-15T12:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/1/9/01-54528eaa8bb9c721.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "a596b2eb37": {
 "feed": "heise",
@@ -6153,7 +6417,9 @@
 "date": "2026-12-15T11:42:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/5/1/shutterstock_1301676742-004ab1aa7dc6fecc.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "babb09d651": {
 "feed": "heise",
@@ -6175,7 +6441,9 @@
 "date": "2026-12-15T10:57:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/5/0/040-f4c4aa5ff521532b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4401b28aa5": {
 "feed": "heise",
@@ -6186,7 +6454,9 @@
 "date": "2026-12-15T10:19:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/4/4/Collabora-Office-for-Desktop-Enterprise-Background-3-2048x1152-4266b965e9e4ea09.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "2b3ab6d337": {
 "feed": "heise",
@@ -6197,7 +6467,9 @@
 "date": "2026-12-15T10:12:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/9/5/2/google-gemini-shutterstock-b6ad79f9c613a260.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "13679a4714": {
 "feed": "heise",
@@ -6219,7 +6491,9 @@
 "date": "2026-12-15T09:56:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/7/6/shutterstock_2209661657-4b7d5936d8259df9.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "d024a07338": {
 "feed": "heise",
@@ -6241,7 +6515,9 @@
 "date": "2026-12-15T09:19:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/0/3/3d-Struktur-8c81b9f1d68a5f40.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "bc04bbd011": {
 "feed": "heise",
@@ -6252,7 +6528,9 @@
 "date": "2026-12-15T09:14:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/0/1/test-first-agentische-entwicklung-2560x1440-7c20f7d3ce63253d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "1d840644d1": {
 "feed": "heise",
@@ -6263,7 +6541,9 @@
 "date": "2026-12-15T09:11:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/4/6/apksim-mac-8ff4d4dc84b2c8b5.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "618ce7cf3a": {
 "feed": "heise",
@@ -6274,7 +6554,9 @@
 "date": "2026-12-15T09:02:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/6/3/shutterstock_2711542077-1b8f5b697c88a4e4.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "67841cdbe0": {
 "feed": "heise",
@@ -6285,7 +6567,9 @@
 "date": "2026-12-15T08:33:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/8/1/2025-05-14-Collage-Windows-Update-de1504bc13aec2ff.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "556707c35f": {
 "feed": "heise",
@@ -6296,7 +6580,9 @@
 "date": "2026-12-15T08:25:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/5/3/OpenAI-Skydive-36d6aa601d1f2981.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "5341773823": {
 "feed": "heise",
@@ -6307,7 +6593,9 @@
 "date": "2026-12-15T08:20:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/0/7/Titel_Option1-1d969c55b10126ef.jpeg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "a7bd079b55": {
 "feed": "heise",
@@ -6318,7 +6606,9 @@
 "date": "2026-12-15T07:25:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/7/5/shutterstock_455827546_ausschnitt-f5a76ebfa492749f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "003b7114ab": {
 "feed": "heise",
@@ -6340,7 +6630,9 @@
 "date": "2026-12-15T06:50:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/6/2/shutterstock_2108335628-6216df12420aae70.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "a0c7f26012": {
 "feed": "heise",
@@ -6362,7 +6654,9 @@
 "date": "2026-12-15T06:41:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/5/8/30-f8e27fb505baa00c.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "c249e9b360": {
 "feed": "heise",
@@ -6384,7 +6678,9 @@
 "date": "2026-12-15T05:15:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/2/6/Wochentage-source-sans-ba5c6301577dbba1.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e601f6ada6": {
 "feed": "heise",
@@ -6395,7 +6691,9 @@
 "date": "2026-12-15T04:44:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/3/9/Mobilfunk-0fba95ebc50f2ed1.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "034f3f8b3f": {
 "feed": "heise",
@@ -6406,7 +6704,9 @@
 "date": "2026-12-15T04:05:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/3/4/261214-AKIRA-4.jpeg-dc8e17473410be45.webp?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "5b42319300": {
 "feed": "heise",
@@ -6417,7 +6717,9 @@
 "date": "2026-12-14T21:23:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/1/2/20261214_Banknotes-design-reveal__FXA2564-d718a04efd90b72b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "a7b963e813": {
 "feed": "heise",
@@ -6428,7 +6730,9 @@
 "date": "2026-12-14T20:35:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/0/4/WireBalance-Aufrmacher-e5302e9e86b2317b.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "19fb56243c": {
 "feed": "heise",
@@ -6439,7 +6743,9 @@
 "date": "2026-12-14T20:32:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/8/7/shutterstock_1711140016-5f7e852e0ba02825.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "6bf2155b3f": {
 "feed": "heise",
@@ -6450,7 +6756,9 @@
 "date": "2026-12-14T20:07:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/8/9/United_States_Supreme_Court_Building_on_a_Clear_Day-f2e17da5577f18ad.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "3c7e29596c": {
 "feed": "heise",
@@ -6461,7 +6769,9 @@
 "date": "2026-12-14T19:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://ocdn.eu/pulscms-transforms/1/gmok9kpTURBXy8xZWQ2Zjg4NDk4MTZmYTFjYmMzZTIyN2UxOTFkYjMwMi5qcGeSlQPNAuXNBEnNB_fNBByVAs0EsM0CdsPD3gABoTAC",
+"img_tried": true
 },
 "b75f1271d2": {
 "feed": "heise",
@@ -6472,7 +6782,9 @@
 "date": "2026-12-14T18:19:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/1/2/shutterstock_1739408351-a3e075244d073095.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "aac9448acf": {
 "feed": "heise",
@@ -6483,7 +6795,9 @@
 "date": "2026-12-14T17:10:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/3/3/shutterstock_2353324769-8739658abfc88d57.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "0d7219ffa8": {
 "feed": "heise",
@@ -6494,7 +6808,9 @@
 "date": "2026-12-14T16:36:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/3/2/shutterstock_1606529806-faa2a0bf1b0bf81c.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e0c65def67": {
 "feed": "heise",
@@ -6505,7 +6821,9 @@
 "date": "2026-12-14T16:32:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/4/3/41CongeKZUL_effekt_rand-5c14fb192c213468.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "d23a79922b": {
 "feed": "heise",
@@ -6516,7 +6834,9 @@
 "date": "2026-12-14T16:29:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/9/6/shutterstock_2050120502-437afb8fb519cf1f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "8873fc5cdd": {
 "feed": "heise",
@@ -6527,7 +6847,9 @@
 "date": "2026-12-14T16:27:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/5/4/shutterstock_2431357105-e4fc6777dfe939ed.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "2dd8754a3f": {
 "feed": "heise",
@@ -6549,7 +6871,9 @@
 "date": "2026-12-14T15:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/5/0/25-7249055048a8c757.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "ffa6ed83aa": {
 "feed": "heise",
@@ -6560,7 +6884,9 @@
 "date": "2026-12-14T14:14:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/3/5/DB222179-7e53e6fe78695409.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "6292c578a0": {
 "feed": "heise",
@@ -6571,7 +6897,9 @@
 "date": "2026-12-14T14:07:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/3/0/3/Trainium3SR-d62573708568eb02.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "5bbca68dd3": {
 "feed": "heise",
@@ -6582,7 +6910,9 @@
 "date": "2026-12-14T14:05:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/4/8/4/1/4/6/3/A1200Fotoaufmacher-wod_scaled-7136cdf7c83c74b6.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "32f27079bb": {
 "feed": "heise",
@@ -6593,7 +6923,9 @@
 "date": "2026-12-14T14:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/1/9/7/heise_Podcasts_KIUpdate_ho_16_9-794748bc52f173fd.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "110344668a": {
 "feed": "heise",
@@ -6604,7 +6936,9 @@
 "date": "2026-12-14T13:05:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/1/4/3/haben-defender-g-klasse-und-land-cruiser-jetzt-ausgedient-te-0-21__2_-757d4dead7ea57d1.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "9c7ec6115a": {
 "feed": "heise",
@@ -6626,7 +6960,9 @@
 "date": "2026-12-14T12:54:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/2/1/3/Bildschirmfoto_2026-12-05_um_11.20.21_effekt_vignette-4a2e962da9a7d088.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "158edd449f": {
 "feed": "heise",
@@ -6637,7 +6973,9 @@
 "date": "2026-12-14T12:48:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/2/5/0/2026-05-06-Apache-http-server-Sicherheit-Problem-569dd9126f873a6f.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "e9b023b798": {
 "feed": "heise",
@@ -6648,7 +6986,9 @@
 "date": "2026-12-14T11:52:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/6/2/shutterstock_2662120999-5a9d2b1736fbc13b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4372007279": {
 "feed": "heise",
@@ -6659,7 +6999,9 @@
 "date": "2026-12-14T11:33:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/1/4/0/26-IDP-NON-AWSGreenlightThumbnail-SocialMedia-YouTube-Illustration-en-US-1280x720-FINAL.2fd66c08f83d083925352c02ea329da16715a626-5e9662ad021a9013.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "3f93a3b42f": {
 "feed": "heise",
@@ -6670,7 +7012,9 @@
 "date": "2026-12-14T11:26:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/1/0/9/MIT_Meridian-a89a0e40e8d950ee.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "92b1ff5090": {
 "feed": "heise",
@@ -6703,7 +7047,9 @@
 "date": "2026-12-14T10:58:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/0/0/shutterstock_1569354004-42eff2fc6e8e8a4b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "36e545d1e5": {
 "feed": "heise",
@@ -6714,7 +7060,9 @@
 "date": "2026-12-14T10:28:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/9/9/7/shutterstock_2200566215-e0765c8d767a7163.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "19ed914acf": {
 "feed": "heise-security",
@@ -6725,7 +7073,9 @@
 "date": "2026-12-17T08:21:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/2/2/0/2025-05-16-0101-Attack-bf65638d596f5b4b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "3ca37b87be": {
 "feed": "heise-security",
@@ -6736,7 +7086,9 @@
 "date": "2026-12-16T20:06:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/1/4/8/Grenze-bbfa749c388ec72d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "956d2cb895": {
 "feed": "heise-security",
@@ -6747,7 +7099,9 @@
 "date": "2026-12-16T16:55:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/3/2/9/shutterstock_1613079457-d05a720d57e431b8.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "1ef3dab7dc": {
 "feed": "heise-security",
@@ -6769,7 +7123,9 @@
 "date": "2026-12-16T16:04:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/5/7/8/shutterstock_4229263739-14683363786b8dd2.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "17950b431c": {
 "feed": "heise-security",
@@ -6780,7 +7136,9 @@
 "date": "2026-12-16T13:38:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/9/7/HDMI_Stecker2-c03f871bd5cd491d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "be761c3e13": {
 "feed": "heise-security",
@@ -6791,7 +7149,9 @@
 "date": "2026-12-16T10:59:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/3/1/Oracle-Problem-Sicherheit-78d8bacfa443aefc.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "ccc3548cd1": {
 "feed": "heise-security",
@@ -6802,7 +7162,9 @@
 "date": "2026-12-16T10:36:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/7/3/8/shutterstock_1864224370-c7e0ecf6cd31fed6.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "3bd4ed7c40": {
 "feed": "heise-security",
@@ -6813,7 +7175,9 @@
 "date": "2026-12-16T10:27:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/5/4/2026-12-16-BSI-Meldung-Schadsoftware-Infektion_Keenadu-4fcb00247eb40758.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4e0a105faf": {
 "feed": "heise-security",
@@ -6835,7 +7199,9 @@
 "date": "2026-12-16T09:30:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/7/6/shutterstock_1862075341-6d718db0475394c5.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4e2180b26e": {
 "feed": "heise-security",
@@ -6846,7 +7212,9 @@
 "date": "2026-12-16T08:58:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/2/3/shutterstock_2602293623-f08980add41e8127.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "0c1ee18ee7": {
 "feed": "heise-security",
@@ -6857,7 +7225,9 @@
 "date": "2026-12-16T08:15:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-70050fcc1d8f0e72.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "06a01b2951": {
 "feed": "heise-security",
@@ -6868,7 +7238,9 @@
 "date": "2026-12-15T16:54:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/2/9/4/shutterstock_2258159717-f89d14f906d360e7.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "4f3dcc854b": {
 "feed": "heise-security",
@@ -6879,7 +7251,9 @@
 "date": "2026-12-15T12:59:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/8/9/win2-dffd0e5803b253a3.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "f2a0ae16af": {
 "feed": "heise-security",
@@ -6890,7 +7264,9 @@
 "date": "2026-12-15T09:56:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/7/6/shutterstock_2209661657-4b7d5936d8259df9.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "ba7d157ffd": {
 "feed": "heise-security",
@@ -6901,7 +7277,9 @@
 "date": "2026-12-15T08:33:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/8/1/2025-05-14-Collage-Windows-Update-de1504bc13aec2ff.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "c9cfde0fab": {
 "feed": "heise-security",
@@ -6912,7 +7290,9 @@
 "date": "2026-12-15T07:25:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/7/5/shutterstock_455827546_ausschnitt-f5a76ebfa492749f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "7f340ea17d": {
 "feed": "heise-security",
@@ -6923,7 +7303,9 @@
 "date": "2026-12-15T06:50:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/6/2/shutterstock_2108335628-6216df12420aae70.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"img_tried": true
 },
 "b3973884dc": {
 "feed": "heise-security",
@@ -7305,7 +7687,9 @@
 "date": "2026-12-16T16:15:46+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "2a2b574755": {
 "feed": "skyandtelescope",
@@ -7316,7 +7700,9 @@
 "date": "2026-12-15T13:00:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "fc702a70b1": {
 "feed": "skyandtelescope",
@@ -7327,7 +7713,9 @@
 "date": "2026-12-14T21:11:31+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "eaf6775163": {
 "feed": "skyandtelescope",
@@ -7338,7 +7726,9 @@
 "date": "2026-12-11T20:25:11+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "9c696d2eeb": {
 "feed": "skyandtelescope",
@@ -7349,7 +7739,9 @@
 "date": "2026-12-11T18:05:09+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "5de0f13db9": {
 "feed": "skyandtelescope",
@@ -7360,7 +7752,9 @@
 "date": "2026-12-11T09:59:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "ea3fad061a": {
 "feed": "skyandtelescope",
@@ -7371,7 +7765,9 @@
 "date": "2026-12-10T18:50:05+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "fbd8863147": {
 "feed": "skyandtelescope",
@@ -7382,7 +7778,9 @@
 "date": "2026-12-08T18:05:38+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "17a900c510": {
 "feed": "skyandtelescope",
@@ -7393,7 +7791,9 @@
 "date": "2026-12-07T22:05:13+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "35a0fbb41f": {
 "feed": "skyandtelescope",
@@ -7404,7 +7804,9 @@
 "date": "2026-12-04T10:06:00+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "",
+"img_tried": true
 },
 "9692b72515": {
 "feed": "eos",
@@ -7463,7 +7865,9 @@
 "date": "2026-12-16T10:04:58+00:00",
 "seen": "2026-12-17T10:44:02.657370+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://eos.org/wp-content/uploads/2023/07/landslide-blog.jpg",
+"img_tried": true
 },
 "6c81ff593b": {
 "feed": "eos",
@@ -8359,7 +8763,9 @@
 "date": "2026-12-17T10:44:26.735856+00:00",
 "seen": "2026-12-17T10:44:26.735856+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://blogs.egu.eu/divisions/os/wp-content/uploads/sites/40/2026/11/cover_christmas26.webp",
+"img_tried": true
 },
 "f9c6f62ecd": {
 "feed": "all-geo",
@@ -8381,7 +8787,9 @@
 "date": "2026-12-17T10:44:26.735856+00:00",
 "seen": "2026-12-17T10:44:26.735856+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://blogs.egu.eu/divisions/nh/wp-content/uploads/sites/33/2026/12/2026-in-pictures.webp",
+"img_tried": true
 },
 "8a59bb8b20": {
 "feed": "all-geo",
@@ -8414,7 +8822,9 @@
 "date": "2026-12-17T10:44:26.735856+00:00",
 "seen": "2026-12-17T10:44:26.735856+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://blogs.egu.eu/divisions/sm/wp-content/uploads/sites/16/2026/11/History-of-Seismology-in-Space.webp",
+"img_tried": true
 },
 "6bb90f2cc4": {
 "feed": "all-geo",
@@ -8425,7 +8835,9 @@
 "date": "2026-12-17T10:44:26.735856+00:00",
 "seen": "2026-12-17T10:44:26.735856+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://blogs.egu.eu/divisions/np/wp-content/uploads/sites/37/2026/11/graphical_abstract_NPG_Bourega.webp",
+"img_tried": true
 },
 "1c84f0f974": {
 "feed": "all-geo",
@@ -8458,7 +8870,9 @@
 "date": "2026-12-17T10:44:26.735856+00:00",
 "seen": "2026-12-17T10:44:26.735856+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://blogs.egu.eu/divisions/as/wp-content/uploads/sites/22/2026/10/summer-research-highlights-2026.webp",
+"img_tried": true
 },
 "8a0a8d8b57": {
 "feed": "all-geo",
@@ -8469,7 +8883,9 @@
 "date": "2026-12-17T10:44:26.735856+00:00",
 "seen": "2026-12-17T10:44:26.735856+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img": "https://blogs.egu.eu/divisions/bg/wp-content/uploads/sites/23/2026/12/cover_new-scaled.webp",
+"img_tried": true
 },
 "a1edbb36e3": {
 "feed": "all-geo",
@@ -8665,11 +9081,12 @@
 "link": "https://www.heise.de/news/Neue-PC-Spiele-im-Januar-2027-Tropico-7-11563320.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
 "html": "Im Januar gehen unter anderem „Warhammer 40,000: Dark Heresy“, „Stranger Than Heaven“ und „Tropico 7“ an den Start.",
 "summary": "Im Januar gehen unter anderem „Warhammer 40,000: Dark Heresy“, „Stranger Than Heaven“ und „Tropico 7“ an den Start.",
-"img": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/9/3/3/Tropico_7_Aufmacher-86c0ed269f2be87a.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
 "date": "2026-12-17T11:01:00+00:00",
 "seen": "2026-12-17T11:07:11.121675+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img_tried": true
 },
 "da37ab1461": {
 "feed": "heise",
@@ -8677,11 +9094,12 @@
 "link": "https://www.heise.de/ratgeber/MS-Office-Dateien-in-LibreOffice-Font-Probleme-beheben-11466298.html?wt_mc=rss.red.ho.ho.rdf.beitrag_plus.beitrag_plus",
 "html": "Kaputte Layouts in MS-Office-Dokumenten, die in LibreOffice geladen werden, haben oft mit fehlenden Schriften zu tun. So greifen Sie kontrollierend ein.",
 "summary": "Kaputte Layouts in MS-Office-Dokumenten, die in LibreOffice geladen werden, haben oft mit fehlenden Schriften zu tun. So greifen Sie kontrollierend ein.",
-"img": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/7/1/7/1/8/swi.MS_Office-2036981025-uwei_ONLINE-c0a4c883c6ee3cd9.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
 "date": "2026-12-17T11:00:00+00:00",
 "seen": "2026-12-17T11:07:11.121675+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img_tried": true
 },
 "e5a9055e3b": {
 "feed": "heise",
@@ -8701,11 +9119,12 @@
 "link": "https://www.heise.de/hintergrund/Interview-Ueber-die-Herausforderungen-autonomer-Roboter-im-Krankenhausbetrieb-11547995.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
 "html": "In ersten Kliniken fahren Roboter verschiedener Hersteller. Elvios Gründer erklären, wie sie Aufzüge, Türen und Abläufe verbinden und wo die Grenzen liegen.",
 "summary": "In ersten Kliniken fahren Roboter verschiedener Hersteller. Elvios Gründer erklären, wie sie Aufzüge, Türen und Abläufe verbinden und wo die Grenzen liegen.",
-"img": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/1/6/7/overlay-mixer-20261217-111617-bdf45a40af96f9cd.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
 "date": "2026-12-17T10:46:00+00:00",
 "seen": "2026-12-17T11:07:11.121675+00:00",
 "decision": "keep",
-"reason": ""
+"reason": "",
+"img_tried": true
 },
 "e4f90047a2": {
 "feed": "heise",
@@ -8713,10 +9132,149 @@
 "link": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
 "html": "AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.",
 "summary": "AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.",
-"img": "",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/5/3/cloud_finanz1__1_-e9355272d102e3c8.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
 "date": "2026-12-17T10:39:00+00:00",
 "seen": "2026-12-17T11:07:11.121675+00:00",
 "decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"70c7bc0149": {
+"feed": "pcgamer",
+"title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
+"link": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
+"html": "<p>Aorus, Gigabyte's high-end gaming hardware lineup, is currently teasing a new \"ultra-thin\" gaming laptop that is to be unveiled at CES at the start of January 2027 (<a href=\"https://www.techpowerup.com/355892/gigabyte-teases-an-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake\" target=\"_blank\">via TechPowerUp</a>). The new lappy will feature a Core Ultra Series 4 chip from Intel's upcoming Nova Lake lineup, and is part of Gigabyte's <a href=\"https://www.gigabyte.com/Consumer/gigabyte-event\" target=\"_blank\">\"Agentic in Action\" presentation.</a> </p><p>If you don't know what Agentic in Action means, it suggests Gigabyte's new lineup will be designed with AI agents in mind. Or, it shows that Gigabyte knows AI is a cash cow right now, and it's beneficial to go all in on it. </p><p>Either way. The Intel Core Ultra Series 4 (code-named Nova Lake) is a chip series that Intel seems to be quite excited about. According to the company's <a href=\"https://www.pcgamer.com/hardware/processors/intel-giving-us-a-reason-to-be-excited-for-nova-lake-weve-had-a-bit-of-a-hole-in-our-portfolio-for-high-end-desktop-nova-lake-filled-in-that-gap/\" target=\"_blank\">earnings report back in October,</a> Intel will be using its 18A-P node in at least some part of the Nova Lake lineup, and CEO Lip-Bu Tan says it has \"design wins expected to be twice those of Panther Lake at launch\".</p><div style=\"min-height: 250px;\">                                <div class=\"kwizly-quiz kwizly-OaD0YW\"></div>                            </div>                            <script src=\"https://kwizly.com/embed/OaD0YW.js\" async=\"\"></script><p>18A-P is said to get 9% higher performance using the same power or 18% lower power for the same performance, suggesting chips using the process may be solid performers. Given gaming laptops will want an efficient mix of power and performance, it's certainly a pretty exciting time for Intel. </p><div class=\"see-more see-more--clipped\"><figure><blockquote class=\"twitter-tweet hawk-ignore\" data-lang=\"en\" cite=\"https://twitter.com/cantworkitout/status/2133215572980908496\"><p lang=\"en\" dir=\"ltr\">Ultra-thin on the outside, yet fully loaded with true MASTER power underneath for #CES2027. 🔥🖤 Think you know what is coming? Step into #AgenticInAction: https://t.co/hnHsN3UkCB#GIGABYTEEvent @intel pic.twitter.com/mint4kxX3G<a href=\"https://twitter.com/cantworkitout/status/2133215572980908496\">December 16, 2026</a></p></blockquote></figure><div class=\"see-more__filter\"></div></div><p>Aorus is a high-end lineup, traditionally, which implies this gaming laptop won't be aimed at those on a budget, but we'll have to wait until next year to see just how much it will take out of our wallets. </p><p>No specifics are given on the \"ultra-thin\" claim just yet, but one might assume it is thinner than the 19-24.5 mm height of the current Aorus Master 16 Gen 2 lineup. If so, and if the new Nova Lake chips are as powerful as Intel is claiming, Gigabyte could be onto a real winner here. It's just a shame that the memory crisis takes the shine off new gaming hardware. And the AI nod rings a little hollow to me, with that in mind. </p>",
+"summary": "Aorus, Gigabyte's high-end gaming hardware lineup, is currently teasing a new \"ultra-thin\" gaming laptop that is to be unveiled at CES at the start of January 2027 ( via TechPowerUp ). The new lappy will feature a Core Ultra Series 4 chip from Intel's upcoming Nova Lake lineup, a",
+"img": "https://cdn.mos.cms.futurecdn.net/pziH88Q2QG9gconcK6pgq3-1920-80.jpg",
+"date": "2026-12-17T11:34:29+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
 "reason": ""
+},
+"41653b0c20": {
+"feed": "pcgamer",
+"title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+"link": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+"html": "<p>GameMaker is laying off a number of staff as it restructures the company for a \"more sustainable future.\"</p><p>Russel Kay, Head of GameMaker and senior product director at developer YoYoGames' parent company Opera, announced the job cuts in a <a href=\"https://gamemaker.io/en/blog/gamemaker-team-update\" target=\"_blank\">statement</a> posted to the GameMaker website. \"Our industry has faced serious challenges in recent years, and we have not been immune. It has been concluded that we need to change our business model and restructure the company to give GameMaker a more sustainable future and allow it to continue serving the developer community.\"</p><p>Kay went on to explain that the restructure had resulted in the loss of \"several brilliant colleagues.\"</p><p>The scale of these layoffs is not mentioned in Kay's statement, but on Bluesky, game developer Daniel J. Menezes <a href=\"https://bsky.app/profile/danjohnston.uk/post/3n4psgdqmtk2s\" target=\"_blank\">pointed out</a> that \"at least five\" employees at YoYoGames and Opera had changed their LinkedIn statuses to \"open to work.\" In the same post, Menezes noted these internal job cuts arrive \"just a few weeks after all external contractors were laid off.\"</p><p>The specific nature of the challenges GameMaker has faced is not mentioned. But earlier this year, GameMaker <a href=\"https://gamemaker.io/en/blog/gmrt-update\" target=\"_blank\">announced</a> that its \"next generation runtime\", GMRT, would be available on a commercially free license, including access to the GMRT source code. </p><blockquote class=\"bluesky-embed\" data-bluesky-uri=\"at://did:plc:ylhc2xf5ymnd6ebkwqobaqbo/app.bsky.feed.post/3n4psgdqmtk2s\" data-bluesky-cid=\"bafyreienqj2nrhcwpuep66dn7as2brffc53c5l7kselb4pgqpq5ykplgta\" cite=\"https://bsky.app/profile/danjohnston.uk/post/3n4psgdqmtk2s\"><p lang=\"en\">It looks like internal layoffs are happening at GameMaker today, just a few weeks after all external contractors were laid off. At least five staffers have changed their status to open for work on LinkedIn, with three posting about it.10 days before Christmas. A really, really sad situation.</p>— @danjohnston.uk (<a href=\"https://bsky.app/profile/did:plc:ylhc2xf5ymnd6ebkwqobaqbo?ref_src=embed\">@danjohnston.uk.bsky.social</a>) <a href=\"https://bsky.app/profile/danjohnston.uk/post/3n4psgdqmtk2s\">2026-12-17T11:04:01.244Z</a></blockquote><p>Previously, commercial projects required users to purchase a professional license—a one-time fee of $99.99. GameMaker explained the goal was to create a \"streamlined licensing model\".  The software restricts certain functions, like exporting to consoles, to an Enterprise license, which has a monthly subscription fee of $79.99. </p><p>Relatedly, GameMaker also implemented <a href=\"https://gamemaker.io/en/blog/gamemaker-ai-contributions\" target=\"_blank\">stringent guidelines</a> surrounding AI-generated contributions—inspired by similar guidelines for the open-source engine Godot—stating expressly that it does not believe in \"forcing AI-assisted workflows onto GameMaker users\". This is contrary to many other game creation software like Unreal and Unity, which have <a href=\"https://www.pcgamer.com/gaming-industry/unreal-engine-6-to-jettison-key-scripting-feature-earlier-than-planned-in-favor-of-ai-coding/\">eagerly</a> <a href=\"https://www.pcgamer.com/unity-says-its-building-its-ai-suite-in-a-transparent-and-responsible-manner-after-its-first-swing-didnt-go-down-so-well-earlier-this-year/\">embraced</a> AI in their toolkits.</p><p>While both changes are admirable, it's easy to see how they might create short-term challenges in the current economic climate. Kay says the decision to lay off staff \"has not been made lightly\" and \"while it is a necessary step, I'm genuinely sad to say goodbye to so many talented people and friends.\" He adds that GameMaker is committed to pressing on \"with a smaller core team, which will focus on building our products, collaborating with the community, and forging ahead.\"</p><div class=\"product\"><a data-dimension112=\"badfcc9c-fa09-11f1-a4ce-cd93b41e0de5\" data-action=\"Deal Block\" data-label=\"2027 games\" data-dimension48=\"2027 games\" target=\"_blank\" rel=\"nofollow\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:661px;\"><p class=\"vanilla-image-block\" style=\"padding-top:98.94%;\"><img id=\"6offQUY4CXebir2TC27dMd\" name=\"kingdom come 2 square\" caption=\"\" alt=\"\" src=\"https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"661\" height=\"654\" attribution=\"\" endorsement=\"\" credit=\"\" class=\"\" /></p></div></div></figure></a><p><a href=\"https://www.pcgamer.com/games/new-pc-games-2027/\" target=\"_blank\" data-dimension112=\"badfcc9c-fa09-11f1-a4ce-cd93b41e0de5\" data-action=\"Deal Block\" data-label=\"2027 games\" data-dimension48=\"2027 games\" data-dimension25=\"\"><strong>2027 games</strong></a>: All the upcoming games<br /><a href=\"https://www.pcgamer.com/the-best-pc-games/\" target=\"_blank\"><strong>Best PC games</strong></a>: Our all-time favorites<br /><a href=\"https://www.pcgamer.com/the-50-best-free-pc-games/\" target=\"_blank\"><strong>Free PC games</strong></a>: Freebie fest<br /><a href=\"https://www.pcgamer.com/best-fps-games/\" target=\"_blank\"><strong>Best FPS games</strong></a>: Finest gunplay<br /><a href=\"https://www.pcgamer.com/best-rpgs-of-all-time/\" target=\"_blank\"><strong>Best RPGs</strong></a>: Grand adventures<br /><a href=\"https://www.pcgamer.com/the-best-co-op-games/\" target=\"_blank\"><strong>Best co-op games</strong></a>: Better together</p></div>",
+"summary": "GameMaker is laying off a number of staff as it restructures the company for a \"more sustainable future.\" Russel Kay, Head of GameMaker and senior product director at developer YoYoGames' parent company Opera, announced the job cuts in a statement posted to the GameMaker website.",
+"img": "https://cdn.mos.cms.futurecdn.net/9fdcac4b56f642b31b2b4cb17fdd63f6-1920-80.jpg",
+"date": "2026-12-17T11:04:09+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "drop",
+"reason": "Wirtschaftssorgen (Entlassungen)"
+},
+"b4ac9b33c4": {
+"feed": "computerbase",
+"title": "Intel Core Ultra 4 BFC: Nova Lake mit riesigem „Big Fucking Cache“ (L3) „abgelichtet“ (Update)",
+"link": "https://www.computerbase.de/news/prozessoren/nova-lake-bfc-die-shot-erste-bilder-zeigen-riesigen-l3-cache-und-tiles-im-details.100876/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/5/6/3-9956bf6c136619e5/article-640x360.d8f0dd30.jpg\"><p>Keine drei Wochen vor der vermuteten Enthüllung auf der CES 2027 gibt es nun das erste Bild von Intel Nova Lake mit riesigem L3-Cache. Der „Die Shot“ macht auch sichtbar, dass durch unterschiedliche Fertigungsstufen die eigentlich gleichen Kerne mal kleiner und mal größer ausfallen können.</p>",
+"summary": "Keine drei Wochen vor der vermuteten Enthüllung auf der CES 2027 gibt es nun das erste Bild von Intel Nova Lake mit riesigem L3-Cache. Der „Die Shot“ macht auch sichtbar, dass durch unterschiedliche Fertigungsstufen die eigentlich gleichen Kerne mal kleiner und mal größer ausfall",
+"img": "https://pics.computerbase.de/1/2/6/5/6/3-9956bf6c136619e5/article-640x360.d8f0dd30.jpg",
+"date": "2026-12-17T07:42:00+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": ""
+},
+"90815c4f2f": {
+"feed": "computerbase",
+"title": "VPN: Windscribe verlässt Kanada wegen neuer Speicher­pflichten",
+"link": "https://www.computerbase.de/news/apps/vpn-windscribe-verlaesst-kanada-wegen-neuer-speicherpflichten.100882/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/5/6/9-b83ed19d4a9957e5/article-640x360.10ccdb94.jpg\"><p>Der VPN-Anbieter Windscribe hat angekündigt, Kanada zu verlassen. Auslöser ist der Lawful Access Act (Bill C-22), der am 16. Dezember in Kraft getreten ist. Er kann die Regierung ermächtigen, Anbieter zur Speicherung von Nutzerdaten für bis zu sechs Monate zu verpflichten und darüber zu schweigen.</p>",
+"summary": "Der VPN-Anbieter Windscribe hat angekündigt, Kanada zu verlassen. Auslöser ist der Lawful Access Act (Bill C-22), der am 16. Dezember in Kraft getreten ist. Er kann die Regierung ermächtigen, Anbieter zur Speicherung von Nutzerdaten für bis zu sechs Monate zu verpflichten und dar",
+"img": "https://pics.computerbase.de/1/2/6/5/6/9-b83ed19d4a9957e5/article-640x360.10ccdb94.jpg",
+"date": "2026-12-17T11:15:00+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": ""
+},
+"b94cc3c032": {
+"feed": "deskmodder",
+"title": "FRITZ!Box 6690 Pro, 6690, 6670 und 6660 Cable mit einem Labor",
+"link": "https://www.deskmodder.de/blog/2026/12/17/fritzbox-6690-pro-6690-6670-und-6660-cable-mit-einem-labor/",
+"html": "<div style=\"float: center;\"><img width=\"500\" height=\"281\" src=\"https://www.deskmodder.de/blog/wp-content/uploads/2025/07/fritzbox-allgemein-logo-500x281.png\" class=\"attachment-medium size-medium wp-post-image\" alt=\"\" style=\"margin-bottom:10px;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://www.deskmodder.de/blog/wp-content/uploads/2025/07/fritzbox-allgemein-logo-500x281.png 500w, https://www.deskmodder.de/blog/wp-content/uploads/2025/07/fritzbox-allgemein-logo-810x456.png 810w, https://www.deskmodder.de/blog/wp-content/uploads/2025/07/fritzbox-allgemein-logo-306x172.png 306w, https://www.deskmodder.de/blog/wp-content/uploads/2025/07/fritzbox-allgemein-logo.png 1280w\" sizes=\"(max-width: 500px) 100vw, 500px\" /></div>\n<p>Mal kurz informiert, denn die Kabelboxen sind heute mal wieder an der Reihe und erhalten ein neues Labor-Update. Mit dabei sind die FRITZ!Box 6690 Pro, 6690, FRITZ!Box 6670 und 6660 Cable. Also alle vier Kabelboxen, die derzeit für das kommende&#8230; </p>\n<p>Der Beitrag <a href=\"https://www.deskmodder.de/blog/2026/12/17/fritzbox-6690-pro-6690-6670-und-6660-cable-mit-einem-labor/\">FRITZ!Box 6690 Pro, 6690, 6670 und 6660 Cable mit einem Labor</a> erschien zuerst auf <a href=\"https://www.deskmodder.de/blog\">Deskmodder.de</a>. Tipp: Nutze <a href=\"https://www.google.com/preferences/source?q=deskmodder.de\" target=\"_blank\">Deskmodder als bevorzugte Quelle</a> in der Google-Suche.</p>\n<p><a href=\"https://www.amazon.de/gp/angebote?tag=deskmodderde-21\" target=\"_blank\" rel=\"noopener\"><b>Amazon Blitzangebote:</b> Immer die aktuellen Angebote im Überblick. Bei einem Kauf über diesen Link unterstützt ihr uns ohne weitere Kosten.</a></p>",
+"summary": "Mal kurz informiert, denn die Kabelboxen sind heute mal wieder an der Reihe und erhalten ein neues Labor-Update. Mit dabei sind die FRITZ!Box 6690 Pro, 6690, FRITZ!Box 6670 und 6660 Cable. Also alle vier Kabelboxen, die derzeit für das kommende… Der Beitrag FRITZ!Box 6690 Pro, 66",
+"img": "https://www.deskmodder.de/blog/wp-content/uploads/2025/07/fritzbox-allgemein-logo-500x281.png",
+"date": "2026-12-17T11:27:20+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": ""
+},
+"782fd91153": {
+"feed": "windowslatest",
+"title": "Microsoft confirms it’ll block future Windows 11 versions on fully supported PCs missing one Secure Boot certificate, and how to check yours",
+"link": "https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/",
+"html": "<p>Microsoft has quietly confirmed that it&#8217;ll block you from installing future major versions of Windows 11 on a PC that&#8217;s missing a specific Secure Boot certificate update. This could affect you even if your PC officially supports Windows 11 and uses UEFI with Secure Boot turned on. In a support document seen by Windows Latest, [&#8230;]</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/\">Microsoft confirms it&#8217;ll block future Windows 11 versions on fully supported PCs missing one Secure Boot certificate, and how to check yours</a> appeared first on <a rel=\"nofollow\" href=\"https://www.windowslatest.com\">Windows Latest</a></p>",
+"summary": "Microsoft has quietly confirmed that it’ll block you from installing future major versions of Windows 11 on a PC that’s missing a specific Secure Boot certificate update. This could affect you even if your PC officially supports Windows 11 and uses UEFI with Secure Boot turned on",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-system-requirement-error.jpg",
+"date": "2026-12-17T11:34:14+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"c3fcdde375": {
+"feed": "heise",
+"title": "TeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien",
+"link": "https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.",
+"summary": "TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/5/8/shutterstock_1460605943-e2d3f450bf4ebcba.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-17T11:18:00+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"defad6a630": {
+"feed": "heise",
+"title": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
+"link": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.",
+"summary": "Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/7/7/Gemini-Titanium-1f86087c64f0d41c.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-17T11:07:00+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"05c42222ed": {
+"feed": "heise",
+"title": "KI findet in einer Stunde Shakespeares unbekannte Schulden in Gerichtsakten",
+"link": "https://www.heise.de/news/KI-findet-in-einer-Stunde-Shakespeares-unbekannte-Schulden-in-Gerichtsakten-11564084.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Ein weiterer Fall zeigt, dass KI-Modelle in kürzester Zeit Forschungsarbeit erledigen können, für die Menschen bislang Monate oder gar Jahre gebraucht haben.",
+"summary": "Ein weiterer Fall zeigt, dass KI-Modelle in kürzester Zeit Forschungsarbeit erledigen können, für die Menschen bislang Monate oder gar Jahre gebraucht haben.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/2/1/Shakespeare-d6e49c7207165c85.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-17T11:04:00+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"1f704f6168": {
+"feed": "heise-security",
+"title": "TeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien",
+"link": "https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html",
+"html": "TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.",
+"summary": "TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/5/8/shutterstock_1460605943-e2d3f450bf4ebcba.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-17T11:18:00+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"cbd623bf11": {
+"feed": "heise-security",
+"title": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
+"link": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html",
+"html": "Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.",
+"summary": "Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/7/7/Gemini-Titanium-1f86087c64f0d41c.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-17T11:07:00+00:00",
+"seen": "2026-12-17T11:39:49.306148+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
 }
 }

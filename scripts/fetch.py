@@ -9,7 +9,9 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.request
+from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -104,6 +106,22 @@ def parse(xml_bytes):
     return out
 
 
+def og_image(url):
+    """Preview image of an article page (og:image), or "" if there is none."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            page = r.read(400000).decode("utf-8", "replace")
+    except Exception:
+        return ""
+    for pat in (r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]*content=["\'](https://[^"\']+)',
+                r'<meta[^>]+content=["\'](https://[^"\']+)["\'][^>]*property=["\']og:image["\']'):
+        m = re.search(pat, page, re.I)
+        if m:
+            return html.unescape(m.group(1))
+    return ""
+
+
 def main():
     feeds = json.loads((ROOT / "feeds.json").read_text())
     items = json.loads(ITEMS.read_text()) if ITEMS.exists() else {}
@@ -131,6 +149,21 @@ def main():
                           "date": date.isoformat(), "seen": now.isoformat(),
                           "decision": None, "reason": ""}
             added += 1
+    # Feeder opens every article page to find a preview image when the feed has
+    # none, one page at a time for all feeds of one host. Look the image up here
+    # instead so that every item can carry one.
+    hosts = {urlparse(f["url"]).netloc for f in feeds}
+    looked = 0
+    for it in items.values():
+        if it.get("img") or it.get("img_tried") or it["decision"] == "drop":
+            continue
+        if urlparse(it["link"]).netloc not in hosts or looked >= 400:
+            continue
+        it["img"] = og_image(it["link"])
+        it["img_tried"] = True
+        looked += 1
+        time.sleep(0.2)
+    print(f"preview images looked up: {looked}")
     cutoff = (now - timedelta(days=KEEP_DAYS)).isoformat()
     items = {k: v for k, v in items.items() if v["seen"] >= cutoff}
     ITEMS.parent.mkdir(exist_ok=True)

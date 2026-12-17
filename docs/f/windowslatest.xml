@@ -4,7 +4,16 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 11:18:46 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:43:26 +0000</lastBuildDate>
+<item>
+<title>Microsoft confirms it’ll block future Windows 11 versions on fully supported PCs missing one Secure Boot certificate, and how to check yours</title>
+<link>https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/</link>
+<guid isPermaLink="false">782fd91153</guid>
+<pubDate>Thu, 17 Dec 2026 11:34:14 +0000</pubDate>
+<description><![CDATA[<p>Microsoft has quietly confirmed that it&#8217;ll block you from installing future major versions of Windows 11 on a PC that&#8217;s missing a specific Secure Boot certificate update. This could affect you even if your PC officially supports Windows 11 and uses UEFI with Secure Boot turned on. In a support document seen by Windows Latest, [&#8230;]</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/">Microsoft confirms it&#8217;ll block future Windows 11 versions on fully supported PCs missing one Secure Boot certificate, and how to check yours</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-system-requirement-error.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Exclusive: Lenovo Legion 7n is the first gaming laptop with NVIDIA RTX Spark, and it’s built on the Legion 7a 15</title>
 <link>https://www.windowslatest.com/2026/12/17/exclusive-lenovo-legion-7n-is-the-first-gaming-laptop-with-nvidia-rtx-spark-and-its-built-on-the-legion-7a-15/</link>
@@ -12,6 +21,7 @@
 <pubDate>Wed, 16 Dec 2026 22:00:04 +0000</pubDate>
 <description><![CDATA[<p>The leaked Legion 7n matches the Legion 7a 15's port layout and numpad-free keyboard, a chassis Lenovo already built around a single unified-memory chip. RTX Spark laptops start at $2,599 and the 7a 15 at $2,631, while Call of Duty and PUBG won't arrive on the platform until 2027.</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/17/exclusive-lenovo-legion-7n-is-the-first-gaming-laptop-with-nvidia-rtx-spark-and-its-built-on-the-legion-7a-15/">Exclusive: Lenovo Legion 7n is the first gaming laptop with NVIDIA RTX Spark, and it&#8217;s built on the Legion 7a 15</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Lenovo-Legion-7n-gaming-laptop-with-NVIDIA-RTX-Spark-shown-in-white-with-a-hinge-speaker-grille-and-backlit-keyboard.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Classic Outlook just won: Microsoft adds six more years of support, to at least 2035, and stops forcing the switch to new Outlook on Windows</title>
@@ -20,6 +30,7 @@
 <pubDate>Wed, 16 Dec 2026 18:02:42 +0000</pubDate>
 <description><![CDATA[<p>It looks like Microsoft has finally come to the realization that a lot of us who use Outlook Classic would rather use it for another decade than switch to New Outlook. As exclusively reported by Windows Latest last week, Microsoft quietly abandoned its plan to force New Outlook on users in March 2027. Now, it’s [&#8230;]</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/16/classic-outlook-just-won-microsoft-adds-six-more-years-of-support-to-at-least-2035-and-stops-forcing-the-switch-to-new-outlook-on-windows/">Classic Outlook just won: Microsoft adds six more years of support, to at least 2035, and stops forcing the switch to new Outlook on Windows</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Outlook-for-Windows-update.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Even Microsoft’s own engineers are skipping Windows 11’s WinUI, as its rebuilt Xbox app uses Rust and GPUI instead and boots in under two seconds</title>
@@ -28,6 +39,7 @@
 <pubDate>Wed, 16 Dec 2026 13:55:15 +0000</pubDate>
 <description><![CDATA[<p>Xbox Labs lists the Rust app at 1.7 seconds to Home, against 10.7 seconds for the current app. We found GPUI strings in its executable and no WinUI or XAML modules, even though Microsoft maintains windows-reactor for building WinUI 3 apps in Rust, and Discord has bet on GPUI too.</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/">Even Microsoft&#8217;s own engineers are skipping Windows 11&#8217;s WinUI, as its rebuilt Xbox app uses Rust and GPUI instead and boots in under two seconds</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Microsofts-new-Rust-Xbox-app-skips-WinUI-for-the-GPUI.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Microsoft used to make great free apps like Windows Movie Maker, but now Windows 11’s Clipchamp won’t export my own 4K iPhone video unless I pay for Microsoft 365</title>
@@ -36,6 +48,7 @@
 <pubDate>Wed, 16 Dec 2026 11:05:15 +0000</pubDate>
 <description><![CDATA[<p>While Windows Movie Maker let you save videos without paying a single dime, the free version of Microsoft Clipchamp on Windows 11 caps exports at 1080p. All I did was trim two measly seconds off a 4K video and add a single word and the export button vanished when I selected 4K. </p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/16/microsoft-used-to-make-great-free-apps-like-windows-movie-maker-but-now-windows-11s-clipchamp-wont-export-my-own-4k-iphone-video-unless-i-pay-for-microsoft-365/">Microsoft used to make great free apps like Windows Movie Maker, but now Windows 11&#8217;s Clipchamp won&#8217;t export my own 4K iPhone video unless I pay for Microsoft 365</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-Clipchamp-is-a-web-app-that-asks-money-to-do-basic-stuff.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>I’ve run Windows 11 on an unsupported PC since 2021, but Microsoft is removing the code that lets it boot the next version</title>
@@ -44,6 +57,7 @@
 <pubDate>Tue, 15 Dec 2026 21:12:53 +0000</pubDate>
 <description><![CDATA[<p>Microsoft has admitted that the next version of Windows 11, expected to be called 27H2, will mandate UEFI and block bypasses.</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/16/ive-run-windows-11-on-an-unsupported-pc-since-2021-but-microsoft-is-removing-the-code-that-lets-it-boot-the-next-version/">I&#8217;ve run Windows 11 on an unsupported PC since 2021, but Microsoft is removing the code that lets it boot the next version</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/This-PC-cant-run-Windows-11.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Windows 11 Mail app was free, but the new Outlook that replaced it puts ads between your emails, and removing them costs $1.99 a month</title>
@@ -52,6 +66,7 @@
 <pubDate>Tue, 15 Dec 2026 14:25:05 +0000</pubDate>
 <description><![CDATA[<p>I had unread emails in the new Outlook for Windows, but somehow I had an advertisement in such a small inbox too. Turns out, it was an ad for Norton VPN. Getting rid of it and other ads and more would cost me almost 20 dollars a year.</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/15/windows-11-mail-app-was-free-but-the-new-outlook-that-replaced-it-puts-ads-between-your-emails-and-removing-them-costs-1-99-a-month/">Windows 11 Mail app was free, but the new Outlook that replaced it puts ads between your emails, and removing them costs $1.99 a month</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Microsofts-new-Outlook-is-a-web-app-with-ads.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>“We’ll… laugh at the idea of prompts”: A top Microsoft exec wants AI to do 10 hours of work for every 10 minutes you spend with it</title>
@@ -60,6 +75,7 @@
 <pubDate>Tue, 15 Dec 2026 10:25:58 +0000</pubDate>
 <description><![CDATA[<p>In an interview recorded at Ignite, Copilot EVP Charles Lamanna explains why he expects fewer management layers, blended teams and more valuable subject matter experts, and how Microsoft checks AI agent work in Copilot Cowork with shadow traffic and staged rollouts before it reaches employees.</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/15/well-laugh-at-the-idea-of-prompts-a-top-microsoft-exec-wants-ai-to-do-10-hours-of-work-for-every-10-minutes-you-spend-with-it/">&#8220;We&#8217;ll… laugh at the idea of prompts&#8221;: A top Microsoft exec wants AI to do 10 hours of work for every 10 minutes you spend with it</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-EVP-Charles-Lamanna-explains-how-Copilot-agents-could-move-beyond-chat-prompts.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Exclusive: Lenovo’s first Intel gaming handheld is a Legion Go Gen 2 with up to Arc G3 Extreme, the same 8.8-inch OLED and new TMR sticks</title>
@@ -68,6 +84,7 @@
 <pubDate>Mon, 14 Dec 2026 19:40:26 +0000</pubDate>
 <description><![CDATA[<p>Images of the Intel-powered Legion Go Gen 2 show the kickstand, FPS mode controller and a USB-C port with a lightning-bolt icon. Intel's Arc G3 Extreme has already beaten Ryzen Z2 Extreme handhelds in games, but Lenovo's cooling and power limits will decide how this one performs.</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/15/exclusive-lenovos-first-intel-gaming-handheld-is-a-legion-go-gen-2-with-up-to-arc-g3-extreme-the-same-8-8-inch-oled-and-new-tmr-sticks/">Exclusive: Lenovo&#8217;s first Intel gaming handheld is a Legion Go Gen 2 with up to Arc G3 Extreme, the same 8.8-inch OLED and new TMR sticks</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Lenovos-Legion-Go-Gen-2-is-getting-an-Intel-version-with-Arc-G3-Extreme.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Windows 7’s weather gadget only showed the weather, but Windows 11’s Weather app shows ads that stay on screen as you scroll</title>
@@ -76,6 +93,7 @@
 <pubDate>Mon, 14 Dec 2026 14:28:51 +0000</pubDate>
 <description><![CDATA[<p>I opened up the Windows 11 Weather app to check the forecast of New York City and received advertisements for hotel reservations by Booking.com. Both advertisements stayed as I scrolled down and checked out other statistics. So I decided to go back in time and see how the Windows 7 Weather gadget handled the forecast.</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/14/windows-7s-weather-gadget-only-showed-the-weather-but-windows-11s-weather-app-shows-ads-that-stay-on-screen-as-you-scroll/">Windows 7&#8217;s weather gadget only showed the weather, but Windows 11&#8217;s Weather app shows ads that stay on screen as you scroll</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-7-desktop-gadgets.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
 <title>Microsoft says “Windows runs on WinUI” and shows off Apple’s native apps, but its own Outlook, Teams and Weather apps are still web-based</title>
@@ -84,6 +102,7 @@
 <pubDate>Mon, 14 Dec 2026 13:20:08 +0000</pubDate>
 <description><![CDATA[<p>In a 92-second video, Microsoft says modern Windows apps are built with WinUI. In our tests, the new Outlook idled at up to 636MB of RAM, Teams at close to 1GB and Weather at over 1.2GB, and Clipchamp and Copilot are web apps too. Apple, meanwhile, ships native WinUI apps on Windows.</p>
 <p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/">Microsoft says &#8220;Windows runs on WinUI&#8221; and shows off Apple&#8217;s native apps, but its own Outlook, Teams and Weather apps are still web-based</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-shows-off-the-WinUI-based-Apple-apps-in-Windows-11.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
