@@ -21,6 +21,11 @@ Wissenschaft ab.
   Schreckensmeldung, Naturkatastrophen mit Opfern.
 - **Werbung:** als "Anzeige" markierte Artikel, reine Deals/Schnäppchen-Werbung.
 - **GTA:** Meldungen zu GTA (kein Interesse).
+- **Clickbait:** reißerische Überschriften, die den Inhalt zurückhalten oder nur
+  Neugier ködern ("Unglaublich, was dieser Spieler gefunden hat", "Die Entwickler
+  haben das ernsthaft eingebaut", "Ihr werdet nicht glauben ..."), sowie reine
+  Meinungs- und Empörungsstücke ohne Nachrichtenwert. Eine sachliche Überschrift,
+  die klar sagt, worum es geht, bleibt drin, auch wenn sie locker formuliert ist.
 
 ## Behalten (keep)
 
