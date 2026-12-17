@@ -4,7 +4,35 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 10:45:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:07:29 +0000</lastBuildDate>
+<item>
+<title>Neue PC-Spiele im Januar 2027: „Tropico 7“</title>
+<link>https://www.heise.de/news/Neue-PC-Spiele-im-Januar-2027-Tropico-7-11563320.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">f490c7350c</guid>
+<pubDate>Thu, 17 Dec 2026 11:01:00 +0000</pubDate>
+<description><![CDATA[Im Januar gehen unter anderem „Warhammer 40,000: Dark Heresy“, „Stranger Than Heaven“ und „Tropico 7“ an den Start.]]></description>
+</item>
+<item>
+<title>heise+ | MS-Office-Dateien in LibreOffice: Font-Probleme beheben</title>
+<link>https://www.heise.de/ratgeber/MS-Office-Dateien-in-LibreOffice-Font-Probleme-beheben-11466298.html?wt_mc=rss.red.ho.ho.rdf.beitrag_plus.beitrag_plus</link>
+<guid isPermaLink="false">da37ab1461</guid>
+<pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+<description><![CDATA[Kaputte Layouts in MS-Office-Dokumenten, die in LibreOffice geladen werden, haben oft mit fehlenden Schriften zu tun. So greifen Sie kontrollierend ein.]]></description>
+</item>
+<item>
+<title>Interview: Über die Herausforderungen autonomer Roboter im Krankenhausbetrieb</title>
+<link>https://www.heise.de/hintergrund/Interview-Ueber-die-Herausforderungen-autonomer-Roboter-im-Krankenhausbetrieb-11547995.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">515425f4c2</guid>
+<pubDate>Thu, 17 Dec 2026 10:46:00 +0000</pubDate>
+<description><![CDATA[In ersten Kliniken fahren Roboter verschiedener Hersteller. Elvios Gründer erklären, wie sie Aufzüge, Türen und Abläufe verbinden und wo die Grenzen liegen.]]></description>
+</item>
+<item>
+<title>AWS: FinOps-Agent analysiert Kosten organisationsweit</title>
+<link>https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">e4f90047a2</guid>
+<pubDate>Thu, 17 Dec 2026 10:39:00 +0000</pubDate>
+<description><![CDATA[AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.]]></description>
+</item>
 <item>
 <title>Android 17 QPR3: Beta 6 mit Bugfixes für Pixel-Geräte</title>
 <link>https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>

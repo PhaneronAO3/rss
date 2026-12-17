@@ -33,10 +33,14 @@ def rss(title, link, desc, entries):
            f"<title>{escape(title)}</title>", f"<link>{escape(link)}</link>",
            f"<description>{escape(desc)}</description>", f"<lastBuildDate>{now}</lastBuildDate>"]
     for e in entries:
+        img = e.get("img") or ""
+        ext = img.split("?")[0].rsplit(".", 1)[-1].lower()
+        mime = {"png": "image/png", "webp": "image/webp", "gif": "image/gif"}.get(ext, "image/jpeg")
+        enc = [f'<enclosure url={quoteattr(img)} length="0" type="{mime}"/>'] if img else []
         out += ["<item>", f"<title>{escape(e['title'])}</title>", f"<link>{escape(e['link'])}</link>",
                 f"<guid isPermaLink=\"false\">{escape(e['id'])}</guid>",
                 f"<pubDate>{format_datetime(datetime.fromisoformat(e['date']))}</pubDate>",
-                f"<description>{cdata(e['html'])}</description>", "</item>"]
+                f"<description>{cdata(e['html'])}</description>", *enc, "</item>"]
     out += ["</channel>", "</rss>", ""]
     return "\n".join(out)
 
@@ -75,7 +79,7 @@ def main():
     dropped = []
     for e in rows:
         if e["decision"] == "drop" and e["seen"] >= dcut:
-            dropped.append({**e, "title": f"[{names.get(e['feed'], e['feed'])}] {e['title']}",
+            dropped.append({**e, "img": "", "title": f"[{names.get(e['feed'], e['feed'])}] {e['title']}",
                             "html": f"<p><b>Aussortiert:</b> {escape(e['reason'])}</p>"})
     (DOCS / "aussortiert.xml").write_text(
         rss("Aussortiert (Kontrolle)", BASE, "Vom Filter aussortierte Artikel der letzten Tage", dropped[:400]))

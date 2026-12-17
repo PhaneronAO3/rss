@@ -64,6 +64,20 @@ def plain(s, limit=280):
     return s[:limit]
 
 
+def image_of(el, desc):
+    for c in el.iter():
+        name = local(c.tag)
+        url = c.get("url") or ""
+        if not url.startswith("https://"):
+            continue
+        kind = c.get("type") or c.get("medium") or ""
+        if name == "thumbnail" or (name in ("enclosure", "content") and
+                                   (kind.startswith("image") or re.search(r"\.(jpe?g|png|webp|gif)(\?|$)", url, re.I))):
+            return url
+    m = re.search(r'<img[^>]+src=["\'](https://[^"\']+)', desc or "")
+    return html.unescape(m.group(1)) if m else ""
+
+
 def parse(xml_bytes):
     try:
         root = ET.fromstring(xml_bytes)
@@ -85,7 +99,8 @@ def parse(xml_bytes):
         desc = child_text(el, "description", "summary", "encoded", "content")
         date = parse_date(child_text(el, "pubdate", "date", "published", "updated"))
         out.append({"title": title, "link": link, "guid": child_text(el, "guid", "id") or link,
-                    "html": desc[:20000], "summary": plain(desc), "date": date})
+                    "html": desc[:20000], "summary": plain(desc), "date": date,
+                    "img": image_of(el, desc)})
     return out
 
 
@@ -105,12 +120,14 @@ def main():
         for e in entries:
             iid = hashlib.sha1((f["slug"] + "|" + e["guid"]).encode()).hexdigest()[:10]
             if iid in items:
+                if e["img"] and not items[iid].get("img"):
+                    items[iid]["img"] = e["img"]
                 continue
             date = e["date"] or now
             if date < now - timedelta(days=KEEP_DAYS):
                 continue
             items[iid] = {"feed": f["slug"], "title": e["title"], "link": e["link"],
-                          "html": e["html"], "summary": e["summary"],
+                          "html": e["html"], "summary": e["summary"], "img": e["img"],
                           "date": date.isoformat(), "seen": now.isoformat(),
                           "decision": None, "reason": ""}
             added += 1
