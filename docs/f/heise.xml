@@ -4,7 +4,31 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 12:07:53 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:13:21 +0000</lastBuildDate>
+<item>
+<title>Apple erlaubt App-Wechsel mit Datenübernahme unter iOS 27.2</title>
+<link>https://www.heise.de/news/Apple-erlaubt-App-Wechsel-mit-Datenuebernahme-unter-iOS-27-2-11564456.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">ba2a4f59e9</guid>
+<pubDate>Thu, 17 Dec 2026 12:04:00 +0000</pubDate>
+<description><![CDATA[Mit iOS 27.2 und iPadOS 27.2 können Entwickler Nutzern den Wechsel zu einer neuen App samt Daten und Einstellungen anbieten.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/5/0/8/shutterstock_2425555977-9ac28cc84d106c1c.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>KI-Kritik von Fotografen: Adobe frickelt Panikknopf bei Photoshop rein</title>
+<link>https://www.heise.de/news/KI-Kritik-von-Fotografen-Adobe-frickelt-Panikknopf-bei-Photoshop-rein-11564390.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">46167dadd7</guid>
+<pubDate>Thu, 17 Dec 2026 11:46:00 +0000</pubDate>
+<description><![CDATA[Nach heftiger Kritik von Fotografen hat Adobe reagiert. Ein neuer Zentralschalter knipst nun KI bei Photoshop und Lightroom aus.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/4/7/5/shutterstock_719314501-7e60f01f8db92ba9.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Windows Server 2028 Preview ausprobiert</title>
+<link>https://www.heise.de/tests/Windows-Server-2028-Preview-ausprobiert-11562602.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">05318d280e</guid>
+<pubDate>Thu, 17 Dec 2026 11:34:00 +0000</pubDate>
+<description><![CDATA[Die Preview von Windows Server 2028 enthält gehärtete Voreinstellungen. Im Test zeigt sich, wo das Upgrade hakt und welche Altlasten Admins ablösen müssen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/5/6/1/shutterstock_716644870-259540da69230f37.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>TeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien</title>
 <link>https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
