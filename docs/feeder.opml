@@ -4,6 +4,7 @@
 <body>
 <outline title="Games" text="Games">
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="PC Gamer" text="PC Gamer" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/pcgamer.xml"/>
+<outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Rock Paper Shotgun" text="Rock Paper Shotgun" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/rockpapershotgun.xml"/>
 </outline>
 <outline title="Hard / Software" text="Hard / Software">
 <outline feeder:notify="false" feeder:fullTextByDefault="false" feeder:fetchOgImages="true" title="ComputerBase" text="ComputerBase" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/computerbase.xml"/>
@@ -16,6 +17,12 @@
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="heise online News" text="heise online News" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/heise.xml"/>
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="heise security News" text="heise security News" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/heise-security.xml"/>
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="igor'sLAB" text="igor'sLAB" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/igorslab.xml"/>
+<outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Ars Technica" text="Ars Technica" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/arstechnica.xml"/>
+</outline>
+<outline title="KI" text="KI">
+<outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="The Decoder" text="The Decoder" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/the-decoder.xml"/>
+<outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Google AI Blog" text="Google AI Blog" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/google-ai.xml"/>
+<outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Simon Willison" text="Simon Willison" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/simonwillison.xml"/>
 </outline>
 <outline title="Wissenschaft" text="Wissenschaft">
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="All-geo" text="All-geo" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/all-geo.xml"/>
@@ -24,6 +31,9 @@
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="GeoLog" text="GeoLog" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/geolog.xml"/>
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="NASA Image of the Day" text="NASA Image of the Day" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/nasa-iotd.xml"/>
 <outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Universe Today" text="Universe Today" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/universetoday.xml"/>
+</outline>
+<outline title="Gute Nachrichten" text="Gute Nachrichten">
+<outline feeder:notify="false" feeder:fullTextByDefault="true" feeder:fetchOgImages="true" title="Squirrel News" text="Squirrel News" type="rss" xmlUrl="https://phaneronao3.github.io/rss/f/squirrel-news.xml"/>
 </outline>
 </body>
 </opml>
