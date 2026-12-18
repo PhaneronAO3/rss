@@ -4,7 +4,67 @@
 <title>The Decoder</title>
 <link>https://the-decoder.de/feed/</link>
 <description>The Decoder (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 14:47:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<item>
+<title>Claude wird zum Diktiertool: Spracheingabe funktioniert jetzt fast überall auf dem Computer</title>
+<link>https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/</link>
+<guid isPermaLink="false">810ba825c7</guid>
+<pubDate>Thu, 17 Dec 2026 19:50:05 +0000</pubDate>
+<description><![CDATA[<p><img width="2048" height="1152" src="https://the-decoder.de/wp-content/uploads/2026/07/claude_logo.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" fetchpriority="high" /></p>
+<p>        Anthropic stattet Claudes Desktop-App mit "Quick Write" aus: Per Tastenkürzel diktieren Nutzer unter Mac, Windows und Linux direkt in fast jede App, die KI bereinigt gesprochene Sätze automatisch. Dazu kommen Diktat in 60 Sprachen, Live-Übersetzung auf dem Smartphone und ein Sprachmodus, der Präsentationen oder Dokumente erstellt, während man weiterredet.</p>
+<p>Der Artikel <a href="https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/">Claude wird zum Diktiertool: Spracheingabe funktioniert jetzt fast überall auf dem Computer</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/07/claude_logo.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Von Korallen bis Erbgut-Eingriffen: Anthropics KI-Agenten liefern Hunderte vorläufige Biologie-Hypothesen</title>
+<link>https://the-decoder.de/von-korallen-bis-erbgut-eingriffen-anthropics-ki-agenten-liefern-hunderte-vorlaeufige-biologie-hypothesen/</link>
+<guid isPermaLink="false">86e1df3eb3</guid>
+<pubDate>Thu, 17 Dec 2026 18:20:41 +0000</pubDate>
+<description><![CDATA[<p><img width="1360" height="768" src="https://the-decoder.de/wp-content/uploads/2026/12/anthropic_bio_engineering_ai_agents.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Anthropic veröffentlicht im Programm "Claude Conjectures" Hunderte von KI-Agenten erstellte Biologie-Hypothesen und lobt 120.000 US-Dollar für deren Prüfung aus. Dafür durchforsten die Agenten Fachartikel sowie Rohdaten und untersuchen DNA-Abschnitte mit bis zu 64.000 Buchstaben. Damit fordert Anthropic KI-Kritiker heraus: Kann KI bedeutsame Forschung auf den Weg bringen, begleiten und womöglich sogar in weiten Teilen umsetzen?</p>
+<p>Der Artikel <a href="https://the-decoder.de/von-korallen-bis-erbgut-eingriffen-anthropics-ki-agenten-liefern-hunderte-vorlaeufige-biologie-hypothesen/">Von Korallen bis Erbgut-Eingriffen: Anthropics KI-Agenten liefern Hunderte vorläufige Biologie-Hypothesen</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/anthropic_bio_engineering_ai_agents.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>iPhone-Nutzer können sich ihre Finanzen jetzt von Googles KI aufschlüsseln lassen</title>
+<link>https://the-decoder.de/iphone-nutzer-koennen-sich-ihre-finanzen-jetzt-von-googles-ki-aufschluesseln-lassen/</link>
+<guid isPermaLink="false">d188e9d4e6</guid>
+<pubDate>Thu, 17 Dec 2026 17:00:10 +0000</pubDate>
+<description><![CDATA[<p><img width="1088" height="608" src="https://the-decoder.de/wp-content/uploads/2026/06/google_logo_wall-2.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        iPhone-Nutzer können Börsenkurse und ihr Portfolio ab sofort in einer eigenen App von Google Finanzen verfolgen.</p>
+<p>Der Artikel <a href="https://the-decoder.de/iphone-nutzer-koennen-sich-ihre-finanzen-jetzt-von-googles-ki-aufschluesseln-lassen/">iPhone-Nutzer können sich ihre Finanzen jetzt von Googles KI aufschlüsseln lassen</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/06/google_logo_wall-2.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Arm und Anthropic erweitern Model Hardware Standard auf Robotik und Industrieautomation</title>
+<link>https://the-decoder.de/arm-und-anthropic-erweitern-model-hardware-standard-auf-robotik-und-industrieautomation/</link>
+<guid isPermaLink="false">aea1930a9f</guid>
+<pubDate>Thu, 17 Dec 2026 16:50:20 +0000</pubDate>
+<description><![CDATA[<p><img width="1376" height="768" src="https://the-decoder.de/wp-content/uploads/2026/12/ckaude_mhs_robots.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Arm, Anthropic und der Janelia Research Campus erweitern den Model Hardware Standard (MHS) auf Robotik und Industrieautomation. Über den modellunabhängigen Standard können KI-Agenten Geräte verschiedener Hersteller im Netzwerk finden und steuern. AWS, Infineon und Universal Robots testen MHS bereits, eine Open-Source-Veröffentlichung ist für die erste Jahreshälfte 2027 geplant.</p>
+<p>Der Artikel <a href="https://the-decoder.de/arm-und-anthropic-erweitern-model-hardware-standard-auf-robotik-und-industrieautomation/">Arm und Anthropic erweitern Model Hardware Standard auf Robotik und Industrieautomation</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/ckaude_mhs_robots.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>OpenAIs donutförmiger ChatGPT-Lautsprecher verspätet sich angeblich wegen Lieferketten-Problemen</title>
+<link>https://the-decoder.de/openais-donutfoermiger-chatgpt-lautsprecher-verspaetet-sich-angeblich-wegen-lieferketten-problemen/</link>
+<guid isPermaLink="false">0996daade8</guid>
+<pubDate>Thu, 17 Dec 2026 16:32:32 +0000</pubDate>
+<description><![CDATA[<p><img width="1376" height="768" src="https://the-decoder.de/wp-content/uploads/2026/12/openai_hardware.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        OpenAIs donutförmiger KI-Lautsprecher für über 300 Dollar verspätet sich laut The Information wegen Lieferketten-Problemen auf frühestens März oder April. Zugleich soll das Gerät stärker auf Firmenkunden ausgerichtet werden. Der ursprüngliche Traum vom Smartphone-Nachfolger für die Masse weicht dem B2B-Alltag.</p>
+<p>Der Artikel <a href="https://the-decoder.de/openais-donutfoermiger-chatgpt-lautsprecher-verspaetet-sich-angeblich-wegen-lieferketten-problemen/">OpenAIs donutförmiger ChatGPT-Lautsprecher verspätet sich angeblich wegen Lieferketten-Problemen</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/openai_hardware.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Forscher findet mit Claude und GPT frühestes bekanntes Gerichtsdokument über Shakespeare</title>
+<link>https://the-decoder.de/forscher-findet-mit-claude-und-gpt-fruehestes-bekanntes-gerichtsdokument-ueber-shakespeare/</link>
+<guid isPermaLink="false">74d1a62374</guid>
+<pubDate>Thu, 17 Dec 2026 15:15:59 +0000</pubDate>
+<description><![CDATA[<p><img width="1344" height="756" src="https://the-decoder.de/wp-content/uploads/2026/12/ai_shakespeare.jpg" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Mithilfe von Claude und GPT hat ein Forscher in der KI-Datenbank Glyph Machina ein unbekanntes Gerichtsdokument über William Shakespeare aus dem Jahr 1593 entdeckt. Der Fund verschiebt die früheste bekannte Verbindung zwischen Shakespeare und dem Schauspieler Richard Burbage um anderthalb Jahre nach vorn. Die KI durchsuchte dabei in einer Stunde über 54.000 Zeilen fehlerhafter historischer Handschriften, eine Aufgabe, die manuell kaum leistbar wäre.</p>
+<p>Der Artikel <a href="https://the-decoder.de/forscher-findet-mit-claude-und-gpt-fruehestes-bekanntes-gerichtsdokument-ueber-shakespeare/">Forscher findet mit Claude und GPT frühestes bekanntes Gerichtsdokument über Shakespeare</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/ai_shakespeare.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Physical Intelligence stellt Roboter-Modell π1 für deutlich längere Aufgaben vor</title>
 <link>https://the-decoder.de/physical-intelligence-stellt-roboter-modell-%cf%801-fuer-deutlich-laengere-aufgaben-vor/</link>

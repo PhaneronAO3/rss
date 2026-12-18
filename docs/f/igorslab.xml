@@ -4,7 +4,15 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 14:47:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<item>
+<title>Acemagic M1A Pro+ Mini-PC im Test – AI MAX+ 395 und 128GB RAM entgegen aller Vernunft</title>
+<link>https://www.igorslab.de/acemagic-m1a-pro-mini-pc-im-test/</link>
+<guid isPermaLink="false">3466f10e9b</guid>
+<pubDate>Fri, 18 Dec 2026 04:30:53 +0000</pubDate>
+<description><![CDATA[Der Acemagic M1A Pro+ verbindet einen leistungsfähigen Prozessor mit einer besonders starken integrierten Grafik und umfangreicher Ausstattung. Im Test zeigt er bei CPU-Aufgaben solide bis sehr gute Ergebnisse und hebt sich bei grafikintensiven Anwendungen deutlich von anderen Mini-PCs mit integrierter Grafik ab. Der hohe Preis und die eingeschränkten Möglichkeiten zur Untersuchung des inneren Aufbaus sind wichtige Grenzen der Bewertung. Wichtigste Fakten Der getestete Rechner kombiniert einen AMD AI Max+ 395 mit 128 GB LPDDR5X-Arbeitsspeicher. Die Radeon 8060S fällt laut Autor bei grafikintensiven Tests gegenüber anderen integrierten Grafikeinheiten deutlich auf.]]></description>
+<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/5-Angled-Front.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Thermal Grizzly TG Putty Extreme im Test – Das Bessere ist des Guten Feind (je dünner es wird)</title>
 <link>https://www.igorslab.de/thermal-grizzly-tg-putty-extreme-im-test-das-bessere-ist-des-guten-feind-je-duenner-es-wird/</link>
@@ -164,14 +172,6 @@
 <pubDate>Sat, 28 Nov 2026 04:30:30 +0000</pubDate>
 <description><![CDATA[Der Praxistest des ASUS ProArt GR1X mit NVIDIA RTX Spark N1X zeigt eine interessante Plattform für lokale KI-Aufgaben, aber keine belastbare Grundlage für eine vollständige Bewertung der CPU-Energieeffizienz: Im eigenen U4-Benchmark waren die CPU-Leistungsdaten nur über einen kleinen Teil der Laufzeit hinweg zeitlich ausreichend abgedeckt. Die GPU-Telemetrie war dagegen nahezu vollständig. Die erfassten Wattwerte stammen aus NVIDIA-Schnittstellen; eine unabhängige elektrische Referenzmessung am Gerät lag nicht vor. Wichtigste Fakten Untersucht wurde die CPU-Leistungstelemetrie des RTX Spark unter Windows on ARM im ASUS ProArt GR1X.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/Running-01-2.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Lofree Flow Lite 2 84 im Test – Flache mechanische Tastatur mit überarbeiteter Ausstattung</title>
-<link>https://www.igorslab.de/lofree-flow-lite-2-84-im-test-flache-mechanische-tastatur-mit-ueberarbeiteter-ausstattung-in-progress/</link>
-<guid isPermaLink="false">70e276e23c</guid>
-<pubDate>Fri, 27 Nov 2026 04:30:52 +0000</pubDate>
-<description><![CDATA[Die Lofree Flow Lite 2 84 kombiniert ein flaches Gehäuse mit mechanischen Low-Profile-Switches und drei Verbindungsmöglichkeiten. Der vorliegende Artikelblock beschreibt Ausstattung, Gestaltung und Lieferumfang, enthält aber keine dokumentierten Praxisergebnisse zu Tippgefühl, Akustik, Laufzeit oder Leistung. Eine abschließende Bewertung dieser Eigenschaften ist daher nicht möglich. Wichtigste Fakten Das 75-Prozent-Layout mit 84 Tasten entspricht dem Grundkonzept der ersten Flow Lite. Zur Ausstattung zählen lineare Echo-Switches, Hot-Swap-Unterstützung, eine weiße Hintergrundbeleuchtung und ein Lautstärkeregler. Die Tastatur kann per USB-C, Bluetooth 5.3 oder kabelloser 2,4-GHz-Verbindung genutzt werden. Der reguläre Herstellerpreis beträgt 109 US-Dollar.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/Screenshot-2026-11-24-105029.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

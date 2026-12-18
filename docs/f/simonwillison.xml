@@ -4,7 +4,84 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 14:47:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<item>
+<title>UK mountains in the Grand Canyon</title>
+<link>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</link>
+<guid isPermaLink="false">27514b5d3e</guid>
+<pubDate>Thu, 17 Dec 2026 22:32:19 +0000</pubDate>
+<description><![CDATA[<p><strong>Tool:</strong> <a href="https://tools.simonwillison.net/fits-in-grand-canyon">UK mountains in the Grand Canyon</a></p>
+        <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href="https://en.wikipedia.org/wiki/Brecon_Beacons">Brecon Beacons</a> in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.</p>
+<p>Thanks to GPT-6.3 Astra and <a href="https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6">a whole lot of prompting</a> I now have an answer! It does... if you flip it upside down first.</p>
+<video controls playsinline preload="none"
+         width="1552" height="1080"
+         style="max-width: 100%; height: auto"
+         poster="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp"
+         aria-label="Demo of the Datasette charts agent (silent screen recording)"
+         aria-describedby="charts-demo-desc">
+    <source src="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4" type="video/mp4">
+    <a href="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4">Download the video (MP4)</a>
+  </video>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/gpt">gpt</a>, <a href="https://simonwillison.net/tags/vibe-coding">vibe-coding</a>, <a href="https://simonwillison.net/tags/tools">tools</a>, <a href="https://simonwillison.net/tags/geospatial">geospatial</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a></p>]]></description>
+<enclosure url="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</title>
+<link>https://simonwillison.net/2026/Dec/17/datasette-paper/</link>
+<guid isPermaLink="false">fe41953578</guid>
+<pubDate>Thu, 17 Dec 2026 21:14:21 +0000</pubDate>
+<description><![CDATA[<p><strong><a href="https://datasette.io/videos/day-17-datasette-paper">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p>
+Today's <a href="https://datasette.io/advent">Datasette Advent</a> video is the first by a guest presenter: frequent collaborator <a href="https://alexgarcia.xyz">Alex Garcia</a> demonstrates his collaborative document editing plugin for Datasette, <a href="https://github.com/datasette/datasette-paper">Datasette Paper</a>.</p>
+<p><lite-youtube videoid="tebWPfpDiNA" js-api="js-api"
+  title="Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
+  playlabel="Play: Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
+> </lite-youtube></p>
+
+<p>This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries.</p>
+<p>The video ends by showing a <a href="https://gist.github.com/asg017/e1e9f2bd7ba57e8d246fa73dbf805db0">custom embed plugin</a> that adds a custom Leaflet-powered view of a row stored in the earthquakes table:</p>
+<p><img alt="A panel titled M5.1 - 2km NW of Brea, CA, below the embedded table. The map has an orange dot just east of Los Angeles. The details say magnitude 5.1, Moderate; depth 5.1 km, Shallow; Mar 28, 2014, 9:09 PM." src="https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg" />
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/markdown">markdown</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/alex-garcia">alex-garcia</a></p>]]></description>
+<enclosure url="https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>datasette-enrichments-re2 0.2a0</title>
+<link>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</link>
+<guid isPermaLink="false">de1e37fa47</guid>
+<pubDate>Thu, 17 Dec 2026 01:02:01 +0000</pubDate>
+<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0">datasette-enrichments-re2 0.2a0</a></p>
+        <p>Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's <a href="">re2</a> library.</p>
+<p>This version adds hints for Datasette Agent (see <a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">recent video</a>), a preview of the expected edits, and uses my new <a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/">re2-pyodide</a> library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin <a href="https://lite.datasette.io/?install=datasette-enrichments-re2&amp;root=1#/content/repos#enrich/re2?source_column=full_name&amp;mode=single&amp;regex=%28%5Cw%2B%29&amp;single_column=first_match">running in Datasette Lite</a>.</p>
+<p><img alt="Screenshot of a modal dialog. Enrich data, with a &quot;repos&quot; label. 202 rows selected. Regular expressions: Run search-and-replace or extract data into new columns using regular expressions. Source column: full_name. Capture mode: Store first match in a single column. Regular expression: (\w+). Output column: first_match. Preview, First 5 matching rows, a table with columns full_name and first_match: simonw/datasette, simonw. simonw/csvs-to-sqlite, simonw. simonw/datasette-cluster-map, simonw. simonw/datasette-leaflet-geojson, simonw. simonw/datasette-vega, simonw. Buttons at the bottom: Back, Cancel, Enrich data." src="https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp" /></p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/regular-expressions">regular-expressions</a>, <a href="https://simonwillison.net/tags/enrichments">enrichments</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></description>
+<enclosure url="https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>re2-pyodide v1.1.20261208</title>
+<link>https://simonwillison.net/2026/Dec/17/re2-pyodide/</link>
+<guid isPermaLink="false">9bb7949551</guid>
+<pubDate>Thu, 17 Dec 2026 00:42:42 +0000</pubDate>
+<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208">re2-pyodide v1.1.20261208</a></p>
+        <p>Google's <a href="https://github.com/google/re2">re2</a> library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.</p>
+<p>It's published as <a href="https://pypi.org/project/google-re2/#files">wheels on PyPI</a> for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build.</p>
+<p>I shipped my own wheel to PyPI under the name <code>re2-pyodide</code> to close that gap. I'm hoping <code>re2</code> <a href="https://github.com/google/re2/issues/726">ships one itself</a> soon, so I can retire this one.</p>
+<p>For the moment though, you can get a package to install my version for Pyodide by adding this to <code>pyproject.toml</code>:</p>
+<pre><code>dependencies = [
+    "google-re2; sys_platform != 'emscripten'",
+    "re2-pyodide; sys_platform == 'emscripten'",
+]
+</code></pre>
+<p>That syntax is Python packaging <a href="https://packaging.python.org/en/latest/specifications/dependency-specifiers/#environment-markers">environment markers</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/regular-expressions">regular-expressions</a>, <a href="https://simonwillison.net/tags/open-source">open-source</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/python">python</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Datasette Enrichments (Datasette Advent Day 16)</title>
 <link>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</link>

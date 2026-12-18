@@ -4,7 +4,23 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Thu, 17 Dec 2026 14:47:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<item>
+<title>Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren</title>
+<link>https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html</link>
+<guid isPermaLink="false">ebd7798a20</guid>
+<pubDate>Thu, 17 Dec 2026 21:47:00 +0000</pubDate>
+<description><![CDATA[Mehrere Firmen melden Datenlecks: Flaconi beim Dienstleister Yotpo, Douglas in seiner Kundendatenplattform, Hostelworld durch eine Sicherheitslücke.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/9/3/0/20260907_215634-1eea5e6be737b45f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Neun Fritzboxen erhalten FritzOS 8.55</title>
+<link>https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html</link>
+<guid isPermaLink="false">bccfbcc334</guid>
+<pubDate>Thu, 17 Dec 2026 15:32:00 +0000</pubDate>
+<description><![CDATA[Fritz schließt eine kritische Sicherheitslücke per FritzOS-Update. Neun Modelle erhalten es in einem Schwung, darunter die Fritzbox 5690 Pro und 7590 (AX).]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/7/4/6/AVM_Lifestyle_2023_0657_FRITZBox_4050-af9373fe246c9ef3-c127592ec52ff7fc.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>PHP-Updates stopfen kritische Lücken – für untypische Installationen</title>
 <link>https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html</link>
