@@ -4,7 +4,71 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:52:13 +0000</lastBuildDate>
+<item>
+<title>Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen</title>
+<link>https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html</link>
+<guid isPermaLink="false">3c2f5a73a4</guid>
+<pubDate>Fri, 18 Dec 2026 17:50:00 +0000</pubDate>
+<description><![CDATA[Ob iPhone, Mac oder iPad: Nutzer sollten Geräte unbedingt auf 27.3 bringen. Für ältere Systeme fehlen teils Patches, auf iOS lauert trotz Update ein Zero-Day.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/6/2/0/apple-logo-macbook-neo_heise-tre_-_3-419af7860790a0cb.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>IPFire zeigt, wo es im Netzwerk hakt</title>
+<link>https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html</link>
+<guid isPermaLink="false">a8592f3e6f</guid>
+<pubDate>Fri, 18 Dec 2026 13:58:00 +0000</pubDate>
+<description><![CDATA[Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/9/4/ipfirelogo-d61bdac3cbf521d0.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
+<item>
+<title>Windows-Update-Fehler „0x800f081f“: Reparatur oder Überinstallation empfohlen</title>
+<link>https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html</link>
+<guid isPermaLink="false">0683562ec9</guid>
+<pubDate>Fri, 18 Dec 2026 13:41:00 +0000</pubDate>
+<description><![CDATA[Die Installation der Dezember-Updates für Windows kann mit Fehler „0x800f081f“ abbrechen. Reparatur oder Reinstallation sollen helfen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/6/7/Windows-Updates-Nicht_erfolgreich-f18a9d1c671ae67c.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>systemd lernt Rust und sichert Festplatten doppelt ab</title>
+<link>https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html</link>
+<guid isPermaLink="false">0a6ac0e128</guid>
+<pubDate>Fri, 18 Dec 2026 13:17:00 +0000</pubDate>
+<description><![CDATA[Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/9/7/linux_tools-29cf3643a6cc807c.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
+<item>
+<title>Anonymisierendes Linux Tails 7.19.1 schließt Sicherheitslücken</title>
+<link>https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html</link>
+<guid isPermaLink="false">ebc6118351</guid>
+<pubDate>Fri, 18 Dec 2026 12:46:00 +0000</pubDate>
+<description><![CDATA[Ein ungeplantes Zwischenrelease des anonymisierenden Linux Tails schließt Sicherheitslücken und bessert Fehler aus.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/2/1/2026-12-18-Tails-7.19.1-Desktop-auf-Notebook-Aufmacher-0a99d54074de73f3.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Linux-Lücke „Dirty Wrap“ ermöglicht Rechteausweitung</title>
+<link>https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html</link>
+<guid isPermaLink="false">66094f1271</guid>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+<description><![CDATA[Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/0/5/8/2026-05-15-Tux-by_Larry_Ewing-GIMP-Linux_Problem-Aufmacher-e0ff2718278d1ce7.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
+<item>
+<title>VMware: Angreifer können aus virtuellen Maschinen ausbrechen</title>
+<link>https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html</link>
+<guid isPermaLink="false">f2c2265159</guid>
+<pubDate>Fri, 18 Dec 2026 08:49:00 +0000</pubDate>
+<description><![CDATA[Mehrere Sicherheitslücken gefährden unter anderem VMware Cloud Foundation und Workstation. Sicherheitspatches sind verfügbar.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/0/7/9/shutterstock_2033447216-267e128890ac87b3.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Angriffe auf Barracuda ESG, Drupal, PingAM und SonicWall</title>
+<link>https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html</link>
+<guid isPermaLink="false">f08740839f</guid>
+<pubDate>Fri, 18 Dec 2026 07:42:00 +0000</pubDate>
+<description><![CDATA[Sicherheitslücken in Barracuda ESG, Drupal, PingAM und SonicWall stehen derzeit im Fokus von Angreifern im Netz. Updates helfen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/0/0/3/shutterstock_680078968-76f321e503092ca9.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren</title>
 <link>https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html</link>

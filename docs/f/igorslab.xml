@@ -4,7 +4,15 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:52:13 +0000</lastBuildDate>
+<item>
+<title>Schummelei mit Netzteilen: APNX Deluxe G1 750W mit Platinum-Logo ohne Cybenetics-Zertifikat und was es mit ATX 3.1 auf sich hat</title>
+<link>https://www.igorslab.de/schummelei-mit-netzteilen-apnx-deluxe-g1-750w-mit-platinum-logo-ohne-cybenetics-zertifikat-und-was-es-mit-atx-3-1-auf-sich-hat/</link>
+<guid isPermaLink="false">f7c44bc8f5</guid>
+<pubDate>Sat, 19 Dec 2026 04:30:11 +0000</pubDate>
+<description><![CDATA[Das APNX Deluxe G1 750W trägt auf seiner Verpackung Prüfzeichen für Cybenetics Platinum und „ATX 3.1 PASS“. Cybenetics teilte jedoch mit, für keines der drei Deluxe-G1-Modelle eine öffentliche Zertifizierung oder die Erlaubnis zur Nutzung der Zeichen erteilt zu haben. Bei der vertraulichen Vorabprüfung bestand nur das 650-W-Modell den ATX-3.1-Test; die untersuchten Muster der Modelle mit 750 und 850 Watt fielen durch. Wichtigste Fakten Cybenetics untersuchte Vorserienmuster. Die dabei erzielten Ergebnisse berechtigen laut dem Labor nicht dazu, die Prüfzeichen auf Verpackungen oder in der Werbung zu verwenden.]]></description>
+<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/Box.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Acemagic M1A Pro+ Mini-PC im Test – AI MAX+ 395 und 128GB RAM entgegen aller Vernunft</title>
 <link>https://www.igorslab.de/acemagic-m1a-pro-mini-pc-im-test/</link>
@@ -164,14 +172,6 @@
 <pubDate>Sun, 29 Nov 2026 04:30:24 +0000</pubDate>
 <description><![CDATA[Das Spark Sensor Lab erschließt auf dem untersuchten RTX Spark unter Windows on ARM deutlich zuverlässiger verfügbare CPU-Leistungsdaten, indem es einen MediaTek-Treiberpfad direkt abfragt. Die Daten stammen dabei aus einer Treiberstruktur und sind nicht als unabhängig bestätigte elektrische Messung zu verstehen. Das Werkzeug kombiniert diese Quelle mit NVIDIA- und Windows-Schnittstellen und bildet die Grundlage für eine ARM64-Sensor-Engine im KI-Benchmark. Wichtigste Fakten Die zuvor verwendete FrameView-SDK-Erfassung lieferte CPU-Leistungsdaten unregelmäßig. Änderungen an der eigenen Implementierung und eine dauerhaft geöffnete SDK-Sitzung beseitigten die Lücken nicht.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/Teaser-5.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>NVIDIA RTX Spark unter Windows on ARM vorm Praxistest: Warum NVIDIAs Leistungstelemetrie noch nach Beta-Status aussieht (Teil 1)</title>
-<link>https://www.igorslab.de/nvidia-rtx-spark-unter-windows-on-arm-im-praxistest-warum-nvidias-leistungstelemetrie-noch-nach-beta-status-aussieht/</link>
-<guid isPermaLink="false">70cc34e32d</guid>
-<pubDate>Sat, 28 Nov 2026 04:30:30 +0000</pubDate>
-<description><![CDATA[Der Praxistest des ASUS ProArt GR1X mit NVIDIA RTX Spark N1X zeigt eine interessante Plattform für lokale KI-Aufgaben, aber keine belastbare Grundlage für eine vollständige Bewertung der CPU-Energieeffizienz: Im eigenen U4-Benchmark waren die CPU-Leistungsdaten nur über einen kleinen Teil der Laufzeit hinweg zeitlich ausreichend abgedeckt. Die GPU-Telemetrie war dagegen nahezu vollständig. Die erfassten Wattwerte stammen aus NVIDIA-Schnittstellen; eine unabhängige elektrische Referenzmessung am Gerät lag nicht vor. Wichtigste Fakten Untersucht wurde die CPU-Leistungstelemetrie des RTX Spark unter Windows on ARM im ASUS ProArt GR1X.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/Running-01-2.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

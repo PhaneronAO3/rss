@@ -4,7 +4,15 @@
 <title>Google AI Blog</title>
 <link>https://blog.google/technology/ai/rss/</link>
 <description>Google AI Blog (gefiltert)</description>
-<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:52:13 +0000</lastBuildDate>
+<item>
+<title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
+<guid isPermaLink="false">82bb151d41</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.]]></description>
+<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Introducing EmbeddingGemma for Biomedicine</title>
 <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>

@@ -4,7 +4,15 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:52:13 +0000</lastBuildDate>
+<item>
+<title>ASRock Phantom Gaming Z890I Nova Wi-Fi Review</title>
+<link>https://www.techpowerup.com/review/asrock-phantom-gaming-z890i-nova-wi-fi/</link>
+<guid isPermaLink="false">9944b30282</guid>
+<pubDate>Fri, 18 Dec 2026 21:46:25 +0000</pubDate>
+<description><![CDATA[ASRock has created a solid Mini-ITX motherboard with excellent VRM cooling and an impressive trio of M.2 ports. There's plenty more to like with 15 power phases, Thunderbolt 4 and no bandwidth sharing. Is it good enough to justify buying it now, or waiting to see if Intel's upcoming CPU generation mean it becomes a bargain?]]></description>
+<enclosure url="https://www.techpowerup.com/review/asrock-phantom-gaming-z890i-nova-wi-fi/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>LattePanda Sigma 2 Review</title>
 <link>https://www.techpowerup.com/review/lattepanda-sigma-2/</link>
@@ -132,14 +140,6 @@
 <pubDate>Mon, 30 Nov 2026 17:01:46 +0000</pubDate>
 <description><![CDATA[The Alphacool Core 2 XT 360 CPU AIO combines modularity with the convenience of an AIO. Not only is it expandable and serviceable, but an all-copper build delivers strong performance. Clean looks, an easy installation and the promise of longevity make for a potential winner, if you can handle the price.]]></description>
 <enclosure url="https://www.techpowerup.com/review/alphacool-core-2-xt-360-aio-cpu-liquid-cooler/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Moaiplay Ora Pro G1 850 Review</title>
-<link>https://www.techpowerup.com/review/moaiplay-ora-pro-g1-850/</link>
-<guid isPermaLink="false">d961166526</guid>
-<pubDate>Fri, 27 Nov 2026 15:09:08 +0000</pubDate>
-<description><![CDATA[Moaiplay Ora Pro G1 850 stands out with a huge 148 mm FDB fan, whisper-quiet operation, and strong Gold-level efficiency in a compact ATX 3.1 design. Backed by Japanese capacitors, PCIe 5.1 support, and a ten-year warranty, it seems purpose-built for modern gaming rigs.]]></description>
-<enclosure url="https://www.techpowerup.com/review/moaiplay-ora-pro-g1-850/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

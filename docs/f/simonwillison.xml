@@ -4,7 +4,117 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:52:13 +0000</lastBuildDate>
+<item>
+<title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
+<link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
+<guid isPermaLink="false">af792b9986</guid>
+<pubDate>Fri, 18 Dec 2026 21:31:00 +0000</pubDate>
+<description><![CDATA[<p><strong><a href="https://datasette.io/videos/day-18-search-open-data-portals">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>
+Two new plugins for Datasette Advent today:</p>
+<ul>
+<li><a href="https://github.com/datasette/datasette-import-from-url">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li>
+<li><a href="https://github.com/datasette/datasette-open-data-search">datasette-open-data-search</a> searches <a href="https://en.wikipedia.org/wiki/Socrata">Socrata</a> government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.</li>
+</ul>
+<p>You can try them out <a href="https://lite.datasette.io/?install=datasette-open-data-search&amp;root=1&amp;data=1#/-/open-data">directly in Datasette Lite</a> in your browser.</p>
+<p><lite-youtube videoid="oFLKMW2BvLA" js-api="js-api"
+  title="Search open data portals and import data into Datasette (Datasette Advent Day 18)"
+  playlabel="Play: Search open data portals and import data into Datasette (Datasette Advent Day 18)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/open-data">open-data</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></description>
+<enclosure url="https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>datasette-import-from-url 0.1a1</title>
+<link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</link>
+<guid isPermaLink="false">940754555b</guid>
+<pubDate>Fri, 18 Dec 2026 19:58:31 +0000</pubDate>
+<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1">datasette-import-from-url 0.1a1</a></p>
+        <p>The other of the two new plugins demonstrated in <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">today's advent video</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>datasette-open-data-search 0.1a0</title>
+<link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link>
+<guid isPermaLink="false">945c3da5a6</guid>
+<pubDate>Fri, 18 Dec 2026 19:54:46 +0000</pubDate>
+<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0">datasette-open-data-search 0.1a0</a></p>
+        <p>One of the two new plugins demonstrated in <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">today's advent video</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>ijson-pyodide 3.6.0.post1</title>
+<link>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</link>
+<guid isPermaLink="false">868eaca685</guid>
+<pubDate>Fri, 18 Dec 2026 17:30:39 +0000</pubDate>
+<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1">ijson-pyodide 3.6.0.post1</a></p>
+        <p>See alse <a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/">re2-pyodide</a> the other day - the <a href="https://github.com/ICRAR/ijson">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p>
+<p>You can use it in <code>pyproject.toml</code> like this:</p>
+<pre><code>dependencies = [
+    "ijson; sys_platform != 'emscripten'",
+    "ijson-pyodide; sys_platform == 'emscripten'",
+]
+</code></pre>
+<p>Now that Datasette plugins <a href="https://simonwillison.net/2026/Nov/17/datasette-lite/">work in Datasette Lite</a> I keep finding dependencies like this that need a Pyodide wheel.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/projects">projects</a>, <a href="https://simonwillison.net/tags/json">json</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>datasette-unsafe-root-for-all 0.1a0</title>
+<link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</link>
+<guid isPermaLink="false">5572715941</guid>
+<pubDate>Fri, 18 Dec 2026 15:33:37 +0000</pubDate>
+<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0">datasette-unsafe-root-for-all 0.1a0</a></p>
+        <p>A really simple Datasette plugin - here's the full implementation:</p>
+<pre><span class="pl-k">from</span> <span class="pl-s1">datasette</span> <span class="pl-k">import</span> <span class="pl-s1">hookimpl</span>
+
+<span class="pl-en">@<span class="pl-en">hookimpl</span></span>
+<span class="pl-k">def</span> <span class="pl-en">actor_from_request</span>():
+    <span class="pl-k">return</span> {<span class="pl-s">"id"</span>: <span class="pl-s">"root"</span>}</pre>
+
+<p>I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:</p>
+<pre><code>uvx --with datasette-unsafe-root-for-all datasette
+</code></pre>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/uv">uv</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Quoting Hang Xu</title>
+<link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
+<guid isPermaLink="false">1056458171</guid>
+<pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
+<description><![CDATA[<blockquote cite="https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p>
+<p><img alt="Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a single wheel, then two wheels on an axle, then a pink chassis with wheels and no body, then the finished pink sedan. AGILE: a pink skateboard, then a scooter, then a bicycle, then a motorcycle, then the finished pink sedan. AI: a huge lime green car covered in fins, bubble domes, antennae and horns, driven by Homer Simpson - The Homer from The Simpsons - then a smaller pink version with the same excess features, then a pink sedan with just tail fins and an antenna, then the finished pink sedan." src="https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp" /></p>
+<p>Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.</p></blockquote>
+<p class="cite">&mdash; <a href="https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/">Hang Xu</a>, with the perfect illustration of working with coding agents</p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a></p>]]></description>
+<enclosure url="https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>llm-openai-via-codex 0.1a1</title>
+<link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
+<guid isPermaLink="false">12a9f51031</guid>
+<pubDate>Fri, 18 Dec 2026 07:10:13 +0000</pubDate>
+<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1">llm-openai-via-codex 0.1a1</a></p>
+        <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/openai">openai</a>, <a href="https://simonwillison.net/tags/llm">llm</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>UK mountains in the Grand Canyon</title>
 <link>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</link>

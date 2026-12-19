@@ -4,7 +4,15 @@
 <title>NASA Image of the Day</title>
 <link>https://www.nasa.gov/feeds/iotd-feed/</link>
 <description>NASA Image of the Day (gefiltert)</description>
-<lastBuildDate>Fri, 18 Dec 2026 04:47:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:52:13 +0000</lastBuildDate>
+<item>
+<title>Space Station Festivities</title>
+<link>https://www.nasa.gov/image-detail/iss075e0311075/</link>
+<guid isPermaLink="false">811ebd2edf</guid>
+<pubDate>Fri, 18 Dec 2026 17:10:00 +0000</pubDate>
+<description><![CDATA[Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.]]></description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Northern Coalsack Nebula</title>
 <link>https://www.nasa.gov/image-detail/northern-coalsack-nebula/</link>
@@ -116,14 +124,6 @@
 <pubDate>Mon, 30 Nov 2026 16:17:00 +0000</pubDate>
 <description><![CDATA[A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair).]]></description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Artemis III Astronaut Andre Douglas Visits VAB</title>
-<link>https://www.nasa.gov/image-detail/afs-8-101-1328/</link>
-<guid isPermaLink="false">be6f3732d0</guid>
-<pubDate>Fri, 27 Nov 2026 15:02:00 +0000</pubDate>
-<description><![CDATA[NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
