@@ -5,8 +5,8 @@ name: Filterlauf
 # nur die zu, die in Berlin wirklich 05:xx oder 15:xx sind (Sommer-/Winterzeit).
 on:
   workflow_dispatch:
-  # schedule:   # erst nach erfolgreichem Test einschalten
-  #   - cron: "45 3,4,13,14 * * *"
+  schedule:
+    - cron: "45 3,4,13,14 * * *"
 
 permissions:
   id-token: write   # kurzlebiger GitHub-Ausweis für die schlüssellose Anmeldung
