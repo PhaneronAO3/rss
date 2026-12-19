@@ -4,7 +4,16 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Sat, 19 Dec 2026 09:52:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:26:27 +0000</lastBuildDate>
+<item>
+<title>Windows 11 laptops now wake up faster and are less likely to die in sleep, as Microsoft says its old hibernate rule “wasn’t serving people well”</title>
+<link>https://www.windowslatest.com/2026/12/19/windows-11-laptops-now-wake-up-faster-and-are-less-likely-to-die-in-sleep-as-microsoft-says-its-old-hibernate-rule-wasnt-serving-people-well/</link>
+<guid isPermaLink="false">61ac3730dc</guid>
+<pubDate>Sat, 19 Dec 2026 14:01:01 +0000</pubDate>
+<description><![CDATA[<p>Microsoft says 45.4% of sleep sessions that began above 90% battery still ended in hibernation under the old fixed rule. The new adaptive hibernate policy is rolling out via KB5127936 and KB5132265, needs no setup, and retires four hidden powercfg standby budget settings on Windows 11 24H2 and later.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/19/windows-11-laptops-now-wake-up-faster-and-are-less-likely-to-die-in-sleep-as-microsoft-says-its-old-hibernate-rule-wasnt-serving-people-well/">Windows 11 laptops now wake up faster and are less likely to die in sleep, as Microsoft says its old hibernate rule &#8220;wasn&#8217;t serving people well&#8221;</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-now-stays-in-Modern-Standby-above-80-battery-for-up-to-30-more-instant-wakes.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Microsoft confirms a Windows 11 update in 2027 will reduce RAM usage again, and testers get it in January</title>
 <link>https://www.windowslatest.com/2026/12/19/microsoft-confirms-a-windows-11-update-in-2027-will-reduce-ram-usage-again-and-testers-get-it-in-january/</link>

@@ -4,7 +4,15 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Sat, 19 Dec 2026 09:52:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:26:27 +0000</lastBuildDate>
+<item>
+<title>Node.js 26.15.1 wird zum kritischen Sicherheitsupdate</title>
+<link>https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html</link>
+<guid isPermaLink="false">83b520bfc7</guid>
+<pubDate>Sat, 19 Dec 2026 12:51:00 +0000</pubDate>
+<description><![CDATA[Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/7/6/0/shutterstock_2649976727-ec63aafde4546be0.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen</title>
 <link>https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html</link>
