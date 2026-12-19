@@ -23,10 +23,10 @@ jobs:
     env:
       # Anmeldung ohne gespeicherten Schlüssel (Workload Identity Federation).
       # Das sind Adressen, keine Geheimnisse.
-      ANTHROPIC_FEDERATION_RULE_ID: fdrl_TODO
-      ANTHROPIC_ORGANIZATION_ID: TODO-ORGANISATIONS-ID
-      ANTHROPIC_SERVICE_ACCOUNT_ID: svac_TODO
-      ANTHROPIC_WORKSPACE_ID: wrkspc_TODO
+      ANTHROPIC_FEDERATION_RULE_ID: fdrl_018r8f4VFfB1cKaDWhPnxBKA
+      ANTHROPIC_ORGANIZATION_ID: 411a28da-8621-80f8-8000-05aebdf36490
+      ANTHROPIC_SERVICE_ACCOUNT_ID: svac_011YF2iy57CQsJFrUY2X6YJy
+      ANTHROPIC_WORKSPACE_ID: wrkspc_01CsHx6tS2Z6vvAVSD6vAiTC
       ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-jwt
     steps:
       - name: Zeit prüfen
