@@ -1,0 +1,84 @@
+name: Filterlauf
+
+# Läuft zweimal täglich um 05:45 und 15:45 Uhr deutscher Zeit.
+# GitHub plant in UTC, daher vier Zeitpunkte; der Schritt "Zeit prüfen" lässt
+# nur die zu, die in Berlin wirklich 05:xx oder 15:xx sind (Sommer-/Winterzeit).
+on:
+  workflow_dispatch:
+  # schedule:   # erst nach erfolgreichem Test einschalten
+  #   - cron: "45 3,4,13,14 * * *"
+
+permissions:
+  id-token: write   # kurzlebiger GitHub-Ausweis für die schlüssellose Anmeldung
+  contents: write   # gefilterte Feeds nach main schreiben
+
+concurrency:
+  group: filterlauf
+  cancel-in-progress: false
+
+jobs:
+  filter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Anmeldung ohne gespeicherten Schlüssel (Workload Identity Federation).
+      # Das sind Adressen, keine Geheimnisse.
+      ANTHROPIC_FEDERATION_RULE_ID: fdrl_TODO
+      ANTHROPIC_ORGANIZATION_ID: TODO-ORGANISATIONS-ID
+      ANTHROPIC_SERVICE_ACCOUNT_ID: svac_TODO
+      ANTHROPIC_WORKSPACE_ID: wrkspc_TODO
+      ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-jwt
+    steps:
+      - name: Zeit prüfen
+        id: zeit
+        run: |
+          hour=$(TZ=Europe/Berlin date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$hour" != "05" ] && [ "$hour" != "15" ]; then
+            echo "Berlin $hour Uhr, nicht dran"
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v5
+        if: steps.zeit.outputs.run == 'true'
+
+      - uses: actions/setup-python@v6
+        if: steps.zeit.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Feeds holen
+        if: steps.zeit.outputs.run == 'true'
+        run: python3 scripts/fetch.py
+
+      - name: GitHub-Ausweis holen
+        if: steps.zeit.outputs.run == 'true'
+        run: |
+          curl -sS -f -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" \
+            | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+
+      - name: Artikel mit Claude beurteilen
+        if: steps.zeit.outputs.run == 'true'
+        run: |
+          pip install --quiet anthropic
+          python3 scripts/classify.py
+
+      - name: Feeds bauen
+        if: steps.zeit.outputs.run == 'true'
+        run: python3 scripts/build.py --decide
+
+      - name: Committen und pushen
+        if: steps.zeit.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "keine Änderungen"
+          else
+            git commit -m "Filterlauf $(TZ=Europe/Berlin date +%F)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
