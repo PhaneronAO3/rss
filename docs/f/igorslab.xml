@@ -4,7 +4,23 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:26:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<item>
+<title>Praxis: Bot-Wellen (nicht nur) gegen igor’sLAB und warum jetzt ein Mini-PC meine Nachtschicht übernimmt</title>
+<link>https://www.igorslab.de/praxis-bot-wellen-nicht-nur-gegen-igorslab-und-warum-jetzt-ein-mini-pc-meine-nachtschicht-uebernimmt/</link>
+<guid isPermaLink="false">d6c715673d</guid>
+<pubDate>Mon, 21 Dec 2026 06:42:28 +0000</pubDate>
+<description><![CDATA[Bot-Wellen belasteten igor’sLAB im Dezember mit zahlreichen Anfragen und zeitweise vielen HTTP-Fehlern. Ein eigens beauftragtes Windows-Programm auf einem Mini-PC übernimmt inzwischen einen Teil der Cloudflare-Regelpflege. Es kann auffällige Netze erkennen und Regeln anpassen; wie stark es die Belastung senkt, lässt sich aus den vorliegenden Zahlen jedoch nicht zuverlässig ableiten. Wichtigste Fakten Der Mini-PC verarbeitet die Anfragen nicht selbst. Er ruft Daten über die Cloudflare-Programmierschnittstelle ab und kann bei Bedarf Cloudflare-Regeln ändern. Der Autor griff während der stärksten Störung zunächst manuell ein.]]></description>
+<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/Desktop.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Vom Hobby zum Nebengewerbe: Was vor dem ersten verkauften 3D-Druck geklärt sein muss</title>
+<link>https://www.igorslab.de/vom-hobby-zum-nebengewerbe-was-vor-dem-ersten-verkauften-3d-druck-geklaert-sein-muss/</link>
+<guid isPermaLink="false">52219e2b7b</guid>
+<pubDate>Mon, 21 Dec 2026 04:30:36 +0000</pubDate>
+<description><![CDATA[Der Gastbeitrag von Samuel Hofert schildert organisatorische, rechtliche und wirtschaftliche Erfahrungen beim Verkauf eigener 3D-Drucke. Er behandelt unter anderem Gewerbeanmeldung, Modelllizenzen, Produktsicherheit, Versand und Preisgestaltung; die Angaben sind persönliche Erfahrungen und keine Rechtsberatung. Wichtigste Fakten Hofert berichtet von einem zwei Jahre lang betriebenen 3D-Druck-Shop mit nach eigener Angabe mehr als 800 Kunden. Sein Preisbeispiel für einen Murmelbahnturm: Bei 20,00 Euro Verkaufspreis und 2,95 Euro vom Kunden bezahltem Versand betrugen die Einnahmen 22,95 Euro.]]></description>
+<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/igorslab-bild-1-arbeitsplatz.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Schummelei mit Netzteilen: APNX Deluxe G1 750W mit Platinum-Logo ohne Cybenetics-Zertifikat und was es mit ATX 3.1 auf sich hat</title>
 <link>https://www.igorslab.de/schummelei-mit-netzteilen-apnx-deluxe-g1-750w-mit-platinum-logo-ohne-cybenetics-zertifikat-und-was-es-mit-atx-3-1-auf-sich-hat/</link>
@@ -156,22 +172,6 @@
 <pubDate>Tue, 01 Dec 2026 04:30:55 +0000</pubDate>
 <description><![CDATA[Das NZXT C1200 Platinum verbindet laut Cybenetics-Prüfung einen hohen Wirkungsgrad bei 230 V mit niedrigen Lüfterdrehzahlen im mittleren Lastbereich. Bei warmer Volllast steigt der Geräuschpegel jedoch deutlich an. Der vollmodulare Kabelsatz bietet vier einzelne PCIe-Kabel, aber nur einen nativen 12V-2x6-Strang; zudem lag die Restwelligkeit auf 12 V im Vergleichsfeld höher als bei den vier Vergleichsgeräten. Wichtigste Fakten Die Messwerte stammen aus Prüfungen von Cybenetics; sie sind keine als eigene igor'sLAB-Messungen ausgewiesenen Ergebnisse. Das Netzteil ist für 1200 W Dauerleistung spezifiziert. Die ATX-3.1-Prüfung auf kurzzeitige Leistungsspitzen bestand es laut Prüfbericht.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/PSU-Teaser-Top.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Orico MacData Vault DAS im Test – Zweckentfremdung mit ZFS über USB</title>
-<link>https://www.igorslab.de/orico-macdata-vault-das-im-test/</link>
-<guid isPermaLink="false">dbb49456cd</guid>
-<pubDate>Mon, 30 Nov 2026 04:30:07 +0000</pubDate>
-<description><![CDATA[Das Orico MacData Vault funktionierte im Test als USB-DAS mit ZFS und RAID-Z1 über mehrere Tage ohne Hash-Abweichungen. Der Versuch zeigt, dass dieser Aufbau grundsätzlich laufen kann, ist aber keine Garantie für dauerhafte Fehlerfreiheit. Der wichtigste praktische Nachteil: Wird ein einzelnes Laufwerk im Betrieb entfernt, setzt der Controller den gesamten USB-Bus zurück und trennt dadurch vorübergehend alle Laufwerke. Wichtigste Fakten Der Autor nutzte das Fünf-Schacht-Dock mit vier SSDs im JBOD-Modus und erstellte darauf einen RAID-Z1-Pool. Die integrierte Hardware-RAID-Funktion des Docks kam bei diesem Versuch nicht zum Einsatz.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/3-Angled-Front.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Wenn man es selbst machen muss: igor’sLAB Spark Sensor Lab, native Leistungstelemetrie für NVIDIA RTX Spark unter Windows on ARM (Teil 2)</title>
-<link>https://www.igorslab.de/wenn-man-es-selbst-machen-muss-igorslab-spark-sensor-lab-native-leistungstelemetrie-fuer-nvidia-rtx-spark-unter-windows-on-arm-teil-2/</link>
-<guid isPermaLink="false">2d247b5257</guid>
-<pubDate>Sun, 29 Nov 2026 04:30:24 +0000</pubDate>
-<description><![CDATA[Das Spark Sensor Lab erschließt auf dem untersuchten RTX Spark unter Windows on ARM deutlich zuverlässiger verfügbare CPU-Leistungsdaten, indem es einen MediaTek-Treiberpfad direkt abfragt. Die Daten stammen dabei aus einer Treiberstruktur und sind nicht als unabhängig bestätigte elektrische Messung zu verstehen. Das Werkzeug kombiniert diese Quelle mit NVIDIA- und Windows-Schnittstellen und bildet die Grundlage für eine ARM64-Sensor-Engine im KI-Benchmark. Wichtigste Fakten Die zuvor verwendete FrameView-SDK-Erfassung lieferte CPU-Leistungsdaten unregelmäßig. Änderungen an der eigenen Implementierung und eine dauerhaft geöffnete SDK-Sitzung beseitigten die Lücken nicht.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/Teaser-5.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

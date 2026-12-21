@@ -4,7 +4,23 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:26:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<item>
+<title>Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup</title>
+<link>https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html</link>
+<guid isPermaLink="false">b48e5506e7</guid>
+<pubDate>Mon, 21 Dec 2026 07:51:00 +0000</pubDate>
+<description><![CDATA[Weitere Sicherheitslecks werden im Internet attackiert. Acht davon stecken in Mitels Kommunikationssoftware, zwei im Backup-Plug-in von Acronis.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/0/3/7/shutterstock_1124819546_jpg-09b0a814a5d4851d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Österreich: Verfassungsgerichtshof kippt den Bundestrojaner</title>
+<link>https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html</link>
+<guid isPermaLink="false">c669d87e4a</guid>
+<pubDate>Sun, 20 Dec 2026 14:19:00 +0000</pubDate>
+<description><![CDATA[Der Verfassungsgerichtshof in Wien hebt die Messenger-Überwachung auf. Ein Einsatz staatlicher Malware bleibt prinzipiell möglich, aber nur in engen Grenzen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/9/1/0/shutterstock_1866641263-90178e81b587d147.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Node.js 26.15.1 wird zum kritischen Sicherheitsupdate</title>
 <link>https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html</link>

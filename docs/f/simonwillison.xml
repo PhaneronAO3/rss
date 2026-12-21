@@ -4,7 +4,53 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:26:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<item>
+<title>The Web Component (Datasette Advent Day 20)</title>
+<link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
+<guid isPermaLink="false">3099645ac2</guid>
+<pubDate>Sun, 20 Dec 2026 22:50:17 +0000</pubDate>
+<description><![CDATA[<p><strong><a href="https://datasette.io/videos/day-20-datasette-lite-web-component">The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</a></strong></p>
+<a href="https://lite.datasette.io/">Datasette Lite</a> runs Datasette entirely in your web browser using Pyodide and WebAssembly - see <a href="https://datasette.io/videos/day-4-datasette-lite">this previous video</a> for more on how that works.</p>
+<p>Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a <a href="https://www.npmjs.com/package/datasette-lite">datasette-lite npm package</a> which turns Datasette Lite into a reusable Web Component - something you can install with <code>npm</code> or load directly from a CDN.</p>
+<p>The new <a href="https://lite.datasette.io/npm/">Datasette Lite Web Component configuration tool</a> provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from <a href="https://unpkg.com">UNPKG</a> and display your own data.</p>
+<p><lite-youtube videoid="-UymVrp2UnA" js-api="js-api"
+  title="The datasette-lite Web Component (Datasette Advent Day 20)"
+  playlabel="Play: The datasette-lite Web Component (Datasette Advent Day 20)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/web-components">web-components</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a></p>]]></description>
+<enclosure url="https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
+<link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
+<guid isPermaLink="false">e867017f9d</guid>
+<pubDate>Sat, 19 Dec 2026 23:56:01 +0000</pubDate>
+<description><![CDATA[<p><strong><a href="https://datasette.io/videos/day-19-how-datasette-io-works">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p>
+A behind-the-scenes look at how <a href="https://datasette.io/">datasette.io</a> runs on top of Datasette, how the new <a href="https://datasette.io/advent">Advent calendar</a> works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also <a href="https://simonwillison.net/2021/Jul/28/baked-data/">The Baked Data architectural pattern</a> and the <a href="https://github.com/simonw/datasette.io">simonw/datasette.io</a> repository on GitHub.</p>
+<p><lite-youtube videoid="g3VUzwIihqU" js-api="js-api"
+  title="How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+  playlabel="Play: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/baked-data">baked-data</a></p>]]></description>
+<enclosure url="https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Quoting Maciej Cegłowski</title>
+<link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
+<guid isPermaLink="false">2f4c864889</guid>
+<pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
+<description><![CDATA[<blockquote cite="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.</p>
+<p>It was hard to argue across this code/text divide without sounding condescending or like a cult member.</p></blockquote>
+<p class="cite">&mdash; <a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm">Maciej Cegłowski</a>, Notes From Atop the AI Summit</p>
+
+    <p>Tags: <a href="https://simonwillison.net/tags/maciej-ceglowski">maciej-ceglowski</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
 <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>

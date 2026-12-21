@@ -4,7 +4,71 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:26:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<item>
+<title>Tensordyne im Profil: Warum es neben eigener Mathematik auch Vitamin B braucht</title>
+<link>https://www.computerbase.de/artikel/prozessoren/tensordyne-profil-ki-hardware-chips-mathematik.100776/</link>
+<guid isPermaLink="false">4570166064</guid>
+<pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/4/2-33822c9b440d1547/article-640x360.5c320543.jpg"><p>Vom Tape-out bis zum laufenden KI-Modell im Rechenzentrum ist es ein weiter Weg. Das Chip-Start-up Tensordyne setzt dafür auf HPE-Hardware, Broadcom-Kontakte und eine eigene Mathematik, die Modelle ohne Nachtraining beschleunigt. Mitgründer Gilles Backhus gibt Einblick in laufende Bring-up-Tests, Neocloud-Deals und große Pläne.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/4/4/2-33822c9b440d1547/article-640x360.5c320543.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>The Witcher 3: Mod macht Ciri zur eigenständigen Spielfigur</title>
+<link>https://www.computerbase.de/news/gaming/the-witcher-3-mod-macht-ciri-zur-eigenstaendigen-spielfigur.100927/</link>
+<guid isPermaLink="false">b0016c7635</guid>
+<pubDate>Mon, 21 Dec 2026 08:13:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/2/9-5c99ef2801a2186d/article-640x360.60aebb3b.jpg"><p>Während CD Projekt Red an Ciris Abenteuer als Hexerin in The Witcher 4 arbeitet (Lady Gaga inklusive), kommt ein Modder dem polnischen Entwicklerstudio zuvor. Die Modifikation „Path of Zireael“ macht Cirilla zur frei spielbaren Protagonistin des mittlerweile elf Jahre alten Vorgängers.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/2/9-5c99ef2801a2186d/article-640x360.60aebb3b.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>752 Watt im Leerlauf: Gratis-Tool befreit GeForce-GPUs von falschen Power-Limits</title>
+<link>https://www.computerbase.de/news/grafikkarten/752-watt-phantomverbrauch-entwickler-befreit-geforce-gpus-aus-der-210-mhz-falle.100923/</link>
+<guid isPermaLink="false">3b3f1e2d54</guid>
+<pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/2/5-7f9814168d23409d/article-640x360.d8f83702.jpg"><p>Eine GeForce RTX 3060 Laptop GPU meldet selbst im Leerlauf eine Leistungsaufnahme von 752 Watt und taktet unter Last nur noch mit 210 MHz. Nach monatelanger Fehlersuche hat ein Entwickler einen Workaround gefunden, der auch bei anderen betroffenen Notebook-Besitzern funktioniert haben soll.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/2/5-7f9814168d23409d/article-640x360.d8f83702.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Rückblick 2026: Welche Technik und Hardware habt ihr dieses Jahr gekauft?</title>
+<link>https://www.computerbase.de/news/in-eigener-sache/rueckblick-2026-welche-technik-und-hardware-habt-ihr-dieses-jahr-gekauft.100922/</link>
+<guid isPermaLink="false">46764f553a</guid>
+<pubDate>Sun, 20 Dec 2026 14:30:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/2/4-61f0b13f0d0a1653/article-640x360.73c1046b.jpg"><p>Die heutige Sonntagsfrage steht kurz vor Weihnachten wieder unter dem Motto eurer Technik- und Hardware-Neuanschaffungen des Jahres. Habt ihr 2026 aufgerüstet und welche Technik legt ihr vielleicht unter den Weihnachtsbaum? Zusätzlich möchte die Redaktion wissen, ob es bereits Pläne für PC-Upgrades im kommenden Jahr gibt.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/2/4-61f0b13f0d0a1653/article-640x360.73c1046b.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Ein Vierteljahrhundert später: Fans rekonstruieren C&amp;C Yuris Rache bytegenau</title>
+<link>https://www.computerbase.de/news/gaming/c-und-c-fans-rekonstruieren-nach-25-jahren-den-quellcode-von-yuris-rache.100921/</link>
+<guid isPermaLink="false">a84ee75822</guid>
+<pubDate>Sun, 20 Dec 2026 11:47:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/2/3-7868bf6ee59ac66a/article-640x360.1635fb0b.jpg"><p>25 Jahre nach der Veröffentlichung von Command & Conquer: Alarmstufe Rot 2 – Yuris Rache hat ein Fanprojekt den Programmcode der Erweiterung nahezu vollständig in C++ rekonstruiert. Bei der Dekompilierung kamen KI-Agenten auf Basis von Anthropics Claude zum Einsatz.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/2/3-7868bf6ee59ac66a/article-640x360.1635fb0b.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Nach vier Jahren: Steam lässt sich jetzt auch offline offline schalten</title>
+<link>https://www.computerbase.de/news/apps/nach-vier-jahren-steam-laesst-sich-jetzt-auch-offline-offline-schalten.100920/</link>
+<guid isPermaLink="false">1df5495049</guid>
+<pubDate>Sun, 20 Dec 2026 09:17:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/2/2-b021e85338714395/article-640x360.839cff29.jpg"><p>Wer mit seinem Steam Deck erst im Flugzeug bemerkte, dass er den Offline-Modus nicht aktiviert hatte, konnte das ohne Internetverbindung nicht mehr nachholen. Mit dem jüngsten Update für den Steam-Client beseitigt Valve diese Einschränkung, die seit mehr als vier Jahren besteht.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/2/2-b021e85338714395/article-640x360.839cff29.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Wochenrück- und Ausblick: Treiber-Winterstarre bei RX 9070 XT und RTX 5070 Ti</title>
+<link>https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w51.100906/</link>
+<guid isPermaLink="false">ce6338c03e</guid>
+<pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/0/3-51bf8265b0e91f14/article-640x360.13ab263f.jpg"><p>Die Redaktion hat sich diese Woche damit auseinandergesetzt, ob und wenn ja, wie viel schneller Radeon RX 9070 XT und GeForce RTX 5070 Ti seit ihrer Markteinführung mit neuen Treibern geworden sind. Das ernüchternde Fazit: Beide Hersteller sind passend zur Jahreszeit in eine Winterstarre verfallen, denn getan hat sich nichts.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/0/3-51bf8265b0e91f14/article-640x360.13ab263f.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Adobe Creative Cloud: Photoshop und Lightroom lassen generative KI abschalten</title>
+<link>https://www.computerbase.de/news/apps/adobe-creative-cloud-photoshop-und-lightroom-lassen-generative-ki-abschalten.100918/</link>
+<guid isPermaLink="false">8507211442</guid>
+<pubDate>Sat, 19 Dec 2026 16:22:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/2/0-50342033daed41ec/article-640x360.6df70861.jpg"><p>In Photoshop und Lightroom lassen sich ab sofort alle integrierten Werkzeuge für generative KI auf einmal abschalten. Die KI-gestützte Motivauswahl und generative KI in Plugins von Drittanbietern bleiben davon allerdings unberührt. Im Januar sollen Illustrator und InDesign folgen, nächstes Frühjahr Premiere und After Effects.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/2/0-50342033daed41ec/article-640x360.6df70861.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Von 16 auf 245 FPS: UnhobbleX löst die CPU-Bremse alter PhysX-Spiele</title>
 <link>https://www.computerbase.de/news/grafikkarten/physx-ohne-geforce-unhobblex-verteilt-physikeffekte-auf-bis-zu-32-cpu-threads.100914/</link>
@@ -620,6 +684,14 @@
 <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
 <description><![CDATA[<img src="https://pics.computerbase.de/1/2/5/8/8/0-517743a26d013c2f/article-640x360.10d9e949.jpg"><p>Hardware ist sackteuer und die KI versaut den Rätselspaß? Das lässt sich der Nikolaus nicht bieten und liefert auch in diesem Jahr ab! Für die Community, für die Tradition und für den gemeinsamen Spaß in der Vorweihnachtszeit. Zu gewinnen gibt es einen Gaming-PC und neun weitere hochkarätige Sachpreise. Habt viel Spaß!</p>]]></description>
 <enclosure url="https://pics.computerbase.de/1/2/5/8/8/0-517743a26d013c2f/article-640x360.10d9e949.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>CB-Fotowettbewerb: Im Dezember greift die Community nach den Sternen (Update)</title>
+<link>https://www.computerbase.de/news/audio-video-foto/cb-fotowettbewerb-im-dezember-greift-die-community-nach-den-sternen.100620/</link>
+<guid isPermaLink="false">955eb1e3c6</guid>
+<pubDate>Tue, 01 Dec 2026 18:44:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/2/7/6-f0545f6f1b384492/article-640x360.de146de3.jpg"><p>Der monatliche Fotowettbewerb der ComputerBase-Community geht in die nächste Runde. Im Dezember 2026 werden Aufnahmen zum Thema „Sterne“ gesucht. Bilder können wie üblich bis zum 20. Tag des Monats eingereicht werden, dann beginnt die Abstimmung innerhalb der Community.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/2/7/6-f0545f6f1b384492/article-640x360.de146de3.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

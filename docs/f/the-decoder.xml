@@ -4,7 +4,57 @@
 <title>The Decoder</title>
 <link>https://the-decoder.de/feed/</link>
 <description>The Decoder (gefiltert)</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:26:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<item>
+<title>KI optimiert KI: OpenAI zeigt, wie Sprachmodelle ihre eigene Infrastruktur beschleunigen</title>
+<link>https://the-decoder.de/ki-optimiert-ki-openai-zeigt-wie-sprachmodelle-ihre-eigene-infrastruktur-beschleunigen/</link>
+<guid isPermaLink="false">c1ca3a753c</guid>
+<pubDate>Sun, 20 Dec 2026 13:45:05 +0000</pubDate>
+<description><![CDATA[<p><img width="1376" height="768" src="https://the-decoder.de/wp-content/uploads/2026/12/openai_logo_wall-2.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        OpenAI-Modelle schrieben in 28 Stunden Inferenzcode für Etched-Chips, deren Architektur nicht in den Trainingsdaten war und erreichten 97 Prozent des Leistungslimits. Bei DeepSeek-V3.1 stieg der Durchsatz um bis zu 116 Prozent. Die Ergebnisse illustrieren die KI-Beschleunigungsspirale, vor der Anthropic warnt.</p>
+<p>Der Artikel <a href="https://the-decoder.de/ki-optimiert-ki-openai-zeigt-wie-sprachmodelle-ihre-eigene-infrastruktur-beschleunigen/">KI optimiert KI: OpenAI zeigt, wie Sprachmodelle ihre eigene Infrastruktur beschleunigen</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/openai_logo_wall-2.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>KI-Professor Neil Lawrence: Maschinen haben Menschen beim abstrakten Denken abgehängt</title>
+<link>https://the-decoder.de/ki-professor-neil-lawrence-maschinen-haben-menschen-beim-abstrakten-denken-abgehaengt/</link>
+<guid isPermaLink="false">92ee89938d</guid>
+<pubDate>Sun, 20 Dec 2026 11:42:11 +0000</pubDate>
+<description><![CDATA[<p><img width="1242" height="698" src="https://the-decoder.de/wp-content/uploads/2026/12/lawrence_Cambridge-University.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Cambridge-KI-Forscher Neil Lawrence zieht Bilanz: Maschinen könnten heute fast jeden abstrakten, logischen Denkprozess übernehmen. Die eigentliche Herausforderung sei soziale Intelligenz und die Frage, wie KI in Gesundheit, Bildung und Pflege konkret helfe. Statt realer Probleme pflegten Regierungen laut Lawrence einen "Situation-Room-Komplex" und orientierten sich lieber an Science-Fiction.</p>
+<p>Der Artikel <a href="https://the-decoder.de/ki-professor-neil-lawrence-maschinen-haben-menschen-beim-abstrakten-denken-abgehaengt/">KI-Professor Neil Lawrence: Maschinen haben Menschen beim abstrakten Denken abgehängt</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/lawrence_Cambridge-University.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Weniger ist mehr bei KI-Agenten: Ein einzelnes Modell schlägt im Test ganze Agententeams</title>
+<link>https://the-decoder.de/weniger-ist-mehr-bei-ki-agenten-ein-einzelnes-modell-schlaegt-im-test-ganze-agententeams/</link>
+<guid isPermaLink="false">dd3f0f4d05</guid>
+<pubDate>Sun, 20 Dec 2026 11:27:42 +0000</pubDate>
+<description><![CDATA[<p><img width="1376" height="768" src="https://the-decoder.de/wp-content/uploads/2026/12/agent_mess_single_agent.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Forscher der University of Cambridge und von Google Cloud AI Research stellen Multi-Agenten-Systeme auf den Prüfstand: Auf Claude Sonnet 5 und Gemini 3.8 Flash erreichen oder übertreffen optimierte Einzelagenten jedes getestete Agententeam. Zugleich arbeiten sie meist bis zu dreimal günstiger und schneller. Entwickler sollten daher zuerst ein Ein-Agenten-System gründlich ausreizen.</p>
+<p>Der Artikel <a href="https://the-decoder.de/weniger-ist-mehr-bei-ki-agenten-ein-einzelnes-modell-schlaegt-im-test-ganze-agententeams/">Weniger ist mehr bei KI-Agenten: Ein einzelnes Modell schlägt im Test ganze Agententeams</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/agent_mess_single_agent.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>OpenAI will ein weiteres großes ungelöstes Rätsel der Mathematik geknackt haben</title>
+<link>https://the-decoder.de/openai-will-ein-weiteres-grosses-ungeloestes-raetsel-der-mathematik-geknackt-haben/</link>
+<guid isPermaLink="false">898c4301a3</guid>
+<pubDate>Sun, 20 Dec 2026 10:56:08 +0000</pubDate>
+<description><![CDATA[<p><img width="1376" height="768" src="https://the-decoder.de/wp-content/uploads/2026/07/chatgpt_math_classroom.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Ein internes KI-Modell von OpenAI hat laut Unternehmensangaben einen Beweis für die schwache Version der Vermutung von Birch und Swinnerton-Dyer vorgelegt, ein seit über 60 Jahren ungelöstes Millennium-Problem. Eine Lean-Formalisierung und ein Beweis in natürlicher Sprache stehen auf GitHub, ein Peer-Review fehlt bisher.</p>
+<p>Der Artikel <a href="https://the-decoder.de/openai-will-ein-weiteres-grosses-ungeloestes-raetsel-der-mathematik-geknackt-haben/">OpenAI will ein weiteres großes ungelöstes Rätsel der Mathematik geknackt haben</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/07/chatgpt_math_classroom.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Einfache KI-Agenten schlagen komplexe Analysetools bei der Suche nach Logikfehlern in Software</title>
+<link>https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/</link>
+<guid isPermaLink="false">f48d7fb3dc</guid>
+<pubDate>Sun, 20 Dec 2026 09:24:20 +0000</pubDate>
+<description><![CDATA[<p><img width="1376" height="768" src="https://the-decoder.de/wp-content/uploads/2026/10/anthropic_cybersecurity.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Anthropic zeigt in einer eigenen Studie, dass einfache KI-Agenten mit Claude komplexe Analysewerkzeuge bei der Suche nach Logikfehlern in Software deutlich übertreffen. Dabei entdeckte das Team bislang unbekannte Schwachstellen in macOS, dem Linux-Kernel, dem Rust-Compiler und dem Chip-Sicherheitsbaustein Caliptra.</p>
+<p>Der Artikel <a href="https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/">Einfache KI-Agenten schlagen komplexe Analysetools bei der Suche nach Logikfehlern in Software</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/10/anthropic_cybersecurity.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>OpenAI startet Skydive: ChatGPT steuert den Computer jetzt per Live-Videostream</title>
 <link>https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/</link>

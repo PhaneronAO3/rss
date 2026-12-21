@@ -4,7 +4,52 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Sat, 19 Dec 2026 15:26:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<item>
+<title>Windows 11’s File Explorer quietly changed in 15 ways this year, and the best one is a middle-click trick I found by accident</title>
+<link>https://www.windowslatest.com/2026/12/21/windows-11s-file-explorer-quietly-changed-in-15-ways-this-year-and-the-best-one-is-a-middle-click-trick-i-found-by-accident/</link>
+<guid isPermaLink="false">b448a74785</guid>
+<pubDate>Sun, 20 Dec 2026 22:53:54 +0000</pubDate>
+<description><![CDATA[<p>2026 felt like the first time Microsoft cared for Windows 11, and I’d put this year ahead of even 2021, when the operating system debuted. There has been a wide range of improvements, including a faster Windows Search and overall better performance on PCs with 8GB of RAM, but there were quite a few nifty [&#8230;]</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/21/windows-11s-file-explorer-quietly-changed-in-15-ways-this-year-and-the-best-one-is-a-middle-click-trick-i-found-by-accident/">Windows 11&#8217;s File Explorer quietly changed in 15 ways this year, and the best one is a middle-click trick I found by accident</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/File-Explorer-for-Windows-11.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>“A ton of the planet runs C#,” counters a Microsoft VP, but Rust gets the big rewrites, and Teams and Outlook are still web apps on Windows</title>
+<link>https://www.windowslatest.com/2026/12/21/a-ton-of-the-planet-runs-c-counters-a-microsoft-vp-but-rust-gets-the-big-rewrites-and-teams-and-outlook-are-still-web-apps-on-windows/</link>
+<guid isPermaLink="false">762b658c89</guid>
+<pubDate>Sun, 20 Dec 2026 21:21:15 +0000</pubDate>
+<description><![CDATA[<p>Stephen Toub, who moved GitHub's Copilot runtime to Rust, says C# with Native AOT matched Rust on performance, but more GitHub engineers knew Rust. Anders Hejlsberg calls C# Microsoft's most popular internal language, and .NET 11 shipped in November even as long-time .NET engineers take the VEO.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/21/a-ton-of-the-planet-runs-c-counters-a-microsoft-vp-but-rust-gets-the-big-rewrites-and-teams-and-outlook-are-still-web-apps-on-windows/">&#8220;A ton of the planet runs C#,&#8221; counters a Microsoft VP, but Rust gets the big rewrites, and Teams and Outlook are still web apps on Windows</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Scott-Hanselman-and-David-Fowler-defend-C-and-.NET-as-Microsoft-moves-projects-like-the-GitHub-Copilot-runtime-to-Rust.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>“What is this 2014 era?”: Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking, and many users aren’t buying it</title>
+<link>https://www.windowslatest.com/2026/12/20/what-is-this-2014-era-microsoft-is-pitching-8gb-windows-11-laptops-as-up-to-40-faster-at-multitasking-and-many-users-arent-buying-it/</link>
+<guid isPermaLink="false">576356efa2</guid>
+<pubDate>Sun, 20 Dec 2026 14:00:44 +0000</pubDate>
+<description><![CDATA[<p>The 40% figure comes from one HP OmniBook 3 lab test, and the ad's own fine print cites the builds behind a separate 20% claim. ASUS may cut budget laptops from 16GB to 8GB, a 13-inch Surface Laptop now costs more with half the RAM, and Discord's Rust app shows what real optimization looks like.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/20/what-is-this-2014-era-microsoft-is-pitching-8gb-windows-11-laptops-as-up-to-40-faster-at-multitasking-and-many-users-arent-buying-it/">“What is this 2014 era?”: Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking, and many users aren’t buying it</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-is-promoting-8GB-Windows-11-laptops-with-up-to-40-faster-multitasking.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>“I don’t see the AI slop thing that everyone’s talking about,” says Microsoft’s AI CEO, who built his own podcast app with Claude, not Copilot</title>
+<link>https://www.windowslatest.com/2026/12/20/i-dont-see-the-ai-slop-thing-that-everyones-talking-about-says-microsofts-ai-ceo-who-built-his-own-podcast-app-with-claude-not-copilot/</link>
+<guid isPermaLink="false">3adb2dd256</guid>
+<pubDate>Sun, 20 Dec 2026 02:30:37 +0000</pubDate>
+<description><![CDATA[<p>In a 70-minute Amol Rajan interview, Microsoft's AI chief describes a personal AI coach, a 3D model of his house built in six hours and a podcast app that ends with a quiz, while warning of large-scale job displacement and admitting AI's medical breakthroughs will take longer than people would like.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/20/i-dont-see-the-ai-slop-thing-that-everyones-talking-about-says-microsofts-ai-ceo-who-built-his-own-podcast-app-with-claude-not-copilot/">&#8220;I don&#8217;t see the AI slop thing that everyone&#8217;s talking about,&#8221; says Microsoft&#8217;s AI CEO, who built his own podcast app with Claude, not Copilot</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-AI-CEO-Mustafa-Suleyman-says-AI-will-make-people-much-more-creative.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Microsoft confirms drivers that skipped its tests reached Windows 11 PCs due to a loophole, and it’s closing it in 2027</title>
+<link>https://www.windowslatest.com/2026/12/20/microsoft-confirms-drivers-that-skipped-its-tests-reached-windows-11-pcs-due-to-a-loophole-and-its-closing-it-in-2027/</link>
+<guid isPermaLink="false">1a0398e658</guid>
+<pubDate>Sat, 19 Dec 2026 21:46:53 +0000</pubDate>
+<description><![CDATA[<p>You’d be surprised to know that most of the problems you have with your Windows PC are actually not Microsoft’s fault. I am not talking about Windows 11’s buggy monthly updates, where Microsoft itself wrecks a few thousand PCs, but about broader issues, such as a Wi-Fi adapter disappearing or Windows Update installing older drivers. [&#8230;]</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/20/microsoft-confirms-drivers-that-skipped-its-tests-reached-windows-11-pcs-due-to-a-loophole-and-its-closing-it-in-2027/">Microsoft confirms drivers that skipped its tests reached Windows 11 PCs due to a loophole, and it&#8217;s closing it in 2027</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-driver-issues.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Windows 11 laptops now wake up faster and are less likely to die in sleep, as Microsoft says its old hibernate rule “wasn’t serving people well”</title>
 <link>https://www.windowslatest.com/2026/12/19/windows-11-laptops-now-wake-up-faster-and-are-less-likely-to-die-in-sleep-as-microsoft-says-its-old-hibernate-rule-wasnt-serving-people-well/</link>
