@@ -4,7 +4,15 @@
 <title>NASA Image of the Day</title>
 <link>https://www.nasa.gov/feeds/iotd-feed/</link>
 <description>NASA Image of the Day (gefiltert)</description>
-<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:06:00 +0000</lastBuildDate>
+<item>
+<title>SpaceX Super Heavy Booster Heads to Launch Pad</title>
+<link>https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/</link>
+<guid isPermaLink="false">eae96bbe26</guid>
+<pubDate>Mon, 21 Dec 2026 19:57:00 +0000</pubDate>
+<description><![CDATA[SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.]]></description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Space Station Festivities</title>
 <link>https://www.nasa.gov/image-detail/iss075e0311075/</link>
@@ -116,14 +124,6 @@
 <pubDate>Tue, 01 Dec 2026 16:14:00 +0000</pubDate>
 <description><![CDATA[Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.]]></description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Hubble Studies Galaxy Similar to Milky Way</title>
-<link>https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/</link>
-<guid isPermaLink="false">ee3dc22c9c</guid>
-<pubDate>Mon, 30 Nov 2026 16:17:00 +0000</pubDate>
-<description><![CDATA[A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair).]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

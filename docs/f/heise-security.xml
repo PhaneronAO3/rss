@@ -4,7 +4,31 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:06:00 +0000</lastBuildDate>
+<item>
+<title>EUDI-Wallet d-you: Bundesregierung reagiert auf Bedrohungen für Verschlüsselung</title>
+<link>https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html</link>
+<guid isPermaLink="false">16bc6c739e</guid>
+<pubDate>Mon, 21 Dec 2026 16:07:00 +0000</pubDate>
+<description><![CDATA[Vor dem Start der Wallet-App d-you wachsen die Zweifel an den kryptografischen Verfahren. Nun erklärt der Bund, wann er auf Alternativen umsteigen will.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/4/8/5/dyou-f30a47fd4b732f27.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Single-Sign-on-System Keycloak: Lücke ermöglicht Kontoübernahme</title>
+<link>https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html</link>
+<guid isPermaLink="false">3fe83aa641</guid>
+<pubDate>Mon, 21 Dec 2026 12:57:00 +0000</pubDate>
+<description><![CDATA[In Keycloak klafft eine kritische Lücke, die Angreifern aus dem Netz die Übernahme von Konten ermöglicht. Ein Update ist verfügbar.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/3/6/7/shutterstock_2602293623-f08980add41e8127.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments</title>
+<link>https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html</link>
+<guid isPermaLink="false">b2e908a8b0</guid>
+<pubDate>Mon, 21 Dec 2026 12:08:00 +0000</pubDate>
+<description><![CDATA[Cyberkriminelle haben Daten von IKEA, mydealz, Yodeck, Eurostar und Native Instruments abgezogen. Teils gelang das durch Einbrüche bei Dienstleistern.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/2/4/4/2025-05-16-0101-Dataleak-a0b7ee31a12edb6f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup</title>
 <link>https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html</link>

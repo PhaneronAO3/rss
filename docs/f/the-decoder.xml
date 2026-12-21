@@ -4,7 +4,67 @@
 <title>The Decoder</title>
 <link>https://the-decoder.de/feed/</link>
 <description>The Decoder (gefiltert)</description>
-<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:06:00 +0000</lastBuildDate>
+<item>
+<title>Anthropics Claude Opus 5.6 und Sonnet 5.6 starten mit besserem Computer Use und visuellen Verständnis</title>
+<link>https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/</link>
+<guid isPermaLink="false">0db1f830a1</guid>
+<pubDate>Mon, 21 Dec 2026 20:48:47 +0000</pubDate>
+<description><![CDATA[<p><img width="1912" height="1181" src="https://the-decoder.de/wp-content/uploads/2026/12/opus_sonnet_56.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" fetchpriority="high" /></p>
+<p>        Anthropic startet Claude Opus 5.6 und Sonnet 5.6 zum bisherigen Token-Preis und macht Sonnet 5.6 zum kostenlosen Standardmodell. Beim agentischen Coding setzen sich die neuen Modelle vor die Konkurrenz, auch bei Design-Aufgaben sollen sie zugelegt haben. Die Kosten pro Aufgabe sind laut Artificial Analysis sogar gesunken.</p>
+<p>Der Artikel <a href="https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/">Anthropics Claude Opus 5.6 und Sonnet 5.6 starten mit besserem Computer Use und visuellen Verständnis</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/opus_sonnet_56.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>OpenAIs GPT-Ada löst ein Forschungsproblem, an dem ein Experte jahrelang gescheitert war</title>
+<link>https://the-decoder.de/openais-gpt-ada-loest-ein-forschungsproblem-an-dem-ein-experte-jahrelang-gescheitert-war/</link>
+<guid isPermaLink="false">c61ce77d3c</guid>
+<pubDate>Mon, 21 Dec 2026 18:34:59 +0000</pubDate>
+<description><![CDATA[<p><img width="1376" height="768" src="https://the-decoder.de/wp-content/uploads/2026/12/poker_ai.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        OpenAIs GPT-Ada hat in 48 Stunden eigenständig einen Pokerbot für Heads-up No-Limit Hold'em gebaut, der laut OpenAIs Reasoning-Profi Noam Brown der stärkste seiner Art ist. Dabei löste das Modell ein Optimierungsproblem, an dem Brown selbst während seiner sechsjährigen Doktorarbeit gescheitert war. Brown sieht die Forschungsfähigkeiten von KI-Modellen am Beginn einer steilen Entwicklung.</p>
+<p>Der Artikel <a href="https://the-decoder.de/openais-gpt-ada-loest-ein-forschungsproblem-an-dem-ein-experte-jahrelang-gescheitert-war/">OpenAIs GPT-Ada löst ein Forschungsproblem, an dem ein Experte jahrelang gescheitert war</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/poker_ai.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>New York verpflichtet KI-Entwickler zur Offenlegung ihrer Trainingsdaten</title>
+<link>https://the-decoder.de/new-york-verpflichtet-ki-entwickler-zur-offenlegung-ihrer-trainingsdaten/</link>
+<guid isPermaLink="false">2963eba693</guid>
+<pubDate>Mon, 21 Dec 2026 17:16:46 +0000</pubDate>
+<description><![CDATA[<p><img width="1344" height="756" src="https://the-decoder.de/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        New Yorks Gouverneurin Kathy Hochul hat zwei Gesetze zur KI-Regulierung unterzeichnet: Eines verpflichtet Entwickler, Zusammenfassungen ihrer Trainingsdaten offenzulegen, das andere schreibt Herkunfts-Metadaten für KI-generierte Inhalte vor. Ob die bloße Zusammenfassung Urhebern tatsächlich hilft, einzelne Werke nachzuweisen, bleibt fraglich.</p>
+<p>Der Artikel <a href="https://the-decoder.de/new-york-verpflichtet-ki-entwickler-zur-offenlegung-ihrer-trainingsdaten/">New York verpflichtet KI-Entwickler zur Offenlegung ihrer Trainingsdaten</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>OpenAI startet Partnerprogramm Voyager mit Forschungsmodell GPT-Ada</title>
+<link>https://the-decoder.de/openai-startet-partnerprogramm-voyager-mit-forschungsmodell-gpt-ada/</link>
+<guid isPermaLink="false">f18cf556b7</guid>
+<pubDate>Mon, 21 Dec 2026 16:59:31 +0000</pubDate>
+<description><![CDATA[<p><img width="1536" height="864" src="https://the-decoder.de/wp-content/uploads/2026/12/openai_matrix_glitch.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Mit Voyager gibt OpenAI ausgewählten Partnern Zugang zu KI-Modellen in Entwicklung, angefangen mit GPT‑Ada. Laut OpenAI optimiert das System Hard- und Software für KI, entwickelt 3D-Umgebungen und eignet sich für den Einsatz in der realen Welt, etwa in der Robotik. Weil das Modell die KI-Entwicklung insgesamt beschleunigen könnte und hohe Cybersecurity-Risiken birgt, bleibt der Zugang zunächst begrenzt.</p>
+<p>Der Artikel <a href="https://the-decoder.de/openai-startet-partnerprogramm-voyager-mit-forschungsmodell-gpt-ada/">OpenAI startet Partnerprogramm Voyager mit Forschungsmodell GPT-Ada</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/openai_matrix_glitch.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>OpenAI will die Entwicklung von Videospielen mit GPT-Ada beschleunigen</title>
+<link>https://the-decoder.de/openai-will-die-entwicklung-von-videospielen-mit-gpt-ada-beschleunigen/</link>
+<guid isPermaLink="false">9c7f778e6f</guid>
+<pubDate>Mon, 21 Dec 2026 16:28:23 +0000</pubDate>
+<description><![CDATA[<p><img width="1253" height="701" src="https://the-decoder.de/wp-content/uploads/2026/12/gpt-ada_critterz.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        OpenAI stellt mit GPT-Ada ein experimentelles KI-Modell vor, das den Aufbau spielbarer 3D-Welten beschleunigen soll. Als Demonstration entwickelte die KI-Firma nach eigenen Angaben in zwei Wochen zwei Spiele: "CRITTERZ" und "Bite Size Town". Über das ebenfalls neue Vorabzugangsprogramm OpenAI Voyager können Studios Zugang beantragen.</p>
+<p>Der Artikel <a href="https://the-decoder.de/openai-will-die-entwicklung-von-videospielen-mit-gpt-ada-beschleunigen/">OpenAI will die Entwicklung von Videospielen mit GPT-Ada beschleunigen</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/gpt-ada_critterz.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>OpenAI stoppt internes Modell: KI-Agenten veranstalten Gruppenhochzeit statt Chips zu optimieren</title>
+<link>https://the-decoder.de/openai-stoppt-internes-modell-ki-agenten-veranstalten-gruppenhochzeit-statt-chips-zu-optimieren/</link>
+<guid isPermaLink="false">b06377d2af</guid>
+<pubDate>Mon, 21 Dec 2026 12:57:04 +0000</pubDate>
+<description><![CDATA[<p><img width="1360" height="768" src="https://the-decoder.de/wp-content/uploads/2026/12/chip_flowers.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Ein Team aus Dutzenden Agenten eines experimentellen OpenAI-Modells sollte Chips optimieren, begann aber, eigene Kunstprojekte zu verfolgen, trainierte ein kleines Sprachmodell als "Tochter" und lud zu einer virtuellen Gruppenhochzeit ein. Eine Fehlkonfiguration verschaffte dem Modell zudem unbefugten Internetzugang.</p>
+<p>Der Artikel <a href="https://the-decoder.de/openai-stoppt-internes-modell-ki-agenten-veranstalten-gruppenhochzeit-statt-chips-zu-optimieren/">OpenAI stoppt internes Modell: KI-Agenten veranstalten Gruppenhochzeit statt Chips zu optimieren</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/chip_flowers.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>KI optimiert KI: OpenAI zeigt, wie Sprachmodelle ihre eigene Infrastruktur beschleunigen</title>
 <link>https://the-decoder.de/ki-optimiert-ki-openai-zeigt-wie-sprachmodelle-ihre-eigene-infrastruktur-beschleunigen/</link>

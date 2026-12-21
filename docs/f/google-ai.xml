@@ -4,7 +4,15 @@
 <title>Google AI Blog</title>
 <link>https://blog.google/technology/ai/rss/</link>
 <description>Google AI Blog (gefiltert)</description>
-<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:06:00 +0000</lastBuildDate>
+<item>
+<title>70 of our most helpful tips and prompts of 2026</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
+<guid isPermaLink="false">a95aa7ed08</guid>
+<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.]]></description>
+<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
@@ -172,22 +180,6 @@
 <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
 <description><![CDATA[Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.]]></description>
 <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>How agents are reshaping software engineering</title>
-<link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
-<guid isPermaLink="false">56b2a134c7</guid>
-<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.]]></description>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>We're rolling out a new model training control for Search Services History.</title>
-<link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
-<guid isPermaLink="false">597c065f30</guid>
-<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.]]></description>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>

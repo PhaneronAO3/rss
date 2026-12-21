@@ -4,7 +4,15 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Mon, 21 Dec 2026 09:01:06 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:06:00 +0000</lastBuildDate>
+<item>
+<title>Cougar LQX PRO 360 ARGB Review</title>
+<link>https://www.techpowerup.com/review/cougar-lqx-pro-360-argb-aio-liquid-cpu-cooler/</link>
+<guid isPermaLink="false">700d71385e</guid>
+<pubDate>Mon, 21 Dec 2026 16:27:45 +0000</pubDate>
+<description><![CDATA[The Cougar LQX PRO 360 ARGB stands out with stellar performance on AMD systems, while also delivering a visually appealing design, crisp 3.95-inch IPS display, and quiet VRM fan. Well thought out features, along with a solid warranty and a relatively affordable price, make it a compelling option.]]></description>
+<enclosure url="https://www.techpowerup.com/review/cougar-lqx-pro-360-argb-aio-liquid-cpu-cooler/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>ASRock Phantom Gaming Z890I Nova Wi-Fi Review</title>
 <link>https://www.techpowerup.com/review/asrock-phantom-gaming-z890i-nova-wi-fi/</link>
@@ -132,14 +140,6 @@
 <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
 <description><![CDATA[The Phison PASCARI X201P raises the performance bar for Phison's PCIe 5.0 enterprise SSD lineup. Its updated design, combining the proprietary Phison X2 controller with SK hynix 4D TLC V9 321-layer NAND, delivers a clear performance boost over the X200P, even approaching several 3-DWPD enterprise SSDs.]]></description>
 <enclosure url="https://www.techpowerup.com/review/phison-pascari-x201p-15-36-tb/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Alphacool Core 2 XT 360 Review</title>
-<link>https://www.techpowerup.com/review/alphacool-core-2-xt-360-aio-cpu-liquid-cooler/</link>
-<guid isPermaLink="false">1d4a4628b2</guid>
-<pubDate>Mon, 30 Nov 2026 17:01:46 +0000</pubDate>
-<description><![CDATA[The Alphacool Core 2 XT 360 CPU AIO combines modularity with the convenience of an AIO. Not only is it expandable and serviceable, but an all-copper build delivers strong performance. Clean looks, an easy installation and the promise of longevity make for a potential winner, if you can handle the price.]]></description>
-<enclosure url="https://www.techpowerup.com/review/alphacool-core-2-xt-360-aio-cpu-liquid-cooler/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>
