@@ -4,7 +4,15 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Mon, 21 Dec 2026 22:06:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:35:29 +0000</lastBuildDate>
+<item>
+<title>ENDORFY Thock V2 75% Wireless Onyx White im Test – Kompakte Gaming-Tastatur mit Gateron-Switches und dreifacher Schalldämmung</title>
+<link>https://www.igorslab.de/endorfy-thock-v2-75-wireless-onyx-white-im-test-kompakte-gaming-tastatur-mit-gateron-switches-und-dreifacher-schalldaemmung-in-progress/</link>
+<guid isPermaLink="false">25ecf7737c</guid>
+<pubDate>Tue, 22 Dec 2026 04:30:17 +0000</pubDate>
+<description><![CDATA[Die ENDORFY Thock V2 75% Wireless Onyx White verbindet ein kompaktes Layout mit drei Anschlussarten, Hot-Swap-Schaltern und umfangreichen Konfigurationsmöglichkeiten. Im Test überzeugten Verarbeitung, Optik und Tastenerfassung; die gemessene Eingabelatenz fiel jedoch vergleichsweise hoch aus und schränkt die Eignung für besonders zeitkritische Spiele ein. Wichtigste Fakten Mechanische Tastatur mit deutschem QWERTZ-Layout und kompaktem 75-Prozent-Format. Verbindung über USB-C, 2,4-GHz-Funk mit USB-Empfänger oder Bluetooth. Lineare ENDORFY-Yellow-Switches, gemeinsam mit Gateron entwickelt; die Schalter sind ohne Löten austauschbar. Konfigurierbare RGB-Beleuchtung, Lautstärkeregler mit Stummschaltung und Software für Tastenbelegung, Profile und Makros.]]></description>
+<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/Screenshot-2026-12-06-085825.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Praxis: Bot-Wellen (nicht nur) gegen igor’sLAB und warum jetzt ein Mini-PC meine Nachtschicht übernimmt</title>
 <link>https://www.igorslab.de/praxis-bot-wellen-nicht-nur-gegen-igorslab-und-warum-jetzt-ein-mini-pc-meine-nachtschicht-uebernimmt/</link>
@@ -164,14 +172,6 @@
 <pubDate>Wed, 02 Dec 2026 04:30:44 +0000</pubDate>
 <description><![CDATA[Der ID-COOLING FROZN A620 SLK ist ein Dual-Tower-Kühler, der sich durch ein gutes Preis-Leistungs-Verhältnis auszeichnet. Mit einer soliden Kühlleistung, einfacher Montage und einem funktionalen Design richtet sich der Kühler an Nutzer, die Wert auf Leistung ohne überflüssige RGB-Elemente legen. Im Test zeigt sich, dass der Kühler in der Lage ist, auch unter hoher Last stabil zu arbeiten, jedoch bei extremen Temperaturen an seine Grenzen stößt. Wichtigste Fakten Fakt Wert Kompatibilität Intel LGA1851 / 1700 / 1200 / 115x, AMD AM5 / AM4 Angegebene TDP 260 W Abmessungen 133 × 122 × 160 mm Gewicht ca.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/5-19.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>NZXT C1200 Platinum ATX 3.1 Netzteil im Test – 1200 Watt für Power-User mit empfindlichen Ohren</title>
-<link>https://www.igorslab.de/nzxt-c1200-platinum-atx-3-1-netzteil-im-test-1200-watt-fuer-power-user-mit-empfindlichen-ohren/</link>
-<guid isPermaLink="false">f0aa6c1d51</guid>
-<pubDate>Tue, 01 Dec 2026 04:30:55 +0000</pubDate>
-<description><![CDATA[Das NZXT C1200 Platinum verbindet laut Cybenetics-Prüfung einen hohen Wirkungsgrad bei 230 V mit niedrigen Lüfterdrehzahlen im mittleren Lastbereich. Bei warmer Volllast steigt der Geräuschpegel jedoch deutlich an. Der vollmodulare Kabelsatz bietet vier einzelne PCIe-Kabel, aber nur einen nativen 12V-2x6-Strang; zudem lag die Restwelligkeit auf 12 V im Vergleichsfeld höher als bei den vier Vergleichsgeräten. Wichtigste Fakten Die Messwerte stammen aus Prüfungen von Cybenetics; sie sind keine als eigene igor'sLAB-Messungen ausgewiesenen Ergebnisse. Das Netzteil ist für 1200 W Dauerleistung spezifiziert. Die ATX-3.1-Prüfung auf kurzzeitige Leistungsspitzen bestand es laut Prüfbericht.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/PSU-Teaser-Top.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

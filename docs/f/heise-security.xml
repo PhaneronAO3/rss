@@ -4,7 +4,47 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Mon, 21 Dec 2026 22:06:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:35:29 +0000</lastBuildDate>
+<item>
+<title>Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten</title>
+<link>https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html</link>
+<guid isPermaLink="false">c599167d8a</guid>
+<pubDate>Tue, 22 Dec 2026 11:07:00 +0000</pubDate>
+<description><![CDATA[Die Smart-Home-Geräte von Govee erfreuen sich großer Beliebtheit. Wegen eines hartkodierten Schlüssels waren alle Nutzerkonten gefährdet.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/9/3/9/shutterstock_2023392170-ceba07309049278a.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>iOS 27.3.1, macOS 27.3.1 &amp; weitere Updates verfügbar: Apple warnt vor Exploit</title>
+<link>https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html</link>
+<guid isPermaLink="false">c5cd3b3e40</guid>
+<pubDate>Tue, 22 Dec 2026 08:26:00 +0000</pubDate>
+<description><![CDATA[Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/7/4/5/shutterstock_2592693077-71f45f0501c57779.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Sicherheitsupdates: Angreifer können 2FA bei Nextcloud Server umgehen</title>
+<link>https://www.heise.de/news/Sicherheitsupdates-Angreifer-koennen-2FA-bei-Nextcloud-Server-umgehen-11569054.html</link>
+<guid isPermaLink="false">1b5b7e1dc4</guid>
+<pubDate>Tue, 22 Dec 2026 08:23:00 +0000</pubDate>
+<description><![CDATA[Stimmen die Voraussetzungen, können Angreifer unbefugt auf mit Nextcloud Server gehostete Daten zugreifen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/8/2/6/shutterstock_1861629355-9fc4ce677a187b30.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis</title>
+<link>https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html</link>
+<guid isPermaLink="false">3704387d93</guid>
+<pubDate>Tue, 22 Dec 2026 08:17:00 +0000</pubDate>
+<description><![CDATA[Laut Anthropic liefern Opus 5.6 und Sonnet 5.6 mehr Leistung zu unveränderten API-Preisen. Unabhängige Tests bestätigen Fortschritte.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/8/0/6/Claude-Opus-5-6-Claude-Sonnet-5-6-b00dfd6577d929ad.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Samba: Passworthashes durch kritische Lücke abgreifbar</title>
+<link>https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html</link>
+<guid isPermaLink="false">a6b9de434d</guid>
+<pubDate>Tue, 22 Dec 2026 08:05:00 +0000</pubDate>
+<description><![CDATA[Samba-Updates schließen unter anderem eine kritische Lücke in dem Netzwerkserver, durch die Passworthashes entfleuchen können.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/8/0/1/2026-12-11-Samba-Logo-Sicheheit-Problem-96fab11773d8e395.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
 <item>
 <title>EUDI-Wallet d-you: Bundesregierung reagiert auf Bedrohungen für Verschlüsselung</title>
 <link>https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html</link>
