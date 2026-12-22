@@ -4,7 +4,15 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Tue, 22 Dec 2026 11:35:29 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:26:44 +0000</lastBuildDate>
+<item>
+<title>Schenker Element 16 (E26) Review - Built to Be Rebuilt</title>
+<link>https://www.techpowerup.com/review/schenker-element-16-e26/</link>
+<guid isPermaLink="false">a529f3b70d</guid>
+<pubDate>Tue, 22 Dec 2026 17:29:27 +0000</pubDate>
+<description><![CDATA[SCHENKER Element 16 (E26) turns repairability into a real selling point, with a modular design that lets you swap the mainboard, ports, keyboard, battery, memory, and storage yourself in minutes. It's fast, has a good screen, modern I/O, and excellent battery life.]]></description>
+<enclosure url="https://www.techpowerup.com/review/schenker-element-16-e26/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Cougar LQX PRO 360 ARGB Review</title>
 <link>https://www.techpowerup.com/review/cougar-lqx-pro-360-argb-aio-liquid-cpu-cooler/</link>
@@ -132,14 +140,6 @@
 <pubDate>Wed, 02 Dec 2026 19:52:53 +0000</pubDate>
 <description><![CDATA[Thermaltake's Stage 500 TG ARGB adds a curved-glass panoramic panel and tweaked aesthetics to its predecessor, while bringing four preinstalled holographic RGB fans to the table for quiet cooling. It stands out for its clean design, though GPU cooling and cable management trail its strongest rivals.]]></description>
 <enclosure url="https://www.techpowerup.com/review/thermaltake-stage-500-tg-argb/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Phison PASCARI X201P 15.36 TB Review</title>
-<link>https://www.techpowerup.com/review/phison-pascari-x201p-15-36-tb/</link>
-<guid isPermaLink="false">d38d6fde7d</guid>
-<pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-<description><![CDATA[The Phison PASCARI X201P raises the performance bar for Phison's PCIe 5.0 enterprise SSD lineup. Its updated design, combining the proprietary Phison X2 controller with SK hynix 4D TLC V9 321-layer NAND, delivers a clear performance boost over the X200P, even approaching several 3-DWPD enterprise SSDs.]]></description>
-<enclosure url="https://www.techpowerup.com/review/phison-pascari-x201p-15-36-tb/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

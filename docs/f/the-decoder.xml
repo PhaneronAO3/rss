@@ -4,7 +4,47 @@
 <title>The Decoder</title>
 <link>https://the-decoder.de/feed/</link>
 <description>The Decoder (gefiltert)</description>
-<lastBuildDate>Tue, 22 Dec 2026 11:35:29 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:26:44 +0000</lastBuildDate>
+<item>
+<title>KI entwickelt KI: Bei Anthropic läuft die Hälfte der Forschungsarbeit auf hoher Automatisierungsstufe</title>
+<link>https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/</link>
+<guid isPermaLink="false">8b4803dec3</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:55 +0000</pubDate>
+<description><![CDATA[<p><img width="1088" height="608" src="https://the-decoder.de/wp-content/uploads/2026/05/anthropic_logo_wall-1.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Anthropic legt detaillierte interne Daten offen: KI-Agenten übernehmen inzwischen rund die Hälfte der Forschungsarbeit, die Codeproduktion pro Person stieg auf das 150‑Fache. Laut Financial Times rechnet das Labor bereits bis zum nächsten Sommer mit rekursiver Selbstverbesserung und bremst deshalb sein nächstes großes Training.</p>
+<p>Der Artikel <a href="https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/">KI entwickelt KI: Bei Anthropic läuft die Hälfte der Forschungsarbeit auf hoher Automatisierungsstufe</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/05/anthropic_logo_wall-1.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>OpenAIs GPT-6.2 Cyber findet Sicherheitslücken in fertiger Software und Firmware weitgehend selbstständig</title>
+<link>https://the-decoder.de/openais-gpt-6-2-cyber-findet-sicherheitsluecken-in-fertiger-software-und-firmware-weitgehend-selbststaendig/</link>
+<guid isPermaLink="false">65f055f055</guid>
+<pubDate>Tue, 22 Dec 2026 17:36:10 +0000</pubDate>
+<description><![CDATA[<p><img width="2048" height="1152" src="https://the-decoder.de/wp-content/uploads/2026/07/openai_red_Logo.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        OpenAIs neues Modell GPT-6.2 Cyber findet und behebt Sicherheitslücken in fertiger Software und Geräte-Firmware weitgehend selbstständig, teils ohne lesbaren Quellcode. Auf ExploitBench Plus erreicht es 82,7 Prozent, weit vor Gemini Titanium und Mythos 5.2. Der Zugang läuft zunächst nur über das erweiterte Sicherheitsprogramm Daybreak an ausgewählte Unternehmen.</p>
+<p>Der Artikel <a href="https://the-decoder.de/openais-gpt-6-2-cyber-findet-sicherheitsluecken-in-fertiger-software-und-firmware-weitgehend-selbststaendig/">OpenAIs GPT-6.2 Cyber findet Sicherheitslücken in fertiger Software und Firmware weitgehend selbstständig</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/07/openai_red_Logo.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Amazon öffnet seinen Produktkatalog für den KI-Assistenten Instinct</title>
+<link>https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/</link>
+<guid isPermaLink="false">f58d3f6b24</guid>
+<pubDate>Tue, 22 Dec 2026 13:58:21 +0000</pubDate>
+<description><![CDATA[<p><img width="1344" height="756" src="https://the-decoder.de/wp-content/uploads/2026/12/amazon_instinct.jpg" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Das US-Start-up Instinct integriert Amazons KI-Dienst "Alexa for Shopping" in iMessage und RCS, um Produktempfehlungen direkt im Messenger-Chat zu liefern. Persönliche Chat-Daten wie Budget und Vorlieben fließen in die Vorschläge ein, laut Berichten auch Werbeanzeigen. Der Kaufabschluss findet weiterhin außerhalb des Chats statt.</p>
+<p>Der Artikel <a href="https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/">Amazon öffnet seinen Produktkatalog für den KI-Assistenten Instinct</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/amazon_instinct.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Moonshots Kimi K3.2 Flash erreicht in Benchmarks Pro-Niveau, verbraucht aber viel mehr Token</title>
+<link>https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/</link>
+<guid isPermaLink="false">3b00c45aff</guid>
+<pubDate>Tue, 22 Dec 2026 11:34:59 +0000</pubDate>
+<description><![CDATA[<p><img width="2048" height="1152" src="https://the-decoder.de/wp-content/uploads/2026/06/kimi_logo.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Moonshots Kimi K3.2 Flash erreicht im Intelligence Index mit 43 Punkten das Niveau des hauseigenen Pro-Modells bei einem Listenpreis von nur 0,30 Dollar pro Million Eingabe-Token. Allerdings produziert das Flash-Modell im Schnitt 277.000 Ausgabe-Token pro Aufgabe, was den Kostenvorteil deutlich schrumpfen lässt.</p>
+<p>Der Artikel <a href="https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/">Moonshots Kimi K3.2 Flash erreicht in Benchmarks Pro-Niveau, verbraucht aber viel mehr Token</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/06/kimi_logo.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Anthropics Prompting-Tipps für Opus 5.6 setzen auf klare Ziele und offene Lösungswege</title>
 <link>https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/</link>

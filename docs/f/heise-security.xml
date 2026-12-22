@@ -4,7 +4,23 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Tue, 22 Dec 2026 11:35:29 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:26:44 +0000</lastBuildDate>
+<item>
+<title>Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen</title>
+<link>https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html</link>
+<guid isPermaLink="false">589e1f9a6f</guid>
+<pubDate>Tue, 22 Dec 2026 16:31:00 +0000</pubDate>
+<description><![CDATA[Deutschlands IT-Sicherheitsbehörde hat keine Einwände gegen den Start von d-you am 2. Januar. Das gilt aber unter Bedingungen und nicht für alle Szenarien.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/2/0/3/260907-d-you-logo-Ministerpraesentation_16_zu_9_effekt_vignette-64a191007bd589d0.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode</title>
+<link>https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html</link>
+<guid isPermaLink="false">2f8e3fd588</guid>
+<pubDate>Tue, 22 Dec 2026 11:45:00 +0000</pubDate>
+<description><![CDATA[GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/9/6/7/GPT-6-2-Cyber-e7eb9361b1af730c.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
 <item>
 <title>Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten</title>
 <link>https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html</link>

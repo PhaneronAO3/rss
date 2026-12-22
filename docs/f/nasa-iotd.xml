@@ -4,7 +4,15 @@
 <title>NASA Image of the Day</title>
 <link>https://www.nasa.gov/feeds/iotd-feed/</link>
 <description>NASA Image of the Day (gefiltert)</description>
-<lastBuildDate>Tue, 22 Dec 2026 11:35:29 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:26:44 +0000</lastBuildDate>
+<item>
+<title>Space Out in the Large Magellanic Cloud</title>
+<link>https://www.nasa.gov/image-detail/lmc-bar/</link>
+<guid isPermaLink="false">143b33a9eb</guid>
+<pubDate>Tue, 22 Dec 2026 15:57:00 +0000</pubDate>
+<description><![CDATA[The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way.]]></description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>SpaceX Super Heavy Booster Heads to Launch Pad</title>
 <link>https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/</link>
@@ -116,14 +124,6 @@
 <pubDate>Wed, 02 Dec 2026 18:18:00 +0000</pubDate>
 <description><![CDATA[The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.]]></description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Hubble Spots Sea of Stars</title>
-<link>https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/</link>
-<guid isPermaLink="false">dff0cf3318</guid>
-<pubDate>Tue, 01 Dec 2026 16:14:00 +0000</pubDate>
-<description><![CDATA[Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
