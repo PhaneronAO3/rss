@@ -4,7 +4,31 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Tue, 22 Dec 2026 20:26:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:28:53 +0000</lastBuildDate>
+<item>
+<title>CES 2027 Teaser: 83 Zoll QD-OLED-Panel von Samsung soll 5.200 Nits erreichen</title>
+<link>https://www.computerbase.de/news/audio-video-foto/ces-2027-teaser-83-zoll-qd-oled-panel-von-samsung-soll-5-200-nits-erreichen.100963/</link>
+<guid isPermaLink="false">c30040e259</guid>
+<pubDate>Wed, 23 Dec 2026 09:59:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/6/6-170c621a0eb7d8dd/article-640x360.8f4a3bb2.jpg"><p>Die im Januar stattfindende CES wird auch in der 2027er-Ausgabe wieder wie gewohnt zur Vorstellung neuer Fernseher genutzt. Ganz so weit ist es zwar noch nicht, Samsung Display hat jedoch bereits erste Informationen zum neuen QD-OLED-Panel bekannt gegeben. Wie so oft steht dabei das Thema Helligkeit im Fokus.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/6/6-170c621a0eb7d8dd/article-640x360.8f4a3bb2.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Re-Use-Funktion: Vodafone vereinfacht eSIM-Wechsel zwischen Android und iOS</title>
+<link>https://www.computerbase.de/news/smartphones/re-use-funktion-vodafone-vereinfacht-esim-wechsel-zwischen-android-und-ios.100939/</link>
+<guid isPermaLink="false">85473a2ef0</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/4/2-a1a8b1214d8a4d32/article-640x360.06895f9a.jpg"><p>Vodafone bietet Vertragskunden ab sofort eine neue Funktion, damit der Wechsel zwischen Android- und iOS-Smartphones schneller über den „eSIM-Transfer“ gelingt. Eine technische Besonderheit: die Re-Use-Funktion, bei der das eSIM-Profil auf dem neuen Gerät nicht neu erstellt, sondern das bestehende Profil transferiert wird.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/4/2-a1a8b1214d8a4d32/article-640x360.06895f9a.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Hardware-Hack: 5-Euro-Raspberry-Pi verdoppelt Nvidias CUDA-Kerne</title>
+<link>https://www.computerbase.de/news/grafikkarten/hardware-hack-5-euro-raspberry-pi-verdoppelt-nvidias-cuda-kerne.100959/</link>
+<guid isPermaLink="false">61b9a8878a</guid>
+<pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/6/2-4d80fcbb864cb472/article-640x360.6ab98d32.jpg"><p>Mithilfe eines rund fünf Euro teuren Raspberry Pi Pico hat der auf Nvidia-GPUs spezialisierte Techniker Greg Sky die Anzahl aktiver CUDA-Kerne auf der Server-Grafikkarte A30X verdoppelt. Die modifizierte Ampere-GPU verfügt damit sogar über mehr aktive Recheneinheiten als Nvidias A100.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/6/2-4d80fcbb864cb472/article-640x360.6ab98d32.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>OpenAI Voyager: Frühere Zugriffe für Ent­wick­­lung und For­schung auf neue KI-Modelle</title>
 <link>https://www.computerbase.de/news/apps/openai-voyager-fruehere-zugriffe-fuer-entwicklung-und-forschung-auf-neue-ki-modelle.100960/</link>

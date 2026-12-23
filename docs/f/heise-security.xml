@@ -4,7 +4,15 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Tue, 22 Dec 2026 20:26:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:28:53 +0000</lastBuildDate>
+<item>
+<title>„Passwort“ Folge 73: NemesIIS, Dangerzone, Widerrufe und Wiedergeburten</title>
+<link>https://www.heise.de/news/Passwort-Folge-73-NemesIIS-Dangerzone-Widerrufe-und-Wiedergeburten-11484083.html</link>
+<guid isPermaLink="false">cd99b15bd7</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[Was hat vier Themen, drei Lücken und ein Zertifikatsproblem? Die aktuelle Folge von „Passwort“ natürlich! Die Hosts begrüßen zur letzten Studiofolge 2026.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/1/8/0/7/3/5/heise_Podcast_Security_16_9V2-46fdb742c4037431-20f2691409fac845.webp?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen</title>
 <link>https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html</link>

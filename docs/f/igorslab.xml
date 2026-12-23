@@ -4,7 +4,7 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Tue, 22 Dec 2026 20:26:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:28:53 +0000</lastBuildDate>
 <item>
 <title>ENDORFY Thock V2 75% Wireless Onyx White im Test – Kompakte Gaming-Tastatur mit Gateron-Switches und dreifacher Schalldämmung</title>
 <link>https://www.igorslab.de/endorfy-thock-v2-75-wireless-onyx-white-im-test-kompakte-gaming-tastatur-mit-gateron-switches-und-dreifacher-schalldaemmung-in-progress/</link>
@@ -164,14 +164,6 @@
 <pubDate>Thu, 03 Dec 2026 04:30:29 +0000</pubDate>
 <description><![CDATA[Die Minisforum S5 NAS verbindet fünf M.2-Steckplätze mit einem lüfterlosen Gehäuse und einem 10-Gigabit-Netzwerkanschluss. Die Hardware hinterließ im Test einen guten Eindruck; die Einrichtung und Miniscloud OS dagegen mehrere deutliche Schwächen. Der 10-Gigabit-Anschluss erreichte im iPerf-Lauf einen hohen Durchsatz, und das passive Kühlkonzept erwies sich im beschriebenen Belastungsszenario als ausreichend. Wichtigste Fakten Die S5 ist als All-Flash-NAS ausgelegt und nimmt fünf M.2-2280-NVMe-SSDs auf. Das Gehäuse arbeitet ohne Lüfter; ein großflächiger passiver Kühler bildet einen wesentlichen Teil der Konstruktion. Die Anschlüsse umfassen 10-Gigabit- und 2,5-Gigabit-LAN sowie zwei USB4-Ports.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/5-Angled-Front-1-scaled.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>ID-COOLING FROZN A410 V2 Black &amp; Silver im Test – kompakte Tower-Kühler mit vier Heatpipes im Doppelpack</title>
-<link>https://www.igorslab.de/id-cooling-frozn-a410-v2-black-silver-im-test-kompakte-tower-kuehler-mit-vier-heatpipes-im-doppelpack/</link>
-<guid isPermaLink="false">13facbe135</guid>
-<pubDate>Wed, 02 Dec 2026 04:30:44 +0000</pubDate>
-<description><![CDATA[Der ID-COOLING FROZN A620 SLK ist ein Dual-Tower-Kühler, der sich durch ein gutes Preis-Leistungs-Verhältnis auszeichnet. Mit einer soliden Kühlleistung, einfacher Montage und einem funktionalen Design richtet sich der Kühler an Nutzer, die Wert auf Leistung ohne überflüssige RGB-Elemente legen. Im Test zeigt sich, dass der Kühler in der Lage ist, auch unter hoher Last stabil zu arbeiten, jedoch bei extremen Temperaturen an seine Grenzen stößt. Wichtigste Fakten Fakt Wert Kompatibilität Intel LGA1851 / 1700 / 1200 / 115x, AMD AM5 / AM4 Angegebene TDP 260 W Abmessungen 133 × 122 × 160 mm Gewicht ca.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/5-19.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

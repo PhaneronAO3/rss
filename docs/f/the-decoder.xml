@@ -4,7 +4,17 @@
 <title>The Decoder</title>
 <link>https://the-decoder.de/feed/</link>
 <description>The Decoder (gefiltert)</description>
-<lastBuildDate>Tue, 22 Dec 2026 20:26:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:28:53 +0000</lastBuildDate>
+<item>
+<title>Forscher entlarvt mit einem Trick die Schwäche von KI-generierten Forschungsthesen</title>
+<link>https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/</link>
+<guid isPermaLink="false">66b3eff656</guid>
+<pubDate>Wed, 23 Dec 2026 08:15:56 +0000</pubDate>
+<description><![CDATA[<p><img width="1344" height="756" src="https://the-decoder.de/wp-content/uploads/2026/12/claude_conjecture_proof.jpg" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Ein Stanford-Forscher hat Anthropics erste "Claude Conjecture" mit Lean 4 formal verifiziert, ganz ohne Experimente im Labor. Tuomo Kiiskinen nutzt das Wort "könnte" als logisches Schlupfloch: Unter seiner Definition epistemischer Möglichkeit lässt sich die Hypothese rein rechnerisch bestätigen. Sein satirischer Beweis stellt die Falsifizierbarkeit von Anthropics Millionen-Initiative infrage.</p>
+<p>Der Artikel <a href="https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/">Forscher entlarvt mit einem Trick die Schwäche von KI-generierten Forschungsthesen</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/claude_conjecture_proof.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>KI entwickelt KI: Bei Anthropic läuft die Hälfte der Forschungsarbeit auf hoher Automatisierungsstufe</title>
 <link>https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/</link>
