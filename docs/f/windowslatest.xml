@@ -4,7 +4,16 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Wed, 23 Dec 2026 11:28:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:58:44 +0000</lastBuildDate>
+<item>
+<title>“There’s a lot of bugs,” Microsoft says of WinUI, as Windows 11’s native apps can eat more RAM when you resize them, and it’s now fixing them</title>
+<link>https://www.windowslatest.com/2026/12/23/microsoft-confirms-winui-bugs-as-windows-11s-native-apps-can-eat-more-ram-when-you-resize-them-and-its-now-fixing-them/</link>
+<guid isPermaLink="false">77a58c3760</guid>
+<pubDate>Wed, 23 Dec 2026 12:27:10 +0000</pubDate>
+<description><![CDATA[<p>WinUI apps are native and supposed to use fewer resources, but as I’ve been reporting for a long time, they’re certainly not bug-free, and even Microsoft admitted it at Ignite 2026. For example, Microsoft’s own test found that when you resized a WinUI app’s window from 500 to 1,500 pixels and brought it back to [&#8230;]</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/23/microsoft-confirms-winui-bugs-as-windows-11s-native-apps-can-eat-more-ram-when-you-resize-them-and-its-now-fixing-them/">&#8220;There&#8217;s a lot of bugs,&#8221; Microsoft says of WinUI, as Windows 11&#8217;s native apps can eat more RAM when you resize them, and it&#8217;s now fixing them</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-memory-usage-by-WinUI.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>I looked inside Windows 11’s “5GB” Copilot app and found Edge’s Internet Explorer mode files and Skype parts, though it’s far smaller</title>
 <link>https://www.windowslatest.com/2026/12/23/i-looked-inside-windows-11s-5gb-copilot-app-and-found-edges-internet-explorer-mode-files-and-skype-parts-though-its-far-smaller/</link>

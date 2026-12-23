@@ -4,7 +4,15 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Wed, 23 Dec 2026 11:28:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:58:44 +0000</lastBuildDate>
+<item>
+<title>XPG Core Reactor III 1000W Review</title>
+<link>https://www.techpowerup.com/review/xpg-core-reactor-iii-1000w/</link>
+<guid isPermaLink="false">1114432346</guid>
+<pubDate>Wed, 23 Dec 2026 17:59:21 +0000</pubDate>
+<description><![CDATA[XPG's Core Reactor III 1000W brings ATX 3.1 power, a compact 150 mm chassis, and smartly implemented 12V-2x6 protection to high-end builds. It stays impressively quiet, keeps tight voltage regulation, and clears 80 PLUS Gold at 230 V, with a 10-year warranty adding real appeal.]]></description>
+<enclosure url="https://www.techpowerup.com/review/xpg-core-reactor-iii-1000w/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Schenker Element 16 (E26) Review - Built to Be Rebuilt</title>
 <link>https://www.techpowerup.com/review/schenker-element-16-e26/</link>
@@ -132,14 +140,6 @@
 <pubDate>Thu, 03 Dec 2026 17:25:14 +0000</pubDate>
 <description><![CDATA[Warhammer 40,000: Dawn of War IV brings the series back after nearly a decade, running the Unity 6 engine. Gameplay is better than ever, thanks to large unit stacks, base building and improved mechanics. In our performance review, we examine its graphical fidelity, VRAM usage, upscaling options, and how well it performs across a wide range of modern GPUs.]]></description>
 <enclosure url="https://www.techpowerup.com/review/warhammer-40-000-dawn-of-war-iv-performance-benchmark/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Thermaltake Stage 500 TG ARGB Review</title>
-<link>https://www.techpowerup.com/review/thermaltake-stage-500-tg-argb/</link>
-<guid isPermaLink="false">a2164a388c</guid>
-<pubDate>Wed, 02 Dec 2026 19:52:53 +0000</pubDate>
-<description><![CDATA[Thermaltake's Stage 500 TG ARGB adds a curved-glass panoramic panel and tweaked aesthetics to its predecessor, while bringing four preinstalled holographic RGB fans to the table for quiet cooling. It stands out for its clean design, though GPU cooling and cable management trail its strongest rivals.]]></description>
-<enclosure url="https://www.techpowerup.com/review/thermaltake-stage-500-tg-argb/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

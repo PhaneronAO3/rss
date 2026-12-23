@@ -4,7 +4,31 @@
 <title>Hardwareluxx</title>
 <link>https://www.hardwareluxx.de/hwl.feed</link>
 <description>Hardwareluxx (gefiltert)</description>
-<lastBuildDate>Wed, 23 Dec 2026 11:28:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:58:44 +0000</lastBuildDate>
+<item>
+<title>Vertikal und mit U-förmigem Glas: Ocypus bringt das Sigma C50 ab 69,90 US-Dollar</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/gehaeuse/71418-vertikal-und-mit-u-foermigem-glas-ocypus-bringt-das-sigma-c50-ab-69-90-us-dollar.html</link>
+<guid isPermaLink="false">d0ea49f097</guid>
+<pubDate>Wed, 23 Dec 2026 17:32:36 +0000</pubDate>
+<description><![CDATA[Ocypus hat laut zugesendeter Pressemitteilung mit dem Sigma C50 sein erstes vertikales Micro-ATX-Gehäuse auf den Markt gebracht.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/rapt_offset_w3/ocypus_sigma_c50_news_000_680px.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>2FA-Schutz ausgehebelt: Nextcloud-Schwachstelle ermöglicht unbefugte Datenzugriffe</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/netzwerk/71417-2fa-schutz-ausgehebelt-nextcloud-schwachstelle-ermoeglicht-unbefugte-datenzugriffe.html</link>
+<guid isPermaLink="false">00a58603dd</guid>
+<pubDate>Wed, 23 Dec 2026 17:22:55 +0000</pubDate>
+<description><![CDATA[Die Entwickler der quelloffenen Kollaborationsplattform Nextcloud haben eine Sicherheitslücke öffentlich gemacht, über die sich die Zwei-Faktor-Authentifizierung (2FA) von Nextcloud Server umgehen lässt.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2023/Mar/magic_resistor_ef/nextcloud_001_680px.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>UGREEN NASync DXP6800 Ultra im Test: 6-Bay-NAS mit Core 5, Dual-10-GbE und Thunderbolt 4</title>
+<link>https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html</link>
+<guid isPermaLink="false">67daf034ed</guid>
+<pubDate>Wed, 23 Dec 2026 14:01:27 +0000</pubDate>
+<description><![CDATA[Mit dem UGREEN NASync DXP6800 Ultra legt der chinesische Hersteller in seiner 6-Bay-Klasse noch einmal nach.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/rapid_segment_hg/ugreen_dxp6800_ultra_hardware_009_680px.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Starship: SpaceX fängt erstmals beide Raketenstufen einer Mission</title>
 <link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71415-starship-spacex-faengt-erstmals-beide-raketenstufen-einer-mission.html</link>

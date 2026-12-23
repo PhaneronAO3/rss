@@ -4,7 +4,15 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Wed, 23 Dec 2026 11:28:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:58:44 +0000</lastBuildDate>
+<item>
+<title>iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher</title>
+<link>https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html</link>
+<guid isPermaLink="false">b66dac9a49</guid>
+<pubDate>Wed, 23 Dec 2026 11:48:00 +0000</pubDate>
+<description><![CDATA[Apple pflegt den Vorgänger seines aktuellen iPhone-Betriebssystems offenbar nicht weiter. Nur iPadOS 26 erhält noch Sicherheitsaktualisierungen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/5/9/9/shutterstock_1739408351-a3e075244d073095.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>„Passwort“ Folge 73: NemesIIS, Dangerzone, Widerrufe und Wiedergeburten</title>
 <link>https://www.heise.de/news/Passwort-Folge-73-NemesIIS-Dangerzone-Widerrufe-und-Wiedergeburten-11484083.html</link>
