@@ -4,7 +4,7 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 11:28:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
 <item>
 <title>XPG Core Reactor III 1000W Review</title>
 <link>https://www.techpowerup.com/review/xpg-core-reactor-iii-1000w/</link>
@@ -132,14 +132,6 @@
 <pubDate>Fri, 04 Dec 2026 15:18:16 +0000</pubDate>
 <description><![CDATA[This article serves as a continuously updated summary of currently known leaks and official announcements regarding upcoming hardware releases in 2026 and beyond. We cover and keep track of developments for Intel Nova Lake, AMD Zen 6, NVIDIA's and AMD's upcoming GPUs, DDR6 and GDDR7 memory, chipsets, game consoles and more.]]></description>
 <enclosure url="https://www.techpowerup.com/review/future-hardware-releases/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Warhammer 40,000: Dawn of War IV Performance Benchmark Review</title>
-<link>https://www.techpowerup.com/review/warhammer-40-000-dawn-of-war-iv-performance-benchmark/</link>
-<guid isPermaLink="false">ab7c201759</guid>
-<pubDate>Thu, 03 Dec 2026 17:25:14 +0000</pubDate>
-<description><![CDATA[Warhammer 40,000: Dawn of War IV brings the series back after nearly a decade, running the Unity 6 engine. Gameplay is better than ever, thanks to large unit stacks, base building and improved mechanics. In our performance review, we examine its graphical fidelity, VRAM usage, upscaling options, and how well it performs across a wide range of modern GPUs.]]></description>
-<enclosure url="https://www.techpowerup.com/review/warhammer-40-000-dawn-of-war-iv-performance-benchmark/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

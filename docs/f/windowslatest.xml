@@ -4,7 +4,16 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 11:28:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
+<item>
+<title>Windows 11 to get a free SSD speed boost with a Native NVMe driver that made reads 34% faster in Microsoft’s Windows Server tests</title>
+<link>https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/</link>
+<guid isPermaLink="false">9dd8c54495</guid>
+<pubDate>Thu, 24 Dec 2026 13:19:26 +0000</pubDate>
+<description><![CDATA[<p>Microsoft is bringing over Windows Server 2025’s Native NVMe support to Windows 11, but we don’t have a release date yet. Based on my understanding, I expect it to begin rolling out gradually at some point in early 2027. “We’re not just bringing it to server. We are also planning on bringing it to client [&#8230;]</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/">Windows 11 to get a free SSD speed boost with a Native NVMe driver that made reads 34% faster in Microsoft&#8217;s Windows Server tests</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-SSD-performance-boost.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Microsoft used Claude to rebuild a built-in Windows 11 app as a web app, not native WinUI, and part of its code is called “VibePhotos”</title>
 <link>https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/</link>

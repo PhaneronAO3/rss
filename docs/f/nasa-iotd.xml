@@ -4,7 +4,7 @@
 <title>NASA Image of the Day</title>
 <link>https://www.nasa.gov/feeds/iotd-feed/</link>
 <description>NASA Image of the Day (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 11:28:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
 <item>
 <title>Christmas in Low Earth Orbit</title>
 <link>https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/</link>
@@ -116,14 +116,6 @@
 <pubDate>Fri, 04 Dec 2026 17:21:00 +0000</pubDate>
 <description><![CDATA[The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.]]></description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Astronaut Installs IROSA</title>
-<link>https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/</link>
-<guid isPermaLink="false">849ba5e57b</guid>
-<pubDate>Thu, 03 Dec 2026 15:41:00 +0000</pubDate>
-<description><![CDATA[In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

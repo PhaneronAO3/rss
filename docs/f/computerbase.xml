@@ -4,7 +4,47 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 11:28:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
+<item>
+<title>Intel-Macs: OpenAI beendet Mitte Januar Support für ChatGPT und Codex</title>
+<link>https://www.computerbase.de/news/apps/intel-macs-openai-beendet-mitte-januar-support-fuer-chatgpt-und-codex.100978/</link>
+<guid isPermaLink="false">37cf5532c1</guid>
+<pubDate>Thu, 24 Dec 2026 16:11:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/8/1-538b253ee8fa9dca/article-640x360.32bf413f.jpg"><p>OpenAI stellt am 15. Januar 2027 den offiziellen Support für die ChatGPT-Desktop-App und die Codex-Werkzeuge auf Intel-Macs ein. Bestehende Installationen will das Unternehmen nicht deaktivieren. Ob künftig noch Updates für die Intel-Versionen erscheinen, lässt OpenAI offen. ChatGPT bleibt im Browser nutzbar.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/8/1-538b253ee8fa9dca/article-640x360.32bf413f.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Path of Exile 2: Großes Update stärkt Arm­brüste, Fallen und Nah­kämpfer</title>
+<link>https://www.computerbase.de/news/gaming/path-of-exile-2-grosses-update-staerkt-armbrueste-fallen-und-nahkaempfer.100977/</link>
+<guid isPermaLink="false">ad3d9508ca</guid>
+<pubDate>Thu, 24 Dec 2026 13:49:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/8/0-2d1ed36158fb9a8e/article-640x360.3461e9c0.jpg"><p>Mit Patch 1.0.1 für Path of Exile 2 sinken die Manakosten einzelner Armbrustfertigkeiten um bis zu 62 Prozent. Wer mehrere Fallen auf einmal wirft, verbraucht dafür künftig nur eine Abklingzeit. In Conquerors of Wraeclast erhält Sevira 50 Prozent mehr Leben und lässt Beute wie andere Spitzenbosse fallen.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/8/0-2d1ed36158fb9a8e/article-640x360.3461e9c0.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>NTLite 2026.12.13757: Claude und ChatGPT helfen künftig bei der Windows-Anpassung</title>
+<link>https://www.computerbase.de/news/apps/windows-installationsassistent-ntlite-erhaelt-ki-steuerung-und-reparatur-von-windows-updates.100975/</link>
+<guid isPermaLink="false">ba80531772</guid>
+<pubDate>Thu, 24 Dec 2026 12:17:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/7/8-f2cf8e59460b3329/article-640x360.8a84e141.jpg"><p>NTLite 2026.12.13757 lässt sich über einen MCP-Server von KI-Assistenten wie Claude und ChatGPT steuern. Scheitert ein Windows-Update vor dem Neustart, stellt das Programm fehlende Systemdateien wieder her und versucht die Installation erneut. Auch beim Einbinden von Updates in die boot.wim greift die Reparatur.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/7/8-f2cf8e59460b3329/article-640x360.8a84e141.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Windows-Alternative: SteamOS rückt für GeForce-Spieler in Reichweite</title>
+<link>https://www.computerbase.de/news/betriebssysteme/steamos-3-10-spiele-laufen-auf-geforce-rtx-ohne-zusatztreiber.100971/</link>
+<guid isPermaLink="false">70c1bdd8a2</guid>
+<pubDate>Thu, 24 Dec 2026 11:56:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/7/4-07e42469dbfec978/article-640x360.1c9d873e.jpg"><p>SteamOS 3.10 hat am Montag mit Version 3.10.3 den Beta-Kanal erreicht. Wie weit Valve mit der GeForce-Unterstützung inzwischen gekommen ist, zeigt der Erfahrungsbericht eines Spielers, der bereits mit einer Preview Spiele auf seiner GeForce RTX 4060 zum Laufen gebracht hat.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/7/4-07e42469dbfec978/article-640x360.1c9d873e.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Duke Nukem 3D: Pathtracing-Mod 0.7.0 für RTX Remix veröffentlicht</title>
+<link>https://www.computerbase.de/news/gaming/duke-nukem-3d-pathtracing-mod-0-7-0-fuer-rtx-remix-veroeffentlicht.100974/</link>
+<guid isPermaLink="false">53e3643485</guid>
+<pubDate>Thu, 24 Dec 2026 11:39:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/7/7-1d549c2425f2bf3d/article-640x360.6c20919e.jpg"><p>Für Duke-RT 0.7.0 hat der Modder „postmemetic“ alle Level der vierten Episode von Duke Nukem 3D neu ausgeleuchtet. Auch in der fünften Episode hat er das Sonnenlicht und die per Schalter aktivierbaren Lichtquellen überarbeitet. Beim Speichern soll die Pathtracing-Mod das Spielgeschehen kürzer unterbrechen.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/7/7-1d549c2425f2bf3d/article-640x360.6c20919e.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Von Mensch zu Mensch: Wir wünschen euch frohe Weihnachten 2026!</title>
 <link>https://www.computerbase.de/news/in-eigener-sache/von-mensch-zu-mensch-wir-wuenschen-euch-frohe-weihnachten-2026.100861/</link>
