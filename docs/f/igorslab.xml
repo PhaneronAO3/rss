@@ -4,7 +4,7 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Wed, 23 Dec 2026 19:58:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 11:28:19 +0000</lastBuildDate>
 <item>
 <title>ENDORFY Thock V2 75% Wireless Onyx White im Test – Kompakte Gaming-Tastatur mit Gateron-Switches und dreifacher Schalldämmung</title>
 <link>https://www.igorslab.de/endorfy-thock-v2-75-wireless-onyx-white-im-test-kompakte-gaming-tastatur-mit-gateron-switches-und-dreifacher-schalldaemmung-in-progress/</link>
@@ -156,14 +156,6 @@
 <pubDate>Fri, 04 Dec 2026 04:30:47 +0000</pubDate>
 <description><![CDATA[Der GMK TriggerKey verändert den Betätigungsweg mechanischer Tasten über eine einstellbare Hebelmechanik. Im Spieleinsatz empfand der Autor die Bewegung als angenehm und direkt; einen objektiven Geschwindigkeitsvorteil ermittelte er jedoch nicht. Das Konzept eignet sich als gezielte Anpassung einzelner Tasten, setzt aber kompatible Switches und eine sorgfältige Justierung voraus. Wichtigste Fakten Der TriggerKey ersetzt eine herkömmliche Tastenkappe und überträgt die Fingerbewegung über einen beweglich gelagerten Hebel auf den Switch. Switch, elektrische Kontakte, Feder, Tastaturplatine und Firmware bleiben unverändert. Die Anpassung des Auslöseverhaltens erfolgt mechanisch durch Vorspannung.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/IMG_1212-scaled.jpeg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Minisforum S5 NAS im Test – All-Flash und Miniscloud OS werfen Fragen auf</title>
-<link>https://www.igorslab.de/minisforum-s5-nas-im-test/</link>
-<guid isPermaLink="false">1df8d3d6aa</guid>
-<pubDate>Thu, 03 Dec 2026 04:30:29 +0000</pubDate>
-<description><![CDATA[Die Minisforum S5 NAS verbindet fünf M.2-Steckplätze mit einem lüfterlosen Gehäuse und einem 10-Gigabit-Netzwerkanschluss. Die Hardware hinterließ im Test einen guten Eindruck; die Einrichtung und Miniscloud OS dagegen mehrere deutliche Schwächen. Der 10-Gigabit-Anschluss erreichte im iPerf-Lauf einen hohen Durchsatz, und das passive Kühlkonzept erwies sich im beschriebenen Belastungsszenario als ausreichend. Wichtigste Fakten Die S5 ist als All-Flash-NAS ausgelegt und nimmt fünf M.2-2280-NVMe-SSDs auf. Das Gehäuse arbeitet ohne Lüfter; ein großflächiger passiver Kühler bildet einen wesentlichen Teil der Konstruktion. Die Anschlüsse umfassen 10-Gigabit- und 2,5-Gigabit-LAN sowie zwei USB4-Ports.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/5-Angled-Front-1-scaled.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
