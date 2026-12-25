@@ -4,7 +4,31 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<item>
+<title>Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile</title>
+<link>https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">48f7ff704f</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[.NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/9/8/7/dotnet-sign-6f751b3d1088dffe.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift</title>
+<link>https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">886df34e1a</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/1/4/0/Artwork_02-77936f2af905222d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis</title>
+<link>https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.rdf.beitrag_plus.beitrag_plus</link>
+<guid isPermaLink="false">d26096c5f5</guid>
+<pubDate>Fri, 25 Dec 2026 05:02:00 +0000</pubDate>
+<description><![CDATA[Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/7/5/2/9/Mein_Onkel_Aufmacher2-553160350200a154.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!</title>
 <link>https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
@@ -1180,30 +1204,6 @@
 <pubDate>Fri, 18 Dec 2026 12:46:00 +0000</pubDate>
 <description><![CDATA[Ein ungeplantes Zwischenrelease des anonymisierenden Linux Tails schließt Sicherheitslücken und bessert Fehler aus.]]></description>
 <enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/2/1/2026-12-18-Tails-7.19.1-Desktop-auf-Notebook-Aufmacher-0a99d54074de73f3.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab</title>
-<link>https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">0bea7f1296</guid>
-<pubDate>Fri, 18 Dec 2026 12:42:00 +0000</pubDate>
-<description><![CDATA[Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/2/8/shutterstock_1308890458-d53c08e1d0350b3f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Anthropics neue Forschungsinitiative: Claude vermutet, Wissenschaftler testen</title>
-<link>https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">cc6bf19882</guid>
-<pubDate>Fri, 18 Dec 2026 11:59:00 +0000</pubDate>
-<description><![CDATA[Anthropic veröffentlicht einen großen Katalog KI-generierter Hypothesen aus der Biologie und fördert deren Überprüfung mit bis zu 100 Millionen US-Dollar.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/8/6/shutterstock_1922200124-716efc6436c64292.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>SpaceX will 1000 Starlink-Satelliten verglühen lassen: Warum das nötig ist</title>
-<link>https://www.heise.de/news/SpaceX-will-1000-Starlink-Satelliten-vergluehen-lassen-Warum-das-noetig-ist-11565946.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">15e26598e5</guid>
-<pubDate>Fri, 18 Dec 2026 11:37:00 +0000</pubDate>
-<description><![CDATA[SpaceX holt rund 1000 Starlink-Satelliten kontrolliert aus dem Orbit. Sie sollen in der Erdatmosphäre verglühen – weil sie nicht mehr stets Bodenkontakt haben.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/5/4/shutterstock_2786248627-9f5f9590b4d0530a.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

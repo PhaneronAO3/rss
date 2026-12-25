@@ -4,7 +4,15 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<item>
+<title>MSI STRIKE 700 Wireless 8K HE im Test – Magnetische Switches, 8.000 Hz und eine außergewöhnlich starke RGB-Beleuchtung</title>
+<link>https://www.igorslab.de/msi-strike-700-wireless-8k-he-im-test-magnetische-switches-8-000-hz-und-eine-aussergewoehnlich-starke-rgb-beleuchtung-in-progress/</link>
+<guid isPermaLink="false">b80090c3d9</guid>
+<pubDate>Fri, 25 Dec 2026 04:30:50 +0000</pubDate>
+<description><![CDATA[Die MSI STRIKE 700 Wireless 8K HE verbindet magnetische Hall-Effect-Switches und umfangreiche Konfigurationsmöglichkeiten mit einer auffälligen RGB-Beleuchtung. Im Test überzeugte sie bei der Tastenerkennung; die gemessenen Latenzen zeigen jedoch keinen eindeutigen Vorteil der 8.000-Hz-Einstellung. Der niedrigste Mittelwert trat bei 1.000 Hz über USB auf, ist wegen einer LDAT-Warnung aber nur eingeschränkt belastbar. Wichtigste Fakten Das kompakte Layout umfasst laut Artikel 68 Tasten. Magnetische Switches ermöglichen anpassbare Auslösepunkte und Funktionen wie Rapid Trigger. Die Tastatur unterstützt USB-C, 2,4-GHz-Funk und Bluetooth.]]></description>
+<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/Screenshot-2026-12-18-092011.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>ENDORFY Thock V2 75% Wireless Onyx White im Test – Kompakte Gaming-Tastatur mit Gateron-Switches und dreifacher Schalldämmung</title>
 <link>https://www.igorslab.de/endorfy-thock-v2-75-wireless-onyx-white-im-test-kompakte-gaming-tastatur-mit-gateron-switches-und-dreifacher-schalldaemmung-in-progress/</link>
@@ -148,14 +156,6 @@
 <pubDate>Sun, 06 Dec 2026 04:30:06 +0000</pubDate>
 <description><![CDATA[Die Kalenderwoche 49, vom 30. November bis 6. Dezember 2026, zeigt eine beunruhigende Entwicklung bei der Sicherheit digitaler Infrastrukturen, denn während in Australien beim Handelskonzern Woolworths eine Datenbank mit rund 14 Millionen Kundeneinträgen kompromittiert wurde und beim Gesundheitsdienstleister Monash IVF hochsensible medizinische Informationen in fremde Hände gelangten, mussten sich europäische Unternehmen mit Angriffen auf Hosting-Plattformen und kritische Logistiksysteme auseinandersetzen.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/01/Leakwatch-Teaser.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>GMK TriggerKey im Test – Mechanische Tastenkappen mit einstellbarem Auslösepunkt und ungewöhnlicher Hebeltechnik</title>
-<link>https://www.igorslab.de/gmk-triggerkey-im-test-mechanische-tastenkappen-mit-einstellbarem-ausloesepunkt-und-ungewoehnlicher-hebeltechnik-in-progress/</link>
-<guid isPermaLink="false">63f2ba2fe4</guid>
-<pubDate>Fri, 04 Dec 2026 04:30:47 +0000</pubDate>
-<description><![CDATA[Der GMK TriggerKey verändert den Betätigungsweg mechanischer Tasten über eine einstellbare Hebelmechanik. Im Spieleinsatz empfand der Autor die Bewegung als angenehm und direkt; einen objektiven Geschwindigkeitsvorteil ermittelte er jedoch nicht. Das Konzept eignet sich als gezielte Anpassung einzelner Tasten, setzt aber kompatible Switches und eine sorgfältige Justierung voraus. Wichtigste Fakten Der TriggerKey ersetzt eine herkömmliche Tastenkappe und überträgt die Fingerbewegung über einen beweglich gelagerten Hebel auf den Switch. Switch, elektrische Kontakte, Feder, Tastaturplatine und Firmware bleiben unverändert. Die Anpassung des Auslöseverhaltens erfolgt mechanisch durch Vorspannung.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/IMG_1212-scaled.jpeg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

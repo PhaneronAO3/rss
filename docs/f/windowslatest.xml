@@ -4,7 +4,25 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<item>
+<title>“100% not official”: Microsoft engineer says C# isn’t being replaced with Rust, despite a chart on its own site that suggests it</title>
+<link>https://www.windowslatest.com/2026/12/25/100-not-official-microsoft-engineer-says-c-isnt-being-replaced-with-rust-despite-a-chart-on-its-own-site-that-suggests-it/</link>
+<guid isPermaLink="false">6be8e082db</guid>
+<pubDate>Fri, 25 Dec 2026 07:23:16 +0000</pubDate>
+<description><![CDATA[<p>The chart is from Microsoft’s Rust for C# Programmers book, which still suggests .NET Native, a technology Microsoft now tells developers to replace with Native AOT. Microsoft engineers say Rust is meant to replace C and C++ in systems code, while C# 16 borrows from Rust’s safety model.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/25/100-not-official-microsoft-engineer-says-c-isnt-being-replaced-with-rust-despite-a-chart-on-its-own-site-that-suggests-it/">&#8220;100% not official&#8221;: Microsoft engineer says C# isn&#8217;t being replaced with Rust, despite a chart on its own site that suggests it</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-says-C-isnt-going-anywhere-even-as-Rust-becomes-a-Tier-1-language.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>“We’re not done”: Microsoft says Windows 11 got 20% faster in 2026, and 2027 could bring a free SSD speed boost and more RAM savings</title>
+<link>https://www.windowslatest.com/2026/12/25/were-not-done-microsoft-says-windows-11-got-20-faster-in-2026-and-2027-could-bring-a-free-ssd-speed-boost-and-more-ram-savings/</link>
+<guid isPermaLink="false">0966585507</guid>
+<pubDate>Thu, 24 Dec 2026 21:59:18 +0000</pubDate>
+<description><![CDATA[<p>Microsoft’s Windows boss has said the company is “not done” making major changes to Windows 11, and 2027 could be even bigger.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/25/were-not-done-microsoft-says-windows-11-got-20-faster-in-2026-and-2027-could-bring-a-free-ssd-speed-boost-and-more-ram-savings/">&#8220;We&#8217;re not done&#8221;: Microsoft says Windows 11 got 20% faster in 2026, and 2027 could bring a free SSD speed boost and more RAM savings</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-2027-upgrade.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Windows 11 to get a free SSD speed boost with a Native NVMe driver that made reads 34% faster in Microsoft’s Windows Server tests</title>
 <link>https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/</link>

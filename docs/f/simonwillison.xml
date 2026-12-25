@@ -4,7 +4,24 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<item>
+<title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
+<link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
+<guid isPermaLink="false">c82b83cbe2</guid>
+<pubDate>Thu, 24 Dec 2026 22:58:15 +0000</pubDate>
+<description><![CDATA[<p><strong><a href="https://datasette.io/videos/day-24-dbshare-town">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>
+<a href="https://dbshare.town/">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href="https://atproto.com/">AT Protocol</a> that backs Bluesky.</p>
+<p>In today's <a href="https://simonwillison.net/series/advent-2026/">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.</p>
+<p><lite-youtube videoid="Vv4sgzu250g" js-api="js-api"
+  title="Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)"
+  playlabel="Play: Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)"
+> </lite-youtube>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/sqlite">sqlite</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a>, <a href="https://simonwillison.net/tags/alex-garcia">alex-garcia</a>, <a href="https://simonwillison.net/tags/bluesky">bluesky</a></p>]]></description>
+<enclosure url="https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Datasette Edit (Datasette Advent Day 23)</title>
 <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>

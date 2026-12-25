@@ -4,7 +4,23 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<item>
+<title>Späte Erkenntnis: Entwickler entlockt AMDs FX-CPUs punktuell die zwölf­fache Leistung</title>
+<link>https://www.computerbase.de/news/prozessoren/12-jahre-spaeter-entwickler-findet-leistungsreserven-in-amds-alten-fx-cpus.100979/</link>
+<guid isPermaLink="false">b904143b3c</guid>
+<pubDate>Fri, 25 Dec 2026 09:27:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/8/2-1a96f2c85c32595c/article-640x360.1d7cb72f.jpg"><p>Als ComputerBase im September 2014 den FX-8370E testete, war dessen Piledriver-Architektur bereits knapp zwei Jahre alt. Zwölf Jahre später hat ein Entwickler mithilfe eines KI-Assistenten aufgedeckt, wo der GCC-Compiler bei AMDs alten Prozessoren noch immer Leistung verschenkt.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/8/2-1a96f2c85c32595c/article-640x360.1d7cb72f.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Community-Umfrage 2026: Welche Hardware nutzt du? Macht AI dir Angst? Mach mit!</title>
+<link>https://www.computerbase.de/artikel/in-eigener-sache/hardware-software-umfrage-2026.100816/</link>
+<guid isPermaLink="false">fdfdd2704c</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/8/6-c95acffbfd1d1209/article-640x360.866168b6.jpg"><p>Welche Hardware hast Du Ende 2026 im Einsatz? Wie schnell ist dein Festnetzanschluss? Und wie stehst du aktuell zu AI? In der Jubiläumsausgabe unserer großen Community-Jahresumfrage finden wir es heraus! Unter allen Teilnehmern verlosen wir fünf ComputerBase-Tassen!</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/4/8/6-c95acffbfd1d1209/article-640x360.866168b6.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Intel-Macs: OpenAI beendet Mitte Januar Support für ChatGPT und Codex</title>
 <link>https://www.computerbase.de/news/apps/intel-macs-openai-beendet-mitte-januar-support-fuer-chatgpt-und-codex.100978/</link>

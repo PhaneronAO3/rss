@@ -4,7 +4,18 @@
 <title>Deskmodder.de</title>
 <link>https://www.deskmodder.de/blog/feed/</link>
 <description>Deskmodder.de (gefiltert)</description>
-<lastBuildDate>Thu, 24 Dec 2026 19:59:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<item>
+<title>Arke Dateimanager als Windows Explorer Ersatz mit vielen Funktionen</title>
+<link>https://www.deskmodder.de/blog/2026/12/25/arke-dateimanager-als-windows-explorer-ersatz-mit-vielen-funktionen/</link>
+<guid isPermaLink="false">399eb801b4</guid>
+<pubDate>Fri, 25 Dec 2026 08:28:19 +0000</pubDate>
+<description><![CDATA[<div style="float: center;"><img width="500" height="322" src="https://www.deskmodder.de/blog/wp-content/uploads/2026/12/arke-dateimanager-als-windows-explorer-ersatz-001-500x322.jpg" class="attachment-medium size-medium wp-post-image" alt="" style="margin-bottom:10px;" decoding="async" fetchpriority="high" srcset="https://www.deskmodder.de/blog/wp-content/uploads/2026/12/arke-dateimanager-als-windows-explorer-ersatz-001-500x322.jpg 500w, https://www.deskmodder.de/blog/wp-content/uploads/2026/12/arke-dateimanager-als-windows-explorer-ersatz-001-810x522.jpg 810w, https://www.deskmodder.de/blog/wp-content/uploads/2026/12/arke-dateimanager-als-windows-explorer-ersatz-001-306x197.jpg 306w, https://www.deskmodder.de/blog/wp-content/uploads/2026/12/arke-dateimanager-als-windows-explorer-ersatz-001.jpg 1329w" sizes="(max-width: 500px) 100vw, 500px" /></div>
+<p>Ich habe mir die letzten Tage einmal den Dateimanager Arke angeschaut. Ein Rust-basierter alternativer Windows-Explorer. Dieser kann separat, nur über Win+E, oder komplett als Windows Explorer-Ersatz eingesetzt werden. Er bietet auch eine Zwei-Fenster-Ansicht und durch sein GPUI-Rendering sehr schnell. Da&#8230; </p>
+<p>Der Beitrag <a href="https://www.deskmodder.de/blog/2026/12/25/arke-dateimanager-als-windows-explorer-ersatz-mit-vielen-funktionen/">Arke Dateimanager als Windows Explorer Ersatz mit vielen Funktionen</a> erschien zuerst auf <a href="https://www.deskmodder.de/blog">Deskmodder.de</a>. Tipp: Nutze <a href="https://www.google.com/preferences/source?q=deskmodder.de" target="_blank">Deskmodder als bevorzugte Quelle</a> in der Google-Suche.</p>
+<p><a href="https://www.amazon.de/gp/angebote?tag=deskmodderde-21" target="_blank" rel="noopener"><b>Amazon Blitzangebote:</b> Immer die aktuellen Angebote im Überblick. Bei einem Kauf über diesen Link unterstützt ihr uns ohne weitere Kosten.</a></p>]]></description>
+<enclosure url="https://www.deskmodder.de/blog/wp-content/uploads/2026/12/arke-dateimanager-als-windows-explorer-ersatz-001-500x322.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Meta: Niederländisches Gericht untersagt Verkauf von Smart Glasses</title>
 <link>https://www.deskmodder.de/blog/2026/12/24/meta-niederlaendisches-gericht-untersagt-verkauf-von-smart-glasses/</link>
