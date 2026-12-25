@@ -4,7 +4,31 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:50:20 +0000</lastBuildDate>
+<item>
+<title>Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes</title>
+<link>https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">74b352d03d</guid>
+<pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
+<description><![CDATA[Ein leichtes E-Bike fährt sich fast wie ein normales Fahrrad und lässt sich auch mal die Treppe hochtragen. Wir zeigen die zehn besten aus unseren Tests.]]></description>
+<enclosure url="https://ocdn.eu/pulscms-transforms/1/s0hk9kpTURBXy9jMzM2YWRlZWQ3MTU1ZTgwN2NjOTgwMTUwY2RjMTAwYS5qcGeSlQMAAM0PAM0IcJUCzQSwzQJ2w8PeAAGhMAI" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test</title>
+<link>https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">8d57c3df08</guid>
+<pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+<description><![CDATA[Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?]]></description>
+<enclosure url="https://ocdn.eu/pulscms-transforms/1/U2Gk9kpTURBXy80NzkzZDgyNTY0OWIwOTM2NjhjNjc5ZDg5NjZhMjY2Zi5qcGeSlQMAzQGBzQ_AzQXJlQLNBLDNAnbDw94AAaEwAg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen</title>
+<link>https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">041cb951b2</guid>
+<pubDate>Fri, 25 Dec 2026 13:38:00 +0000</pubDate>
+<description><![CDATA[Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/1/4/4/shutterstock_606174707-2bb492e9b80cac9d.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile</title>
 <link>https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
@@ -1180,30 +1204,6 @@
 <pubDate>Fri, 18 Dec 2026 13:34:00 +0000</pubDate>
 <description><![CDATA[Auf Bluesky lassen sich Beiträge jetzt nachträglich bearbeiten: Für fünf Minuten kann man so etwa Fehler korrigieren. Die Community hat das lange gefordert.]]></description>
 <enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/0/5/shutterstock_2511526941-65cb25c1394834b7.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>systemd lernt Rust und sichert Festplatten doppelt ab</title>
-<link>https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">978a296dc7</guid>
-<pubDate>Fri, 18 Dec 2026 13:17:00 +0000</pubDate>
-<description><![CDATA[Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/9/7/linux_tools-29cf3643a6cc807c.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
-</item>
-<item>
-<title>iPhone 18, 18e und Air 2: Neue Dummy-Fotos zeigen mögliches Design</title>
-<link>https://www.heise.de/news/iPhone-18-18e-und-Air-2-Neue-Dummy-Fotos-zeigen-moegliches-Design-11566119.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">28bb532822</guid>
-<pubDate>Fri, 18 Dec 2026 13:08:00 +0000</pubDate>
-<description><![CDATA[Ein Leaker hat im sozialen Netzwerk X Fotos von Dummies veröffentlicht, die Aufschluss über Bauform und Kameras geben.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/4/1/iPhones-2025_tre__3-b36de57f7c29abe4.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Anonymisierendes Linux Tails 7.19.1 schließt Sicherheitslücken</title>
-<link>https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">b8fe989cd7</guid>
-<pubDate>Fri, 18 Dec 2026 12:46:00 +0000</pubDate>
-<description><![CDATA[Ein ungeplantes Zwischenrelease des anonymisierenden Linux Tails schließt Sicherheitslücken und bessert Fehler aus.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/2/1/2026-12-18-Tails-7.19.1-Desktop-auf-Notebook-Aufmacher-0a99d54074de73f3.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

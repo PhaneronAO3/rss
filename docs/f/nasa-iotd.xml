@@ -4,7 +4,7 @@
 <title>NASA Image of the Day</title>
 <link>https://www.nasa.gov/feeds/iotd-feed/</link>
 <description>NASA Image of the Day (gefiltert)</description>
-<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:50:20 +0000</lastBuildDate>
 <item>
 <title>Christmas in Low Earth Orbit</title>
 <link>https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/</link>
@@ -108,14 +108,6 @@
 <pubDate>Mon, 07 Dec 2026 23:13:00 +0000</pubDate>
 <description><![CDATA[NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.]]></description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Artemis III Crew Inspects Orion</title>
-<link>https://www.nasa.gov/image-detail/afs-8-101-1331/</link>
-<guid isPermaLink="false">89f086e6ed</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:00 +0000</pubDate>
-<description><![CDATA[The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

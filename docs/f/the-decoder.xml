@@ -4,7 +4,37 @@
 <title>The Decoder</title>
 <link>https://the-decoder.de/feed/</link>
 <description>The Decoder (gefiltert)</description>
-<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:50:20 +0000</lastBuildDate>
+<item>
+<title>FlashCUA ist eine schnelle Open-Source-Alternative zu OpenAIs Skydive</title>
+<link>https://the-decoder.de/flashcua-ist-eine-schnelle-open-source-alternative-zu-openais-skydive/</link>
+<guid isPermaLink="false">efe05ec828</guid>
+<pubDate>Fri, 25 Dec 2026 19:06:47 +0000</pubDate>
+<description><![CDATA[<p><img width="1376" height="768" src="https://the-decoder.de/wp-content/uploads/2026/12/doom_comparison_image_skydive.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" fetchpriority="high" /></p>
+<p>        Forscher der Carnegie Mellon University haben mit FlashCUA einen Open-Source-Baukasten vorgestellt, der offene KI-Modelle ohne spezielles Training zu Echtzeit-Computer-Agenten macht. Qwen4-35B-A3B reagiert damit auf einer einzelnen B300-GPU in rund 100 Millisekunden pro Schritt, etwa doppelt so schnell wie OpenAIs Skydive. Allerdings warnen die Autoren selbst vor dem Praxiseinsatz: Die Modelle stolpern über Wartezeiten und erzeugen unnötig lange Gedankenketten.</p>
+<p>Der Artikel <a href="https://the-decoder.de/flashcua-ist-eine-schnelle-open-source-alternative-zu-openais-skydive/">FlashCUA ist eine schnelle Open-Source-Alternative zu OpenAIs Skydive</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/doom_comparison_image_skydive.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt</title>
+<link>https://the-decoder.de/nvidia-veroeffentlicht-open-source-ki-tool-das-realistische-3d-videos-direkt-aus-programmcode-erzeugt/</link>
+<guid isPermaLink="false">e046774534</guid>
+<pubDate>Fri, 25 Dec 2026 18:27:28 +0000</pubDate>
+<description><![CDATA[<p><img width="1536" height="864" src="https://the-decoder.de/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        Das Nvidia-Nanolize-Team hat den Code-zu-Video-Agenten "nano-code2video" als Open Source veröffentlicht. Der Agent erzeugt bearbeitbare 3D-Szenen in Blender: eine Rallye-Demo mit Reifenphysik kostete 515 Agenten, 33 Stunden und rund 4.500 US-Dollar. Ein neuer "nano-skill" soll die KI-Kosten senken.</p>
+<p>Der Artikel <a href="https://the-decoder.de/nvidia-veroeffentlicht-open-source-ki-tool-das-realistische-3d-videos-direkt-aus-programmcode-erzeugt/">Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen</title>
+<link>https://the-decoder.de/chatgpt-als-suchmaschine-openai-erklaert-wie-eure-persoenlichen-inhalte-euer-suchergebnis-bestimmen/</link>
+<guid isPermaLink="false">51f7c1cd38</guid>
+<pubDate>Fri, 25 Dec 2026 14:05:20 +0000</pubDate>
+<description><![CDATA[<p><img width="2560" height="1440" src="https://the-decoder.de/wp-content/uploads/2026/11/openai_chatgpt_pattern.png" class="attachment-full size-full wp-post-image" alt="" style="height: auto; margin-bottom: 10px;" decoding="async" /></p>
+<p>        OpenAI legt offen, wie die ChatGPT-Suche Ergebnisse rankt und personalisiert – von Relevanz über Standort bis zur Memory-Funktion. Selbst bei deaktivierter Erinnerung bleiben Suchergebnisse personalisiert. Wer neutrale Antworten will, muss temporäre Chats benutzen.</p>
+<p>Der Artikel <a href="https://the-decoder.de/chatgpt-als-suchmaschine-openai-erklaert-wie-eure-persoenlichen-inhalte-euer-suchergebnis-bestimmen/">ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen</a> erschien zuerst auf <a href="https://the-decoder.de">The Decoder</a>.</p>]]></description>
+<enclosure url="https://the-decoder.de/wp-content/uploads/2026/11/openai_chatgpt_pattern.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist</title>
 <link>https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/</link>

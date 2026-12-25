@@ -4,7 +4,15 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Fri, 25 Dec 2026 11:30:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:50:20 +0000</lastBuildDate>
+<item>
+<title>Valkyrie M1 Pro Review</title>
+<link>https://www.techpowerup.com/review/valkyrie-m1-pro/</link>
+<guid isPermaLink="false">f0fb9e2089</guid>
+<pubDate>Fri, 25 Dec 2026 16:38:03 +0000</pubDate>
+<description><![CDATA[The 60 g, ambidextrous M1 Pro from Valkyrie comes with PixArt's PAW3950 sensor, Huano main button switches, and 8000 Hz wired and wireless polling. Both 2.4 GHz and Bluetooth are supported, up to 120 hours of battery life are cited, and a charging dock is included.]]></description>
+<enclosure url="https://www.techpowerup.com/review/valkyrie-m1-pro/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>XPG Core Reactor III 1000W Review</title>
 <link>https://www.techpowerup.com/review/xpg-core-reactor-iii-1000w/</link>
@@ -116,22 +124,6 @@
 <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
 <description><![CDATA[The ThinkPad X1 Carbon Gen 14 Aura Edition does what an X1 is supposed to do. It's lighter than ever; it's built like a tank; it has one of the best keyboards and touchpads in the business, and its battery life is simply outstanding. The Core Ultra 7 356H offers plenty of CPU performance while keeping the fans quiet.]]></description>
 <enclosure url="https://www.techpowerup.com/review/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-21v7/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Gigabyte B850 Aorus Elite X3D Review</title>
-<link>https://www.techpowerup.com/review/gigabyte-b850-aorus-elite-x3d/</link>
-<guid isPermaLink="false">5062e7ea4d</guid>
-<pubDate>Fri, 04 Dec 2026 19:00:00 +0000</pubDate>
-<description><![CDATA[AMD's B850 chipset isn't just for weak bargain motherboards. The Gigabyte B850 Aorus Elite X3D comfortably handles the latest high-end hardware while costing well under $300. Focused removals like USB4 support help it give many X870 and X870E motherboards a run for their money.]]></description>
-<enclosure url="https://www.techpowerup.com/review/gigabyte-b850-aorus-elite-x3d/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Upcoming Hardware Launches 2027 (Updated Dec 2026)</title>
-<link>https://www.techpowerup.com/review/future-hardware-releases/</link>
-<guid isPermaLink="false">b46a64933a</guid>
-<pubDate>Fri, 04 Dec 2026 15:18:16 +0000</pubDate>
-<description><![CDATA[This article serves as a continuously updated summary of currently known leaks and official announcements regarding upcoming hardware releases in 2026 and beyond. We cover and keep track of developments for Intel Nova Lake, AMD Zen 6, NVIDIA's and AMD's upcoming GPUs, DDR6 and GDDR7 memory, chipsets, game consoles and more.]]></description>
-<enclosure url="https://www.techpowerup.com/review/future-hardware-releases/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>
