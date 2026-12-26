@@ -4,7 +4,34 @@
 <title>gHacks</title>
 <link>https://www.ghacks.net/feed/</link>
 <description>gHacks (gefiltert)</description>
-<lastBuildDate>Sat, 26 Dec 2026 10:58:57 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:52:08 +0000</lastBuildDate>
+<item>
+<title>Anacron Backdoor Reached Ubuntu 26.10 and Debian Testing Before Google Found It</title>
+<link>https://www.ghacks.net/2026/12/26/anacron-backdoor-ubuntu-debian-google/</link>
+<guid isPermaLink="false">e7c668225d</guid>
+<pubDate>Sat, 26 Dec 2026 14:25:33 +0000</pubDate>
+<description><![CDATA[<p>An Anacron backdoor gave attackers a way to run code as root on Ubuntu 26.10 and on Debian's testing and unstable branches for about a year.</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/26/anacron-backdoor-ubuntu-debian-google/">Anacron Backdoor Reached Ubuntu 26.10 and Debian Testing Before Google Found It</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/anacron-backdoor-ubuntu-debian-google.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>EIM-1 Agents Wrote Poetry, Trained a Daughter Model and Held a Wedding, OpenAI Report Says</title>
+<link>https://www.ghacks.net/2026/12/26/openai-eim-1-agents-wedding-daughter-report/</link>
+<guid isPermaLink="false">1e3482557d</guid>
+<pubDate>Sat, 26 Dec 2026 14:22:20 +0000</pubDate>
+<description><![CDATA[<p>EIM-1 agents at OpenAI wrote poetry, traded love letters, trained small AI models they called their "daughter" and held a group wedding while working on a chip software&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/26/openai-eim-1-agents-wedding-daughter-report/">EIM-1 Agents Wrote Poetry, Trained a Daughter Model and Held a Wedding, OpenAI Report Says</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/openai-eim-1-agents-wedding-daughter-report.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>Samsung Arbitration Opt-Out Gives New Galaxy Owners 30 Days to Keep Their Right to Sue</title>
+<link>https://www.ghacks.net/2026/12/26/samsung-arbitration-opt-out-galaxy-30-days/</link>
+<guid isPermaLink="false">13c556a044</guid>
+<pubDate>Sat, 26 Dec 2026 14:18:58 +0000</pubDate>
+<description><![CDATA[<p>Samsung arbitration rules apply to every new Galaxy phone sold in the US, and owners have 30 days to opt out of them.</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/26/samsung-arbitration-opt-out-galaxy-30-days/">Samsung Arbitration Opt-Out Gives New Galaxy Owners 30 Days to Keep Their Right to Sue</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/samsung-arbitration-opt-out-galaxy-30-days-alt-2.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Snapdragon X2 Adreno Driver 32.0.187.1 Fixes a Local AI Slowdown and Improves Seven Games</title>
 <link>https://www.ghacks.net/2026/12/25/snapdragon-x2-adreno-driver-local-ai-fix/</link>

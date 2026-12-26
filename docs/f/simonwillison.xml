@@ -4,7 +4,7 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Sat, 26 Dec 2026 10:58:57 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:52:08 +0000</lastBuildDate>
 <item>
 <title>Pelican brass band Christmas carols</title>
 <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
@@ -33,6 +33,19 @@ My full process for building and shipping a new Datasette plugin, using the <a h
 
     <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></description>
 <enclosure url="https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>datasette-sparklines 0.1</title>
+<link>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</link>
+<guid isPermaLink="false">46b071f430</guid>
+<pubDate>Fri, 25 Dec 2026 08:57:27 +0000</pubDate>
+<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-sparklines/releases/tag/0.1">datasette-sparklines 0.1</a></p>
+        <p>The plugin I built while recording <a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">this video</a>.</p>
+<p><img alt="A table with names of packages and sparklines showing their daily downloads." src="https://static.simonwillison.net/static/2026/datasette-sparklines.webp" /></p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a></p>]]></description>
+<enclosure url="https://static.simonwillison.net/static/2026/datasette-sparklines.webp" length="0" type="image/webp"/>
 </item>
 <item>
 <title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>

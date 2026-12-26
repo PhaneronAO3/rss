@@ -4,7 +4,16 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Sat, 26 Dec 2026 10:58:57 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:52:08 +0000</lastBuildDate>
+<item>
+<title>Old Win32 still beats WinUI in one big way, as Microsoft confirms Windows 11’s legacy tools fit more on screen than its modern apps</title>
+<link>https://www.windowslatest.com/2026/12/26/old-win32-still-beats-winui-in-one-big-way-as-microsoft-confirms-windows-11s-legacy-tools-fit-more-on-screen-than-its-modern-apps/</link>
+<guid isPermaLink="false">b031089361</guid>
+<pubDate>Sat, 26 Dec 2026 18:15:24 +0000</pubDate>
+<description><![CDATA[<p>In our comparison, the old Registry Editor fits 29 rows in its tree, while Microsoft’s WinUI sample fits just 14. WinUI’s compact sizing cuts rows to 24 pixels, but the old app uses about 18. Microsoft’s March Rogers says refinements are coming, without naming the controls or a date.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/26/old-win32-still-beats-winui-in-one-big-way-as-microsoft-confirms-windows-11s-legacy-tools-fit-more-on-screen-than-its-modern-apps/">Old Win32 still beats WinUI in one big way, as Microsoft confirms Windows 11&#8217;s legacy tools fit more on screen than its modern apps</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11s-old-Registry-Editor-fits-twice-as-many-rows-as-Microsofts-WinUI-3-Registry-Editor-sample.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>“The obsession for WinUI holds Windows back”: Satya Nadella’s ex-adviser says Microsoft’s native app framework was made for a “pre-AI world”</title>
 <link>https://www.windowslatest.com/2026/12/26/the-obsession-for-winui-holds-windows-back-satya-nadellas-ex-adviser-says-microsofts-native-app-framework-was-made-for-a-pre-ai-world/</link>

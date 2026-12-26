@@ -4,7 +4,15 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Sat, 26 Dec 2026 10:58:57 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:52:08 +0000</lastBuildDate>
+<item>
+<title>Ruby 4.1 beschleunigt parallele Programme und spart Speicher</title>
+<link>https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">334efb5815</guid>
+<pubDate>Sat, 26 Dec 2026 12:02:00 +0000</pubDate>
+<description><![CDATA[Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/2/2/6/ruby-ix-46c548bacf8b166f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026</title>
 <link>https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
@@ -1196,14 +1204,6 @@
 <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
 <description><![CDATA[Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.]]></description>
 <enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/3/9/KIupdate_Titel_122023-4cd1ddee68e292c6.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
-</item>
-<item>
-<title>IPFire zeigt, wo es im Netzwerk hakt</title>
-<link>https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">9e24d9f606</guid>
-<pubDate>Fri, 18 Dec 2026 13:58:00 +0000</pubDate>
-<description><![CDATA[Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/9/4/ipfirelogo-d61bdac3cbf521d0.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

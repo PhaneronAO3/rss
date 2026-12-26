@@ -4,7 +4,17 @@
 <title>TechPowerUp News</title>
 <link>https://www.techpowerup.com/rss/news</link>
 <description>TechPowerUp News (gefiltert)</description>
-<lastBuildDate>Sat, 26 Dec 2026 10:58:57 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:52:08 +0000</lastBuildDate>
+<item>
+<title>Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM</title>
+<link>https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram</link>
+<guid isPermaLink="false">f69303e0f5</guid>
+<pubDate>Sat, 26 Dec 2026 18:03:37 +0000</pubDate>
+<description><![CDATA[Chinese GPU maker Moore Threads is set to unveil a new gaming graphics card at the MUSA Developer Conference (MDC 2026) in Beijing, scheduled for December 29-30. The new GPU is promised to deliver significant performance improvements in ray tracing, game rendering, AI performance, and overall VRAM capacity. According to the latest teaser from Moore Threads, the company's next desktop graphics card, codenamed Lushan, will achieve a 15-fold increase in traditional game rendering, about a 50-fold increase in ray tracing, and a 64-fold increase in AI performance compared to the company's previous MTT S80 GPU.<br />
+<br />
+In addition to these substantial performance enhancements, the GPU is expected to feature one of the <a href="https://www.techpowerup.com/355084/moore-threads-claims-its-next-gpu-will-break-the-consumer-vram-record" target="_blank">largest VRAM configurations</a> available in consumer gaming graphics cards, estimated at around 64 GB of VRAM. This memory is likely to be sourced from Chinese manufacturers like CXMT, where the company would obtain GDDR memory. Details are still forthcoming, but more information about this next-generation graphics card is anticipated soon, with the conference just days away.<div class="imgcontainer"><a href="https://www.techpowerup.com/img/5BF6hOz1AZnxCm1B.jpg" target="_blank" data-width="1204" data-height="960" ><img src="https://tpucdn.com/img/5BF6hOz1AZnxCm1B_thm.jpg" width="163" height="130" alt="" /></a> </div><div class="readmore"><a href="https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram">Read full story</a></div>]]></description>
+<enclosure url="https://www.techpowerup.com/img/5BF6hOz1AZnxCm1B.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Modder Gets Steam Running on Sony's PlayStation Portal</title>
 <link>https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal</link>
@@ -1498,16 +1508,6 @@ Going through the main hardware specs, the system is powered by AMD's Ryzen AI M
 <br />
 The Vampire Survivors Final Update doesn't seem to be its actual final update, since in the same announcement revealing the collaboration, Poncle revealed a content roadmap for 2027 that contained at least three more updates after Final Update. Two more patches—Pyroclasm and Final Fight—are coming to the base game after Final Update, and there is one more expansion coming &quot;hopefully before the end of 2027.&quot;<div class="imgcontainer"><a href="https://www.techpowerup.com/img/yidTND2xuMGBsRw4.jpg" target="_blank" data-width="1529" data-height="960" ><img src="https://tpucdn.com/img/yidTND2xuMGBsRw4_thm.jpg" width="207" height="130" alt="" /></a> <a href="https://www.techpowerup.com/img/h1X7ylCDW7xtTZJo.jpg" target="_blank" data-width="1661" data-height="960" ><img src="https://tpucdn.com/img/h1X7ylCDW7xtTZJo_thm.jpg" width="225" height="130" alt="" /></a> <a href="https://www.techpowerup.com/img/BzAqGGKNRZahyLkD.jpg" target="_blank" data-width="1216" data-height="684" ><img src="https://tpucdn.com/img/BzAqGGKNRZahyLkD_thm.jpg" width="231" height="130" alt="" /></a> </div><div class="readmore"><a href="https://www.techpowerup.com/355845/indie-hit-vampire-survivors-gets-final-update-a-collaboration-dlc-that-pokes-fun-at-terraria">Read full story</a></div>]]></description>
 <enclosure url="https://www.techpowerup.com/img/yidTND2xuMGBsRw4.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>AMD Details Security Flaws Behind Radeon RX 7000 vBIOS Updates</title>
-<link>https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates</link>
-<guid isPermaLink="false">ac3269e92f</guid>
-<pubDate>Tue, 15 Dec 2026 21:31:32 +0000</pubDate>
-<description><![CDATA[Back in October, AMD <a href="https://www.techpowerup.com/353326/sapphire-radeon-rx-7000-series-cards-get-vbios-security-update" target="_blank">quietly</a> released vBIOS updates for Radeon RX 7000 series graphics cards through its add-in board partners. At that time, the only official information we got from AMD was that a security issue within these GPUs had been patched, without further details about the cause. However, the company has now publicly disclosed underlying issues in two security bulletins, codenamed AMD-SB-6017 and AMD-SB-6023. The most severe flaw, CVE-2023-20502, arises from insufficient input validation in AMD's Video Boot Loader (VBL), potentially allowing a privileged attacker to access memory outside what is permitted. Other vulnerabilities affect the AMD Secure Processor (ASP), where memory-handling errors and insufficiently restricted operations could enable arbitrary code execution. <br />
-<br />
-Unfortunately, AMD's disclosure brings disappointing news for owners of older Radeon graphics cards. The company has no security fixes planned for the Radeon RX 5000 and RX 6000 series, listing 13 and 23 vulnerabilities for the respective generations. AMD attributes this decision to hardware limitations that prevent firmware updates after manufacturing. The Radeon RX &quot;Vega&quot; generation is also left without a patch, but that generation has already reached the end of its security support, meaning that users are left to keep cautious of security practices. Thankfully, these vulnerabilities also require local or physical access, with several demanding elevated privileges, limiting the immediate risk. However, caution and regular updates in times like these are always helpful.<div class="imgcontainer"><a href="https://www.techpowerup.com/img/oYlh1OPQbTmEVrmy.jpg" target="_blank" data-width="1536" data-height="960" ><img src="https://tpucdn.com/img/oYlh1OPQbTmEVrmy_thm.jpg" width="208" height="130" alt="" /></a> </div><div class="readmore"><a href="https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates">Read full story</a></div>]]></description>
-<enclosure url="https://www.techpowerup.com/img/oYlh1OPQbTmEVrmy.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
