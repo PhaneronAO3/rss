@@ -4,7 +4,7 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Sat, 26 Dec 2026 18:52:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:09:46 +0000</lastBuildDate>
 <item>
 <title>Langzeittest mit Burn-On oder Burn-Out: Reichlich fünf Jahre mit dem LG OLED55G19LA als gestresstem PC-Monitor</title>
 <link>https://www.igorslab.de/langzeittest-mit-burn-on-oder-burn-out-reichlich-fuenf-jahre-mit-dem-lg-oled55g19la-als-gestresstem-pc-monitor/</link>
@@ -156,14 +156,6 @@
 <pubDate>Mon, 07 Dec 2026 04:30:40 +0000</pubDate>
 <description><![CDATA[Der ASUS ProArt GR1X mit RTX Spark N1X ist ein ungewöhnlich kompakter Rechner für lokale KI-Arbeit: Sein gemeinsamer Speicher kann größere Modelle aufnehmen als der Grafikspeicher vieler einzelner Grafikkarten, und im Test blieb der Energiebedarf des Gesamtsystems vergleichsweise niedrig. Das macht ihn jedoch nicht automatisch schneller oder wirtschaftlicher. Bei kleineren Modellen waren mehrere Workstations flotter, und die hohen ASUS-Listenpreise lassen sich durch Stromersparnis allein kaum rechtfertigen. Wichtigste Fakten Getestet wurde die Ausführung mit 64 GB gemeinsamem LPDDR5X-Speicher unter Windows 11 Pro auf Arm.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/Box-and-Gloves.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>LeakWatch KW 49/2026: 14 Millionen Kundendaten bei Woolworths, Malware bei G.SKILL, kompromittierte Router und neue Hardwareleaks von NVIDIA, AMD und Intel</title>
-<link>https://www.igorslab.de/leakwatch-kw-49-2026-14-millionen-kundendaten-bei-woolworths-malware-bei-g-skill-kompromittierte-router-und-neue-hardwareleaks-von-nvidia-amd-und-intel/</link>
-<guid isPermaLink="false">98f5c7cb0c</guid>
-<pubDate>Sun, 06 Dec 2026 04:30:06 +0000</pubDate>
-<description><![CDATA[Die Kalenderwoche 49, vom 30. November bis 6. Dezember 2026, zeigt eine beunruhigende Entwicklung bei der Sicherheit digitaler Infrastrukturen, denn während in Australien beim Handelskonzern Woolworths eine Datenbank mit rund 14 Millionen Kundeneinträgen kompromittiert wurde und beim Gesundheitsdienstleister Monash IVF hochsensible medizinische Informationen in fremde Hände gelangten, mussten sich europäische Unternehmen mit Angriffen auf Hosting-Plattformen und kritische Logistiksysteme auseinandersetzen.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/01/Leakwatch-Teaser.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

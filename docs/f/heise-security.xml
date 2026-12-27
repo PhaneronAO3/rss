@@ -4,7 +4,15 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Sat, 26 Dec 2026 18:52:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:09:46 +0000</lastBuildDate>
+<item>
+<title>Tanium Converge 2026: Dem KI-Wildwuchs begegnen</title>
+<link>https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html</link>
+<guid isPermaLink="false">c7b711e9d1</guid>
+<pubDate>Sun, 27 Dec 2026 09:48:00 +0000</pubDate>
+<description><![CDATA[Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/2/1/2/taniumpodc_overlay_analyse-92e7dc80e1638b42.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen</title>
 <link>https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html</link>

@@ -4,7 +4,7 @@
 <title>gHacks</title>
 <link>https://www.ghacks.net/feed/</link>
 <description>gHacks (gefiltert)</description>
-<lastBuildDate>Sat, 26 Dec 2026 18:52:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:09:46 +0000</lastBuildDate>
 <item>
 <title>Anacron Backdoor Reached Ubuntu 26.10 and Debian Testing Before Google Found It</title>
 <link>https://www.ghacks.net/2026/12/26/anacron-backdoor-ubuntu-debian-google/</link>
@@ -598,33 +598,6 @@
 <description><![CDATA[<p>Pennsylvania’s proposed ban on dual-currency sweepstakes games never left committee.</p>
 <p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/06/pennsylvania-sweepstakes-casino-ban-bill-expires/">Pennsylvania sweepstakes casino ban bill HB 2801 expires without a vote</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
 <enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/pennsylvania-Pennsylvania-sweepstakes-casino-ban-bill-HB-2801-expires.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Drake's Fortnite Concert Sets a 19 Million Player Record as Fortnite Infinite Launches</title>
-<link>https://www.ghacks.net/2026/12/06/drakes-fortnite-concert-sets-a-19-million-player-record-as-fortnite-infinite-launches/</link>
-<guid isPermaLink="false">6c41521402</guid>
-<pubDate>Sun, 06 Dec 2026 09:36:00 +0000</pubDate>
-<description><![CDATA[<p>Fortnite set a new record for a digital concert when more than 19 million players joined Drake's Out of Time event, which closed the chapter and led straight&#8230;</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/06/drakes-fortnite-concert-sets-a-19-million-player-record-as-fortnite-infinite-launches/">Drake&#039;s Fortnite Concert Sets a 19 Million Player Record as Fortnite Infinite Launches</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/4-drake-s-fortnite-concert-sets-a-19-million-player-option1.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Intel Lists a Hyper-Threading Bug in 12th to 14th Gen CPUs and Says It Will Not Fix It</title>
-<link>https://www.ghacks.net/2026/12/06/intel-lists-a-hyper-threading-bug-in-12th-to-14th-gen-cpus-and-says-it-will-not-fix-it/</link>
-<guid isPermaLink="false">8df4437db5</guid>
-<pubDate>Sun, 06 Dec 2026 09:30:26 +0000</pubDate>
-<description><![CDATA[<p>Intel has documented a Hyper-Threading bug that affects four families of its desktop and laptop processors, and it has marked the issue as "No Fix." The erratum appears&#8230;</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/06/intel-lists-a-hyper-threading-bug-in-12th-to-14th-gen-cpus-and-says-it-will-not-fix-it/">Intel Lists a Hyper-Threading Bug in 12th to 14th Gen CPUs and Says It Will Not Fix It</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/2-intel-lists-a-hyper-threading-bug-in-12th-to-14th-option1.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Chrome and Edge Drop P-256 Certificate Authorities as OpenAI and Anthropic Confirm Crypto Flaws</title>
-<link>https://www.ghacks.net/2026/12/06/chrome-and-edge-will-stop-trusting-p-256-certificate-authorities-as-openai-and-anthropic-confirm-crypto-flaws/</link>
-<guid isPermaLink="false">30c6c75d30</guid>
-<pubDate>Sun, 06 Dec 2026 09:25:54 +0000</pubDate>
-<description><![CDATA[<p>OpenAI and Anthropic have confirmed that researchers at both companies found weaknesses in some of the cryptography that protects the internet.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/06/chrome-and-edge-will-stop-trusting-p-256-certificate-authorities-as-openai-and-anthropic-confirm-crypto-flaws/">Chrome and Edge Drop P-256 Certificate Authorities as OpenAI and Anthropic Confirm Crypto Flaws</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/1-chrome-and-edge-will-stop-trusting-p-256-certifica-option1.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>
