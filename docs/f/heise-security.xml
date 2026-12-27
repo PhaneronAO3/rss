@@ -4,7 +4,15 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Sun, 27 Dec 2026 11:09:46 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:52:39 +0000</lastBuildDate>
+<item>
+<title>40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten</title>
+<link>https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html</link>
+<guid isPermaLink="false">2bdd2b20cb</guid>
+<pubDate>Sun, 27 Dec 2026 15:04:00 +0000</pubDate>
+<description><![CDATA[Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/3/7/3/Gegenhuber-Judmayer-9ee622f6eb947243.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Tanium Converge 2026: Dem KI-Wildwuchs begegnen</title>
 <link>https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html</link>

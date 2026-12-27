@@ -4,7 +4,43 @@
 <title>gHacks</title>
 <link>https://www.ghacks.net/feed/</link>
 <description>gHacks (gefiltert)</description>
-<lastBuildDate>Sun, 27 Dec 2026 11:09:46 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:52:39 +0000</lastBuildDate>
+<item>
+<title>Freenet 1.0 Launches as a Server-Free Web for Apps, but It Does Not Promise Anonymity</title>
+<link>https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/</link>
+<guid isPermaLink="false">4e39d0d6f1</guid>
+<pubDate>Sun, 27 Dec 2026 15:31:12 +0000</pubDate>
+<description><![CDATA[<p>Freenet 1.0 is out, a peer-to-peer network that runs web apps on its users' computers instead of company servers.</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/">Freenet 1.0 Launches as a Server-Free Web for Apps, but It Does Not Promise Anonymity</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/freenet-1-0-decentralized-web-apps-anonymity-alt-1.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>WhatsApp Post-Quantum Encryption Reaches One-to-One Chats as Meta Targets the End of 2027</title>
+<link>https://www.ghacks.net/2026/12/27/whatsapp-post-quantum-encryption-meta-2027/</link>
+<guid isPermaLink="false">7ed2dbb786</guid>
+<pubDate>Sun, 27 Dec 2026 13:06:34 +0000</pubDate>
+<description><![CDATA[<p>WhatsApp post-quantum encryption is rolling out for one-to-one chats on phones and the web, Meta says.</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/27/whatsapp-post-quantum-encryption-meta-2027/">WhatsApp Post-Quantum Encryption Reaches One-to-One Chats as Meta Targets the End of 2027</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/whatsapp-post-quantum-encryption-meta-2027.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>Windows SMB Flaw ADV260003 Lets Attackers Forge Signed File Traffic, and Microsoft Has No Patch Yet</title>
+<link>https://www.ghacks.net/2026/12/27/windows-smb-signing-flaw-adv260003/</link>
+<guid isPermaLink="false">2a92a9243e</guid>
+<pubDate>Sun, 27 Dec 2026 12:31:12 +0000</pubDate>
+<description><![CDATA[<p>Windows SMB, the protocol Windows uses for file sharing, has a signing flaw that lets an attacker who can intercept traffic forge signed messages and read, change or&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/27/windows-smb-signing-flaw-adv260003/">Windows SMB Flaw ADV260003 Lets Attackers Forge Signed File Traffic, and Microsoft Has No Patch Yet</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/windows-smb-adv260003-signing-flaw-mitigations.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>OpenGOAL Jak X Beta Puts the PS2 Combat Racer on PC With Offline Modes and Split-Screen</title>
+<link>https://www.ghacks.net/2026/12/27/opengoal-jak-x-beta-pc-port-split-screen/</link>
+<guid isPermaLink="false">43f41ba29f</guid>
+<pubDate>Sun, 27 Dec 2026 11:52:34 +0000</pubDate>
+<description><![CDATA[<p>OpenGOAL, the fan project that rebuilt the Jak and Daxter trilogy as native PC games, has released a beta of Jak X: Combat Racing.</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/27/opengoal-jak-x-beta-pc-port-split-screen/">OpenGOAL Jak X Beta Puts the PS2 Combat Racer on PC With Offline Modes and Split-Screen</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/opengoal-jak-x-beta-pc-port-split-screen.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Anacron Backdoor Reached Ubuntu 26.10 and Debian Testing Before Google Found It</title>
 <link>https://www.ghacks.net/2026/12/26/anacron-backdoor-ubuntu-debian-google/</link>
@@ -589,15 +625,6 @@
 <description><![CDATA[<p>Microsoft has published emergency mitigations for a zero-day vulnerability in Exchange Server that attackers are already exploiting.</p>
 <p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/07/microsoft-warns-of-an-exploited-exchange-server-zero-day-with-no-patch-yet/">Microsoft Warns of an Exploited Exchange Server Zero-Day With No Patch Yet</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
 <enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/1-microsoft-warns-of-an-exploited-exchange-server-ze-option2.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Pennsylvania sweepstakes casino ban bill HB 2801 expires without a vote</title>
-<link>https://www.ghacks.net/2026/12/06/pennsylvania-sweepstakes-casino-ban-bill-expires/</link>
-<guid isPermaLink="false">f447f7f37c</guid>
-<pubDate>Sun, 06 Dec 2026 17:03:04 +0000</pubDate>
-<description><![CDATA[<p>Pennsylvania’s proposed ban on dual-currency sweepstakes games never left committee.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/06/pennsylvania-sweepstakes-casino-ban-bill-expires/">Pennsylvania sweepstakes casino ban bill HB 2801 expires without a vote</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/pennsylvania-Pennsylvania-sweepstakes-casino-ban-bill-HB-2801-expires.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>

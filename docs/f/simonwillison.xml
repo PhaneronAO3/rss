@@ -4,7 +4,53 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Sun, 27 Dec 2026 11:09:46 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 18:52:39 +0000</lastBuildDate>
+<item>
+<title>Publishing Git repos with a static site generator</title>
+<link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+<guid isPermaLink="false">eb9854fb8a</guid>
+<pubDate>Sun, 27 Dec 2026 12:25:25 +0000</pubDate>
+<description><![CDATA[<p><strong><a href="https://alexwlchan.net/2026/static-git/">Publishing Git repos with a static site generator</a></strong></p>
+Lovely piece of work by Alex Chan, who migrated <a href="https://alexwlchan.net/projects/">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's "<a href="https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol">dumb protocol</a>", which supports serving a read-only copy of a repository using static file served over HTTP.
+
+    <p><small></small>Via <a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site">Lobste.rs</a></small></p>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/git">git</a>, <a href="https://simonwillison.net/tags/open-source">open-source</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Endings and Beginnings</title>
+<link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+<guid isPermaLink="false">e77162e18a</guid>
+<pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
+<description><![CDATA[<p><strong><a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/">Endings and Beginnings</a></strong></p>
+Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p>
+<p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p>
+<blockquote>
+<p>Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]</p>
+<p>The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.</p>
+<p>Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.</p>
+<p>And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.</p>
+</blockquote>
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/armin-ronacher">armin-ronacher</a>, <a href="https://simonwillison.net/tags/open-source">open-source</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+<link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+<guid isPermaLink="false">9a2b9257bc</guid>
+<pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
+<description><![CDATA[<p><a href="https://news.ycombinator.com/item?id=51035138#51072289">My comment</a> on <a href="https://news.ycombinator.com/item?id=51035138">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>
+<p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.</p>
+<p>Now, telling an agent to "restructure that method into a new class, then update the tests and docs and all points that use it" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/technical-debt">technical-debt</a>, <a href="https://simonwillison.net/tags/hacker-news">hacker-news</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Pelican brass band Christmas carols</title>
 <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
