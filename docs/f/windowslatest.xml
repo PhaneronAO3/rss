@@ -4,7 +4,25 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 13:04:04 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:50:22 +0000</lastBuildDate>
+<item>
+<title>Google engineers are rebuilding Chrome’s tabs, address bar and toolbar in Rust for Windows 11 and Mac, as Google weighs Rust against a web-based UI</title>
+<link>https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/</link>
+<guid isPermaLink="false">b899e8bced</guid>
+<pubDate>Mon, 28 Dec 2026 23:47:36 +0000</pubDate>
+<description><![CDATA[<p>As spotted by Windows Latest, Google is making steady progress in rewriting parts of Chrome’s interface in Rust. Right now, Chrome is primarily written in C++, but it’s no stranger to Rust, as the language is increasingly being used for memory-safe components. But the Rust &#8220;rewrite&#8221; isn&#8217;t coming out of nowhere. For those unaware, Google [&#8230;]</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/">Google engineers are rebuilding Chrome&#8217;s tabs, address bar and toolbar in Rust for Windows 11 and Mac, as Google weighs Rust against a web-based UI</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Chrome-and-Edge-on-Windows.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>A modded PS5 Pro running Windows 11 beat the RTX 5060 Ti and matched the RTX 3070 Ti in a Geekbench GPU test</title>
+<link>https://www.windowslatest.com/2026/12/29/a-modded-ps5-pro-running-windows-11-beat-the-rtx-5060-ti-and-matched-the-rtx-3070-ti-in-a-geekbench-gpu-test/</link>
+<guid isPermaLink="false">2e385f8836</guid>
+<pubDate>Mon, 28 Dec 2026 18:39:16 +0000</pubDate>
+<description><![CDATA[<p>Geekbench lists two Vulkan scores for a PS5 Pro running on Windows 11 and even the lower score beats the desktop RTX 5060 Ti average by 5.5%. However, comparing the individual tests, I noticed the standard PS5 processed 263 images a second in Background Blur while the Pro did about 210 both times.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/29/a-modded-ps5-pro-running-windows-11-beat-the-rtx-5060-ti-and-matched-the-rtx-3070-ti-in-a-geekbench-gpu-test/">A modded PS5 Pro running Windows 11 beat the RTX 5060 Ti and matched the RTX 3070 Ti in a Geekbench GPU test</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/PS5-Pro.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>I tested a free Rust rebuild of Windows 11’s shell, and it ran up to 10x faster than Microsoft’s, from Task Manager to File Explorer and the taskbar</title>
 <link>https://www.windowslatest.com/2026/12/28/i-tested-a-free-rust-rebuild-of-windows-11s-shell-and-it-ran-up-to-10x-faster-than-microsofts-from-task-manager-to-file-explorer-and-the-taskbar/</link>

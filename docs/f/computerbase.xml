@@ -4,7 +4,39 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 13:04:04 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:50:22 +0000</lastBuildDate>
+<item>
+<title>MediaTek-WLAN-Treiber: Zehn Jahre alte Lücke ermöglicht Router-Übernahme</title>
+<link>https://www.computerbase.de/news/internet/mediatek-wlan-treiber-zehn-jahre-alte-luecke-ermoeglicht-router-uebernahme.101013/</link>
+<guid isPermaLink="false">02b69f637e</guid>
+<pubDate>Mon, 28 Dec 2026 18:10:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/2/0-ce8cdb5da2ff9845/article-640x360.f48730b2.jpg"><p>Eine Sicherheitslücke in einem WLAN-Treiber von MediaTek ermöglicht es Angreifern, betroffene Router in Funkreichweite ohne Netzwerkzugriff zu übernehmen. Sicherheitsforscher Daniil Gordeev zeigte die mehr als 10 Jahre alte Sicherheitslücke auf dem 40. Chaos Communication Congress (40C3) in Hamburg.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/2/0-ce8cdb5da2ff9845/article-640x360.f48730b2.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Entfernungsmessung per WLAN: 1-Euro-Chip liefert auf 1,5 Nanosekunden genaue Zeitstempel</title>
+<link>https://www.computerbase.de/news/smart-home/1-euro-esp32-c3-forscher-machen-wlan-chip-zum-entfernungsmesser.101004/</link>
+<guid isPermaLink="false">849f4a50a8</guid>
+<pubDate>Mon, 28 Dec 2026 17:46:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/0/7-0c6ad3cad5ce6cfa/article-640x360.0a4454df.jpg"><p>Wer eigene Verfahren zur Entfernungsmessung per Funk entwickeln will, ist häufig auf teure Spezialhardware angewiesen. Auf dem 40. Chaos Communication Congress (40C3) haben Forscher der TU München gezeigt, wie sich dafür eine bislang verborgene Funktion eines Mikrocontrollers für rund einen Euro nutzen lässt.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/0/7-0c6ad3cad5ce6cfa/article-640x360.0a4454df.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Samsung Galaxy Studio: Leak zeigt Over-Ear-Kopf­hörer mit Touch und Klinke</title>
+<link>https://www.computerbase.de/news/audio-video-foto/samsung-galaxy-studio-leak-zeigt-over-ear-kopfhoerer-mit-touch-und-klinke.101012/</link>
+<guid isPermaLink="false">5c8229fbcd</guid>
+<pubDate>Mon, 28 Dec 2026 17:01:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/1/9-787c0a8474c196df/article-640x360.8bcfec99.jpg"><p>Samsung könnte Anfang 2027 zusammen mit dem Galaxy S27 neue kabellose Over-Ear-Kopfhörer vorstellen. Durchgesickerte Bilder sollen die bislang nicht angekündigten Galaxy Studio in Beige und Schwarz zeigen. Sie tragen die Kennung SM-U700 und könnten als Antwort auf Apples AirPods Max verstanden werden.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/1/9-787c0a8474c196df/article-640x360.8bcfec99.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Samsung Isocell HPU: 200-MP-Kamerasensor wechselt ins 1/1,1-Zoll-Format</title>
+<link>https://www.computerbase.de/news/smartphones/samsung-isocell-hpu-200-mp-kamerasensor-wechselt-ins-1-1-1-zoll-format.101011/</link>
+<guid isPermaLink="false">1f69da9622</guid>
+<pubDate>Mon, 28 Dec 2026 16:42:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/1/8-72071879c17acf03/article-640x360.f0cbb272.jpg"><p>Mit dem Isocell HPU erweitert Samsung sein Portfolio an Smartphone-Kamerasensoren um einen großen 200-Megapixel-Vertreter. Auf Basis der DeepPix-Architektur des Isocell HPU steigt die Pixelgröße auf 0,7 µm, was Reserven gegen Überstrahlungen sowie Nachtaufnahmen und den In-Sensor-Zoom spürbar voranbringen soll.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/1/8-72071879c17acf03/article-640x360.f0cbb272.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Huawei-Patent: Ausweichplan für 1,4-nm-Chips mit älterer Lithografie skizziert</title>
 <link>https://www.computerbase.de/news/prozessoren/huawei-patent-ausweichplan-fuer-1-4-nm-chips-mit-aelterer-lithografie-skizziert.101002/</link>

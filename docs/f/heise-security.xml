@@ -4,7 +4,23 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 13:04:04 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:50:22 +0000</lastBuildDate>
+<item>
+<title>Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht</title>
+<link>https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html</link>
+<guid isPermaLink="false">119d0e2d3d</guid>
+<pubDate>Mon, 28 Dec 2026 18:39:00 +0000</pubDate>
+<description><![CDATA[Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/6/7/1/40c3-logo-4d8c9299829c28b5.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
+<item>
+<title>Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel</title>
+<link>https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html</link>
+<guid isPermaLink="false">cf15c830f6</guid>
+<pubDate>Mon, 28 Dec 2026 16:57:00 +0000</pubDate>
+<description><![CDATA[Beim 40C3 präsentierten Georg Felber und Johannes Berndorfer den ersten vollständigen Remote-Exploit des Starlink-Nutzerterminals.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/6/1/8/SpaceX-ba27b35c9e53b431.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
 <item>
 <title>40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung</title>
 <link>https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html</link>

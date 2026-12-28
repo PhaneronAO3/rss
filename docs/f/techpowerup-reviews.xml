@@ -4,7 +4,23 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 13:04:04 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:50:22 +0000</lastBuildDate>
+<item>
+<title>ID-Cooling FROZN A410 V2 Black Review</title>
+<link>https://www.techpowerup.com/review/id-cooling-frozn-a410-v2-black-cpu-air-cooler/</link>
+<guid isPermaLink="false">08ba58db68</guid>
+<pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+<description><![CDATA[The ID-Cooling FROZN A410 V2 Black keeps things simple with an all-black design, straightforward installation, and no RAM clearance worries. Priced at $26.99, this ultra affordable single-tower cooler is perfect for entry-level to mid-range gaming CPUs, although more extreme builds can exceed its capabilities.]]></description>
+<enclosure url="https://www.techpowerup.com/review/id-cooling-frozn-a410-v2-black-cpu-air-cooler/images/small.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>HYTE Y50 RGB Review</title>
+<link>https://www.techpowerup.com/review/hyte-y50-rgb/</link>
+<guid isPermaLink="false">7e7d9557e3</guid>
+<pubDate>Mon, 28 Dec 2026 14:00:01 +0000</pubDate>
+<description><![CDATA[HYTE's first case that officially costs less than $100 is here, but the HYTE Y50 RGB still brings the visual flair and smart design we expect from their pricier cases. It includes a 360 mm fan frame and rear 120 mm RGB fan as standard, besides featuring dual 360 mm radiator support and a range of color options.]]></description>
+<enclosure url="https://www.techpowerup.com/review/hyte-y50-rgb/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Zalman D40 Review</title>
 <link>https://www.techpowerup.com/review/zalman-d40/</link>
@@ -116,22 +132,6 @@
 <pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
 <description><![CDATA[The LiberNovo Maxis Airflow offers excellent comfort with a huge seat, electric lumbar support, and a fan that actually improves comfort during long hours of sitting. It feels premium and thoughtfully engineered for larger users, even if the armrests and backrest have a little wobble.]]></description>
 <enclosure url="https://www.techpowerup.com/review/libernovo-maxis-airflow/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Keychron G3 Review</title>
-<link>https://www.techpowerup.com/review/keychron-g3/</link>
-<guid isPermaLink="false">3cb3356be9</guid>
-<pubDate>Mon, 07 Dec 2026 19:00:01 +0000</pubDate>
-<description><![CDATA[Utilizing a carbon fiber composite shell, the ambidextrous Keychron G3 lands at 47 g while featuring a 500 mAh battery for up to 140 hours of battery life. In addition, it comes with PixArt's PAW3950 sensor, Huano main button switches, 8000 Hz polling, Bluetooth support, and web driver configuration.]]></description>
-<enclosure url="https://www.techpowerup.com/review/keychron-g3/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Lenovo ThinkPad X1 Carbon Gen 14 Aura Edition Review - The Sub-Kilo Marathon Runner</title>
-<link>https://www.techpowerup.com/review/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-21v7/</link>
-<guid isPermaLink="false">b144c9da64</guid>
-<pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
-<description><![CDATA[The ThinkPad X1 Carbon Gen 14 Aura Edition does what an X1 is supposed to do. It's lighter than ever; it's built like a tank; it has one of the best keyboards and touchpads in the business, and its battery life is simply outstanding. The Core Ultra 7 356H offers plenty of CPU performance while keeping the fans quiet.]]></description>
-<enclosure url="https://www.techpowerup.com/review/lenovo-thinkpad-x1-carbon-gen-14-aura-edition-21v7/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>
