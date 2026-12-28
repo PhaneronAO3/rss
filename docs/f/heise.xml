@@ -4,7 +4,31 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 12:34:07 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:04:04 +0000</lastBuildDate>
+<item>
+<title>40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung</title>
+<link>https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">2ca318311c</guid>
+<pubDate>Mon, 28 Dec 2026 12:48:00 +0000</pubDate>
+<description><![CDATA[Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/7/9/_DSC6470-fdbbc3a293a806f2.JPG?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5</title>
+<link>https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">28e449386f</guid>
+<pubDate>Mon, 28 Dec 2026 12:38:00 +0000</pubDate>
+<description><![CDATA[Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht. Der Port läuft ohne VM, aber mit deutlichen Einschränkungen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/5/2/6/pi_5_hero-ed3e48222b71f8f3-8318b94d13013e9c.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern</title>
+<link>https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">f7c27005e7</guid>
+<pubDate>Mon, 28 Dec 2026 12:29:00 +0000</pubDate>
+<description><![CDATA[Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/5/0/9/roboter-romeo-e66429595c78c216.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
 <item>
 <title>iPhone Duo: Apple warnt vor Dingen, die Nutzer nicht tun sollten</title>
 <link>https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
@@ -1180,30 +1204,6 @@
 <pubDate>Sat, 19 Dec 2026 05:30:00 +0000</pubDate>
 <description><![CDATA[Der Podcast erklärt, wie ihr euren PC auf Engpässe checkt und passend  aufrüstet. Als Selbstbauvorschlag stellen wir einen besonders leisen  Allrounder vor.]]></description>
 <enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/9/1/5/uplink_OptiPC-87f0bb93b43a0616.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Heimkino-Jahresrückblick: Diese Filme sahen 2026 am besten aus</title>
-<link>https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-sahen-2026-am-besten-aus-11565042.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">3ceecfefd8</guid>
-<pubDate>Sat, 19 Dec 2026 05:02:00 +0000</pubDate>
-<description><![CDATA[Alles Nolan, oder was? Während IMAX Millionen ins Kino lockt, zeigen zu Hause andere Filme, wie beeindruckend Heimkino aussehen kann – selbst in 16 mm.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/8/0/5/Bestes_Bild-12eb0278e4757b0d.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>KI ohne Cloud: Agenten, Fotobearbeitung &amp; große LLMs jetzt lokal &amp; ohne Abo</title>
-<link>https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">36f81418d5</guid>
-<pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
-<description><![CDATA[Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.]]></description>
-<enclosure url="https://ocdn.eu/pulscms-transforms/1/vGEk9kpTURBXy80NDc0NjBmY2M1ZGU0NDQ1MTA0MDFiNWMyYTk5NGFkYi5qcGeRlQLNBLDNAnbDw94AAaEwAg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Öffentlich-Rechtliche im Weihnachtsstreamingglück</title>
-<link>https://www.heise.de/news/Kartellamt-Oeffentlich-Rechtliche-duerfen-gemeinsame-Streaming-Tochter-gruenden-11566766.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">ed81d517a2</guid>
-<pubDate>Fri, 18 Dec 2026 18:45:00 +0000</pubDate>
-<description><![CDATA[ARD, ZDF und Deutschlandradio dürfen zusammen streamen – nachdem eine Behörde ihnen „Streaming OS“ erlaubt hat.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/6/6/7/shutterstock_709087018-199d00c027eed45f.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

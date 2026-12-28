@@ -4,7 +4,15 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 12:34:07 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:04:04 +0000</lastBuildDate>
+<item>
+<title>40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung</title>
+<link>https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html</link>
+<guid isPermaLink="false">6badf43bd9</guid>
+<pubDate>Mon, 28 Dec 2026 12:48:00 +0000</pubDate>
+<description><![CDATA[Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/7/9/_DSC6470-fdbbc3a293a806f2.JPG?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>40C3: Warum ein geknackter Bahnfunk noch keinen Zug steuert</title>
 <link>https://www.heise.de/news/40C3-Warum-ein-geknackter-Bahnfunk-noch-keinen-Zug-steuert-11572289.html</link>

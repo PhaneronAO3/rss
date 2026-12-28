@@ -28961,5 +28961,69 @@
 "seen": "2026-12-28T12:32:44.841721+00:00",
 "decision": "keep",
 "reason": ""
+},
+"1775d40f76": {
+"feed": "computerbase",
+"title": "Huawei-Patent: Ausweichplan für 1,4-nm-Chips mit älterer Lithografie skizziert",
+"link": "https://www.computerbase.de/news/prozessoren/huawei-patent-ausweichplan-fuer-1-4-nm-chips-mit-aelterer-lithografie-skizziert.101002/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/7/0/5-7abf3c700f6fa59f/article-640x360.dd29324f.jpg\"><p>Huawei könnte mit einem patentierten Strukturierungsverfahren auch unter strengen Beschränkungen den Weg zu Chips der 1,4-nm-Klasse verfolgen. Der Ansatz setzt auf selbstjustierende Mehrfachstrukturierung und soll ältere Anlagen nutzbar halten. Für einzelne Prozessschritte nennt das Patent aber auch Immersionslithografie.</p>",
+"summary": "Huawei könnte mit einem patentierten Strukturierungsverfahren auch unter strengen Beschränkungen den Weg zu Chips der 1,4-nm-Klasse verfolgen. Der Ansatz setzt auf selbstjustierende Mehrfachstrukturierung und soll ältere Anlagen nutzbar halten. Für einzelne Prozessschritte nennt ",
+"img": "https://pics.computerbase.de/1/2/6/7/0/5-7abf3c700f6fa59f/article-640x360.dd29324f.jpg",
+"date": "2026-12-28T12:34:00+00:00",
+"seen": "2026-12-28T13:03:32.078336+00:00",
+"decision": "keep",
+"reason": ""
+},
+"2ca318311c": {
+"feed": "heise",
+"title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+"link": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+"summary": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/7/9/_DSC6470-fdbbc3a293a806f2.JPG?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T12:48:00+00:00",
+"seen": "2026-12-28T13:03:32.078336+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"28e449386f": {
+"feed": "heise",
+"title": "GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5",
+"link": "https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht. Der Port läuft ohne VM, aber mit deutlichen Einschränkungen.",
+"summary": "Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht. Der Port läuft ohne VM, aber mit deutlichen Einschränkungen.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/5/2/6/pi_5_hero-ed3e48222b71f8f3-8318b94d13013e9c.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T12:38:00+00:00",
+"seen": "2026-12-28T13:03:32.078336+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"f7c27005e7": {
+"feed": "heise",
+"title": "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern",
+"link": "https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.",
+"summary": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/5/0/9/roboter-romeo-e66429595c78c216.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T12:29:00+00:00",
+"seen": "2026-12-28T13:03:32.078336+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"6badf43bd9": {
+"feed": "heise-security",
+"title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+"link": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html",
+"html": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+"summary": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/7/9/_DSC6470-fdbbc3a293a806f2.JPG?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T12:48:00+00:00",
+"seen": "2026-12-28T13:03:32.078336+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
 }
 }
