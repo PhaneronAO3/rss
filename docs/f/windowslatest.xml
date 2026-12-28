@@ -4,7 +4,16 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Sun, 27 Dec 2026 18:52:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:34:07 +0000</lastBuildDate>
+<item>
+<title>I tested a free Rust rebuild of Windows 11’s shell, and it ran up to 10x faster than Microsoft’s, from Task Manager to File Explorer and the taskbar</title>
+<link>https://www.windowslatest.com/2026/12/28/i-tested-a-free-rust-rebuild-of-windows-11s-shell-and-it-ran-up-to-10x-faster-than-microsofts-from-task-manager-to-file-explorer-and-the-taskbar/</link>
+<guid isPermaLink="false">d8ca3b8a78</guid>
+<pubDate>Mon, 28 Dec 2026 11:50:48 +0000</pubDate>
+<description><![CDATA[<p>Windows 11’s Media Player needed four seconds to show a short video on our 4GB RAM virtual machine. WinRust, a free open-source project written in Rust, did it in half a second and left 600MB more memory free. But it isn’t code-signed, and its roadmap says many features were “not run on a live system.”</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/28/i-tested-a-free-rust-rebuild-of-windows-11s-shell-and-it-ran-up-to-10x-faster-than-microsofts-from-task-manager-to-file-explorer-and-the-taskbar/">I tested a free Rust rebuild of Windows 11&#8217;s shell, and it ran up to 10x faster than Microsoft&#8217;s, from Task Manager to File Explorer and the taskbar</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Hands-on-with-WinRust-Windows-11-with-Rust.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>“It stinks that we don’t have our own model,” a top Microsoft exec once thought, and now Copilot Cowork has five Claude models and none of Microsoft’s</title>
 <link>https://www.windowslatest.com/2026/12/28/it-stinks-that-we-dont-have-our-own-model-a-top-microsoft-exec-once-thought-and-now-copilot-cowork-has-five-claude-models-and-none-of-microsofts/</link>

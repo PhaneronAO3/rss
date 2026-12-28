@@ -4,7 +4,7 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Sun, 27 Dec 2026 18:52:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:34:07 +0000</lastBuildDate>
 <item>
 <title>Publishing Git repos with a static site generator</title>
 <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
@@ -17,38 +17,6 @@ Lovely piece of work by Alex Chan, who migrated <a href="https://alexwlchan.net/
 
 
     <p>Tags: <a href="https://simonwillison.net/tags/git">git</a>, <a href="https://simonwillison.net/tags/open-source">open-source</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Endings and Beginnings</title>
-<link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
-<guid isPermaLink="false">e77162e18a</guid>
-<pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
-<description><![CDATA[<p><strong><a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/">Endings and Beginnings</a></strong></p>
-Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p>
-<p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p>
-<blockquote>
-<p>Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]</p>
-<p>The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.</p>
-<p>Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.</p>
-<p>And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.</p>
-</blockquote>
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/armin-ronacher">armin-ronacher</a>, <a href="https://simonwillison.net/tags/open-source">open-source</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
-<link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
-<guid isPermaLink="false">9a2b9257bc</guid>
-<pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
-<description><![CDATA[<p><a href="https://news.ycombinator.com/item?id=51035138#51072289">My comment</a> on <a href="https://news.ycombinator.com/item?id=51035138">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>
-<p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.</p>
-<p>Now, telling an agent to "restructure that method into a new class, then update the tests and docs and all points that use it" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/technical-debt">technical-debt</a>, <a href="https://simonwillison.net/tags/hacker-news">hacker-news</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a></p>]]></description>
 <enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
 </item>
 <item>
@@ -127,18 +95,6 @@ Datasette Edit (at <a href="https://edit.datasette.io/">edit.datasette.io</a>) p
 
     <p>Tags: <a href="https://simonwillison.net/tags/projects">projects</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a>, <a href="https://simonwillison.net/tags/openrouter">openrouter</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a></p>]]></description>
 <enclosure url="https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Quoting Boris Cherny</title>
-<link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
-<guid isPermaLink="false">41208d1fa5</guid>
-<pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
-<description><![CDATA[<blockquote cite="https://borischerny.com/ai/2026/12/21/software-singularity.html"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href="https://www.youtube.com/watch?v=Ghu6Od2nCuA">100%</a>, and I haven’t written a line by hand in over a year. [...]</p>
-<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our <em>process</em> for iterating and figuring out what to build next.</p></blockquote>
-<p class="cite">&mdash; <a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Boris Cherny</a>, We are entering the software singularity</p>
-
-    <p>Tags: <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a>, <a href="https://simonwillison.net/tags/anthropic">anthropic</a>, <a href="https://simonwillison.net/tags/claude">claude</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/boris-cherny">boris-cherny</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai-assisted-programming">ai-assisted-programming</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
 </item>
 <item>
 <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
@@ -362,18 +318,6 @@ A behind-the-scenes look at how <a href="https://datasette.io/">datasette.io</a>
 <enclosure url="https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg" length="0" type="image/jpeg"/>
 </item>
 <item>
-<title>Quoting Maciej Cegłowski</title>
-<link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
-<guid isPermaLink="false">2f4c864889</guid>
-<pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
-<description><![CDATA[<blockquote cite="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.</p>
-<p>It was hard to argue across this code/text divide without sounding condescending or like a cult member.</p></blockquote>
-<p class="cite">&mdash; <a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm">Maciej Cegłowski</a>, Notes From Atop the AI Summit</p>
-
-    <p>Tags: <a href="https://simonwillison.net/tags/maciej-ceglowski">maciej-ceglowski</a>, <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
 <title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
 <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
 <guid isPermaLink="false">af792b9986</guid>
@@ -457,19 +401,6 @@ Two new plugins for Datasette Advent today:</p>
     
         <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/uv">uv</a></p>]]></description>
 <enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Quoting Hang Xu</title>
-<link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
-<guid isPermaLink="false">1056458171</guid>
-<pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
-<description><![CDATA[<blockquote cite="https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p>
-<p><img alt="Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a single wheel, then two wheels on an axle, then a pink chassis with wheels and no body, then the finished pink sedan. AGILE: a pink skateboard, then a scooter, then a bicycle, then a motorcycle, then the finished pink sedan. AI: a huge lime green car covered in fins, bubble domes, antennae and horns, driven by Homer Simpson - The Homer from The Simpsons - then a smaller pink version with the same excess features, then a pink sedan with just tail fins and an antenna, then the finished pink sedan." src="https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp" /></p>
-<p>Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.</p></blockquote>
-<p class="cite">&mdash; <a href="https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/">Hang Xu</a>, with the perfect illustration of working with coding agents</p>
-
-    <p>Tags: <a href="https://simonwillison.net/tags/coding-agents">coding-agents</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a></p>]]></description>
-<enclosure url="https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp" length="0" type="image/webp"/>
 </item>
 <item>
 <title>llm-openai-via-codex 0.1a1</title>
@@ -578,32 +509,6 @@ Datasette Enrichments provides a way to apply row-by-row transformations to a ta
 <enclosure url="https://static.simonwillison.net/static/2026/enrich-ui.webp" length="0" type="image/webp"/>
 </item>
 <item>
-<title>xkcd 3338: Internet Friends</title>
-<link>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</link>
-<guid isPermaLink="false">d46a5be293</guid>
-<pubDate>Wed, 16 Dec 2026 22:17:40 +0000</pubDate>
-<description><![CDATA[<p><strong><a href="https://xkcd.com/3338/">xkcd 3338: Internet Friends</a></strong></p>
-Today's xkcd is beautiful, and worth spending some time with (it's a long one).
-
-    <p><small></small>Via <a href="https://lobste.rs/s/zxir67/internet_friends">Lobste.rs</a></small></p>
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/internet-history">internet-history</a>, <a href="https://simonwillison.net/tags/xkcd">xkcd</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>California Brown Pelican</title>
-<link>https://simonwillison.net/2026/Dec/16/sighting-420517649/</link>
-<guid isPermaLink="false">9b689884fa</guid>
-<pubDate>Wed, 16 Dec 2026 16:35:00 +0000</pubDate>
-<description><![CDATA[<p><img src="https://static.inaturalist.org/photos/775173386/large.jpg" alt="California Brown Pelican"></p><p><img src="https://static.inaturalist.org/photos/775173409/large.jpg" alt="California Brown Pelican"></p><p><img src="https://static.inaturalist.org/photos/775173444/large.jpg" alt="California Brown Pelican"></p><p><img src="https://static.inaturalist.org/photos/775173481/large.jpg" alt="California Brown Pelican"></p><p>California Brown Pelican, in Pillar Point Harbor, CA, US</p><p>It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.</p>
-<p>International Bird Rescue wrote about this in <a href="https://www.birdrescue.org/a-tough-winter-for-seabirds/">A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds</a>. They have a large number of pelican patients right now, and would <a href="https://www.birdrescue.org/donate/">appreciate your financial support</a>.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/wildlife">wildlife</a></p>]]></description>
-<enclosure url="https://static.inaturalist.org/photos/775173386/large.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
 <title>datasette 1.0a49</title>
 <link>https://simonwillison.net/2026/Dec/16/datasette/</link>
 <guid isPermaLink="false">731d9cb5bf</guid>
@@ -678,23 +583,6 @@ Today's xkcd is beautiful, and worth spending some time with (it's a long one).
 <enclosure url="https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp" length="0" type="image/webp"/>
 </item>
 <item>
-<title>Ask HN: How do I stop getting dumber</title>
-<link>https://simonwillison.net/2026/Dec/15/hn-50906511/</link>
-<guid isPermaLink="false">cfa17a132a</guid>
-<pubDate>Tue, 15 Dec 2026 15:58:40 +0000</pubDate>
-<description><![CDATA[<p><a href="https://news.ycombinator.com/item?id=50906074#50906511">My comment</a> on <a href="https://news.ycombinator.com/item?id=50906074">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curious.</p>
-<p>One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).</p>
-<p>In an interview in the "Coders at Work" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.</p>
-<p>See also "The Law of Leaky Abstractions" by Joel Spolsky: <a href="https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/">https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...</a></p>
-<p>AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example.</p>
-<p>If you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn.</p>
-<p>(Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I <em>suck</em> at that.)</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/joel-spolsky">joel-spolsky</a>, <a href="https://simonwillison.net/tags/brad-fitzpatrick">brad-fitzpatrick</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/hacker-news">hacker-news</a>, <a href="https://simonwillison.net/tags/careers">careers</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
 <title>Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)</title>
 <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
 <guid isPermaLink="false">754744a0f2</guid>
@@ -710,18 +598,6 @@ Today's demo is a feature that I just landed but have not yet released in an alp
 
     <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/sqlite-utils">sqlite-utils</a></p>]]></description>
 <enclosure url="https://img.youtube.com/vi/Dp9qQLwf_u8/maxresdefault.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Quoting Sarah Drasner</title>
-<link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
-<guid isPermaLink="false">b4bcf2dcd9</guid>
-<pubDate>Mon, 14 Dec 2026 23:01:10 +0000</pubDate>
-<description><![CDATA[<blockquote cite="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"><p><strong>AI has changed things</strong>: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]</p>
-<p>You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago.</p></blockquote>
-<p class="cite">&mdash; <a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/">Sarah Drasner</a>, Recalculating How We Use WebAssembly</p>
-
-    <p>Tags: <a href="https://simonwillison.net/tags/sandboxing">sandboxing</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
 </item>
 <item>
 <title>sqlite-utils 4.4</title>

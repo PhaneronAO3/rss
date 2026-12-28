@@ -4,7 +4,7 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Sun, 27 Dec 2026 18:52:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 12:34:07 +0000</lastBuildDate>
 <item>
 <title>Langzeittest mit Burn-On oder Burn-Out: Reichlich fünf Jahre mit dem LG OLED55G19LA als gestresstem PC-Monitor</title>
 <link>https://www.igorslab.de/langzeittest-mit-burn-on-oder-burn-out-reichlich-fuenf-jahre-mit-dem-lg-oled55g19la-als-gestresstem-pc-monitor/</link>
@@ -148,14 +148,6 @@
 <pubDate>Tue, 08 Dec 2026 04:30:31 +0000</pubDate>
 <description><![CDATA[Der Creality Sermoon P1S liefert im Vergleich zum teureren Sermoon P1 bei der Erfassung einer bestückten Soundkarte eine ähnlich gute, in einzelnen tiefer liegenden Bereichen sogar vollständigere Geometrie. Für die hier untersuchten technischen Anwendungen ist er damit die wirtschaftlichere Wahl – sofern die Verarbeitung am PC erfolgt und funktionskritische Maße separat kontrolliert werden. Die Ergebnisse gelten für die beschriebenen Objekte und den verwendeten Arbeitsablauf, nicht als allgemeine Genauigkeitsprüfung.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/ISO-Back-Left.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>ASUS ProArt GR1X RTX Spark im Test – Effizienz, Stärken und Schwächen gegen GeForce, Radeon und Intel Arc Pro auf nur 15 cm</title>
-<link>https://www.igorslab.de/asus-proart-gr1x-rtx-spark-im-test-effizienz-staerken-und-schwaechen-in-der-realen-welt-gegen-geforce-radeon-und-intel-arc-pro/</link>
-<guid isPermaLink="false">690801fd53</guid>
-<pubDate>Mon, 07 Dec 2026 04:30:40 +0000</pubDate>
-<description><![CDATA[Der ASUS ProArt GR1X mit RTX Spark N1X ist ein ungewöhnlich kompakter Rechner für lokale KI-Arbeit: Sein gemeinsamer Speicher kann größere Modelle aufnehmen als der Grafikspeicher vieler einzelner Grafikkarten, und im Test blieb der Energiebedarf des Gesamtsystems vergleichsweise niedrig. Das macht ihn jedoch nicht automatisch schneller oder wirtschaftlicher. Bei kleineren Modellen waren mehrere Workstations flotter, und die hohen ASUS-Listenpreise lassen sich durch Stromersparnis allein kaum rechtfertigen. Wichtigste Fakten Getestet wurde die Ausführung mit 64 GB gemeinsamem LPDDR5X-Speicher unter Windows 11 Pro auf Arm.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/Box-and-Gloves.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

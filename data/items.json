@@ -10740,7 +10740,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/10/gemini_4_logo_wall.png",
 "date": "2026-12-17T11:40:38+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "ab11d41c3f": {
@@ -10776,7 +10776,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg",
 "date": "2026-12-17T09:18:28+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "766510cb23": {
@@ -10800,7 +10800,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
 "date": "2026-12-16T18:35:15+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "92ef7153d9": {
@@ -10812,8 +10812,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/anthropic_claude_head_workers.png",
 "date": "2026-12-16T16:35:58+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Analyse zu Arbeitsmarkt, keine Produktneuheit"
 },
 "3d2c605492": {
 "feed": "the-decoder",
@@ -10836,8 +10836,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2025/03/AI-scientist-2-title.png",
 "date": "2026-12-16T14:57:16+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Studie/Skandal um fragwürdige Fachartikel"
 },
 "3fc93cc4e5": {
 "feed": "google-ai",
@@ -10848,7 +10848,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
 "date": "2026-12-16T16:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "9dd94d81d7": {
@@ -10860,7 +10860,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
 "date": "2026-12-15T18:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "58f468d473": {
@@ -10872,7 +10872,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
 "date": "2026-12-15T17:30:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "211baeb794": {
@@ -10884,8 +10884,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
 "date": "2026-12-15T15:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Studie/Datenanalyse, keine neue Funktion"
 },
 "7b3cfcfd82": {
 "feed": "google-ai",
@@ -10896,8 +10896,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
 "date": "2026-12-15T14:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Studie/Datenauswertung, keine neue Funktion"
 },
 "5b9c740f7b": {
 "feed": "google-ai",
@@ -10908,7 +10908,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
 "date": "2026-12-10T17:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "a44b52728e": {
@@ -10920,7 +10920,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
 "date": "2026-12-10T17:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "0282b6deeb": {
@@ -10932,7 +10932,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
 "date": "2026-12-10T17:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "158e99bc5d": {
@@ -10944,8 +10944,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
 "date": "2026-12-10T16:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Kooperation, Firmenstrategie, keine neue Funktion"
 },
 "cc95453fb6": {
 "feed": "google-ai",
@@ -10956,7 +10956,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
 "date": "2026-12-09T22:30:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "e7e2e2a88c": {
@@ -10968,8 +10968,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
 "date": "2026-12-09T17:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Politikprojekt, unklar, im Zweifel aussortiert"
 },
 "5ba7aebf0b": {
 "feed": "google-ai",
@@ -10980,7 +10980,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
 "date": "2026-12-08T17:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "d9231a0098": {
@@ -10992,7 +10992,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
 "date": "2026-12-08T17:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "7b6648111f": {
@@ -11004,8 +11004,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
 "date": "2026-12-07T18:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Kursankündigung, keine neue Funktion"
 },
 "b3f72d7496": {
 "feed": "google-ai",
@@ -11016,7 +11016,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
 "date": "2026-12-03T18:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "9cfcb10bbf": {
@@ -11028,8 +11028,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
 "date": "2026-12-03T17:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Monatsrückblick"
 },
 "dfdf1aaaff": {
 "feed": "google-ai",
@@ -11040,7 +11040,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
 "date": "2026-12-03T14:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "56b2a134c7": {
@@ -11052,8 +11052,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
 "date": "2026-11-30T17:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Interview/Debatte über Folgen"
 },
 "597c065f30": {
 "feed": "google-ai",
@@ -11064,7 +11064,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
 "date": "2026-11-30T15:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "2979142b60": {
@@ -11076,8 +11076,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
 "date": "2026-11-24T16:00:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Firmenpartnerschaft, keine neue Funktion"
 },
 "97f1c44ab5": {
 "feed": "simonwillison",
@@ -11088,7 +11088,7 @@
 "img": "https://static.simonwillison.net/static/2026/enrich-ui.webp",
 "date": "2026-12-16T23:54:15+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "d46a5be293": {
@@ -11100,8 +11100,8 @@
 "img": "",
 "date": "2026-12-16T22:17:40+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": "",
+"decision": "drop",
+"reason": "Comic-Verweis, kaum Nachrichtenwert, KI-Bezug",
 "img_tried": true
 },
 "9b689884fa": {
@@ -11113,8 +11113,8 @@
 "img": "https://static.inaturalist.org/photos/775173386/large.jpg",
 "date": "2026-12-16T16:35:00+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "Meldung klingt nach schlechten Nachrichten, unklar"
 },
 "731d9cb5bf": {
 "feed": "simonwillison",
@@ -11125,7 +11125,7 @@
 "img": "",
 "date": "2026-12-16T05:30:37+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11138,7 +11138,7 @@
 "img": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg",
 "date": "2026-12-15T23:54:07+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11151,7 +11151,7 @@
 "img": "",
 "date": "2026-12-15T22:58:14+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11164,7 +11164,7 @@
 "img": "",
 "date": "2026-12-15T22:50:58+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11177,7 +11177,7 @@
 "img": "https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp",
 "date": "2026-12-15T22:27:05+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "cfa17a132a": {
@@ -11189,8 +11189,8 @@
 "img": "",
 "date": "2026-12-15T15:58:40+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": "",
+"decision": "drop",
+"reason": "Meinungsbeitrag, kein Nachrichtenwert",
 "img_tried": true
 },
 "754744a0f2": {
@@ -11202,7 +11202,7 @@
 "img": "https://img.youtube.com/vi/Dp9qQLwf_u8/maxresdefault.jpg",
 "date": "2026-12-14T23:52:55+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11215,8 +11215,8 @@
 "img": "",
 "date": "2026-12-14T23:01:10+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
-"reason": "",
+"decision": "drop",
+"reason": "KI-Zitat/Meinung",
 "img_tried": true
 },
 "b533b95842": {
@@ -11228,7 +11228,7 @@
 "img": "",
 "date": "2026-12-14T22:41:58+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11241,7 +11241,7 @@
 "img": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
 "date": "2026-12-13T23:45:15+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11254,7 +11254,7 @@
 "img": "https://static.simonwillison.net/static/2026/triptych.jpg",
 "date": "2026-12-13T22:16:51+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "86beb86caa": {
@@ -11266,7 +11266,7 @@
 "img": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg",
 "date": "2026-12-12T23:54:53+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11279,7 +11279,7 @@
 "img": "",
 "date": "2026-12-12T23:35:39+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11292,7 +11292,7 @@
 "img": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
 "date": "2026-12-11T23:52:35+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11305,7 +11305,7 @@
 "img": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
 "date": "2026-12-11T22:30:41+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "2b8f455b04": {
@@ -11317,7 +11317,7 @@
 "img": "",
 "date": "2026-12-11T21:16:05+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11330,7 +11330,7 @@
 "img": "",
 "date": "2026-12-11T08:30:19+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11343,7 +11343,7 @@
 "img": "https://img.youtube.com/vi/cHWTj4e5B2Q/maxresdefault.jpg",
 "date": "2026-12-10T23:29:13+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11356,7 +11356,7 @@
 "img": "",
 "date": "2026-12-10T23:17:18+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11382,7 +11382,7 @@
 "img": "https://static.simonwillison.net/static/2026/karaoke-snake.webp",
 "date": "2026-12-10T01:39:20+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "9fa88b0005": {
@@ -11394,7 +11394,7 @@
 "img": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg",
 "date": "2026-12-09T23:56:27+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11407,7 +11407,7 @@
 "img": "",
 "date": "2026-12-09T22:58:54+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11420,7 +11420,7 @@
 "img": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp",
 "date": "2026-12-09T22:49:53+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "af55bb8f21": {
@@ -11432,7 +11432,7 @@
 "img": "",
 "date": "2026-12-09T05:52:48+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -11445,7 +11445,7 @@
 "img": "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp",
 "date": "2026-12-09T04:01:29+00:00",
 "seen": "2026-12-17T12:11:39.183115+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "00ec8c35b4": {
@@ -12102,7 +12102,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/Pi-1-Robot-Cutting.png",
 "date": "2026-12-17T14:44:45+00:00",
 "seen": "2026-12-17T14:46:41.679413+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "4e30f67cd3": {
@@ -12126,8 +12126,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
 "date": "2026-12-17T14:00:00+00:00",
 "seen": "2026-12-17T14:46:41.679413+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "Rückblick, keine neue Funktion"
 },
 "08803f1e53": {
 "feed": "eos",
@@ -13149,7 +13149,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/07/claude_logo.png",
 "date": "2026-12-17T19:50:05+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "a6adc9526e": {
@@ -13173,7 +13173,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/anthropic_bio_engineering_ai_agents.png",
 "date": "2026-12-17T18:20:41+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "d188e9d4e6": {
@@ -13185,7 +13185,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/06/google_logo_wall-2.png",
 "date": "2026-12-17T17:00:10+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "aea1930a9f": {
@@ -13197,8 +13197,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/ckaude_mhs_robots.png",
 "date": "2026-12-17T16:50:20+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Firmenstrategie/Standard, keine neue Funktion"
 },
 "0996daade8": {
 "feed": "the-decoder",
@@ -13209,8 +13209,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_hardware.png",
 "date": "2026-12-17T16:32:32+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "Verspätung wegen Lieferproblemen, Firmenmeldung"
 },
 "74d1a62374": {
 "feed": "the-decoder",
@@ -13221,7 +13221,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/ai_shakespeare.jpg",
 "date": "2026-12-17T15:15:59+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "8ca7e6a2c9": {
@@ -13233,7 +13233,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
 "date": "2026-12-17T17:00:00+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "9e1d04a3ab": {
@@ -13245,7 +13245,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
 "date": "2026-12-17T17:00:00+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "f7236e20c7": {
@@ -13270,7 +13270,7 @@
 "img": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp",
 "date": "2026-12-17T22:32:19+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -13283,7 +13283,7 @@
 "img": "https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg",
 "date": "2026-12-17T21:14:21+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "de1e37fa47": {
@@ -13295,7 +13295,7 @@
 "img": "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp",
 "date": "2026-12-17T01:02:01+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "9bb7949551": {
@@ -13307,7 +13307,7 @@
 "img": "",
 "date": "2026-12-17T00:42:42+00:00",
 "seen": "2026-12-18T04:45:58.767495+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -15921,7 +15921,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/meta_muse_glimmer.png",
 "date": "2026-12-19T09:26:53+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "0ee9ce3f6c": {
@@ -15933,8 +15933,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
 "date": "2026-12-19T08:40:32+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Benchmark-Meldung, kein neues Modell oder Tipp"
 },
 "a97ca3f53e": {
 "feed": "the-decoder",
@@ -15957,7 +15957,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/google_gemini_helium.png",
 "date": "2026-12-18T18:14:29+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "070bd67d8c": {
@@ -15969,7 +15969,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
 "date": "2026-12-18T17:10:37+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "98ac27df68": {
@@ -15993,8 +15993,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
 "date": "2026-12-18T13:06:46+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Studie, weder neues Modell noch Tipp"
 },
 "8a6b12de03": {
 "feed": "the-decoder",
@@ -16005,7 +16005,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/06/meta_logo.png",
 "date": "2026-12-18T11:05:32+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "7df30545a1": {
@@ -16017,7 +16017,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
 "date": "2026-12-18T11:00:29+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "82bb151d41": {
@@ -16029,8 +16029,8 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
 "date": "2026-12-18T16:00:00+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Jahresrückblick, kein neues Modell"
 },
 "af792b9986": {
 "feed": "simonwillison",
@@ -16041,7 +16041,7 @@
 "img": "https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg",
 "date": "2026-12-18T21:31:00+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -16054,7 +16054,7 @@
 "img": "",
 "date": "2026-12-18T19:58:31+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -16067,7 +16067,7 @@
 "img": "",
 "date": "2026-12-18T19:54:46+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -16080,7 +16080,7 @@
 "img": "",
 "date": "2026-12-18T17:30:39+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -16093,7 +16093,7 @@
 "img": "",
 "date": "2026-12-18T15:33:37+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -16106,8 +16106,8 @@
 "img": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
 "date": "2026-12-18T08:03:51+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Meinungszitat, keine Neuerung"
 },
 "12a9f51031": {
 "feed": "simonwillison",
@@ -16118,7 +16118,7 @@
 "img": "",
 "date": "2026-12-18T07:10:13+00:00",
 "seen": "2026-12-19T09:50:11.252751+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -16551,7 +16551,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_skydive.png",
 "date": "2026-12-19T14:28:32+00:00",
 "seen": "2026-12-19T15:25:46.569357+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "4b9c81daeb": {
@@ -16563,7 +16563,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/07/anthropic_logoreihe.png",
 "date": "2026-12-19T14:10:22+00:00",
 "seen": "2026-12-19T15:25:46.569357+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "9ede469a57": {
@@ -16611,8 +16611,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
 "date": "2026-12-19T11:31:45+00:00",
 "seen": "2026-12-19T15:25:46.569357+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Firmenstrategie und Einschränkung, keine neue Funktion"
 },
 "84017d2bdd": {
 "feed": "universetoday",
@@ -18351,8 +18351,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_logo_wall-2.png",
 "date": "2026-12-20T13:45:05+00:00",
 "seen": "2026-12-21T08:59:34.345122+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Forschungsbericht, kein neues Modell oder Tipp"
 },
 "28c0586a2b": {
 "feed": "the-decoder",
@@ -18375,8 +18375,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/lawrence_Cambridge-University.png",
 "date": "2026-12-20T11:42:11+00:00",
 "seen": "2026-12-21T08:59:34.345122+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Interview/Meinung"
 },
 "dd3f0f4d05": {
 "feed": "the-decoder",
@@ -18387,8 +18387,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/agent_mess_single_agent.png",
 "date": "2026-12-20T11:27:42+00:00",
 "seen": "2026-12-21T08:59:34.345122+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Studie, weder neues Modell noch Tipp"
 },
 "898c4301a3": {
 "feed": "the-decoder",
@@ -18399,8 +18399,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/07/chatgpt_math_classroom.png",
 "date": "2026-12-20T10:56:08+00:00",
 "seen": "2026-12-21T08:59:34.345122+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Behauptung/Analyse, kein neues Modell"
 },
 "259de078cb": {
 "feed": "the-decoder",
@@ -18423,8 +18423,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/10/anthropic_cybersecurity.png",
 "date": "2026-12-20T09:24:20+00:00",
 "seen": "2026-12-21T08:59:34.345122+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Studie, weder neues Modell noch Tipp"
 },
 "3099645ac2": {
 "feed": "simonwillison",
@@ -18435,7 +18435,7 @@
 "img": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
 "date": "2026-12-20T22:50:17+00:00",
 "seen": "2026-12-21T08:59:34.345122+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -18448,7 +18448,7 @@
 "img": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
 "date": "2026-12-19T23:56:01+00:00",
 "seen": "2026-12-21T08:59:34.345122+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -18461,8 +18461,8 @@
 "img": "",
 "date": "2026-12-19T21:53:24+00:00",
 "seen": "2026-12-21T08:59:34.345122+00:00",
-"decision": null,
-"reason": "",
+"decision": "drop",
+"reason": "KI-Meinungszitat",
 "img_tried": true
 },
 "4f2e52bed5": {
@@ -20145,7 +20145,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/opus_sonnet_56.png",
 "date": "2026-12-21T20:48:47+00:00",
 "seen": "2026-12-21T22:03:50.204788+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "4ba8672913": {
@@ -20169,8 +20169,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/poker_ai.png",
 "date": "2026-12-21T18:34:59+00:00",
 "seen": "2026-12-21T22:03:50.204788+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Leistungsbericht, kein Modellstart oder Tipp"
 },
 "2963eba693": {
 "feed": "the-decoder",
@@ -20181,8 +20181,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
 "date": "2026-12-21T17:16:46+00:00",
 "seen": "2026-12-21T22:03:50.204788+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Regulierung und Politik"
 },
 "f18cf556b7": {
 "feed": "the-decoder",
@@ -20193,7 +20193,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_matrix_glitch.png",
 "date": "2026-12-21T16:59:31+00:00",
 "seen": "2026-12-21T22:03:50.204788+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "9c7f778e6f": {
@@ -20205,7 +20205,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/gpt-ada_critterz.png",
 "date": "2026-12-21T16:28:23+00:00",
 "seen": "2026-12-21T22:03:50.204788+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "ede685a46e": {
@@ -20229,8 +20229,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/chip_flowers.png",
 "date": "2026-12-21T12:57:04+00:00",
 "seen": "2026-12-21T22:03:50.204788+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Vorfall, kein neues Modell oder Tipp"
 },
 "d8a6e6f9cd": {
 "feed": "the-decoder",
@@ -20253,7 +20253,7 @@
 "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
 "date": "2026-12-21T16:00:00+00:00",
 "seen": "2026-12-21T22:03:50.204788+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "802fe76aca": {
@@ -20265,7 +20265,7 @@
 "img": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
 "date": "2026-12-21T20:27:51+00:00",
 "seen": "2026-12-21T22:03:50.204788+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -21346,7 +21346,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
 "date": "2026-12-22T09:33:55+00:00",
 "seen": "2026-12-22T11:34:16.795996+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "e16ca3c9ab": {
@@ -21358,8 +21358,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/cherny_anthropc_head.png",
 "date": "2026-12-22T08:59:04+00:00",
 "seen": "2026-12-22T11:34:16.795996+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Debatte/Meinung zu Folgen"
 },
 "4d58446d64": {
 "feed": "the-decoder",
@@ -21382,7 +21382,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
 "date": "2026-12-22T05:47:09+00:00",
 "seen": "2026-12-22T11:34:16.795996+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "74d55e9b0c": {
@@ -21394,7 +21394,7 @@
 "img": "",
 "date": "2026-12-21T23:59:32+00:00",
 "seen": "2026-12-22T11:34:16.795996+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -21407,7 +21407,7 @@
 "img": "https://static.simonwillison.net/static/2026/claude-audio.webp",
 "date": "2026-12-21T23:47:39+00:00",
 "seen": "2026-12-22T11:34:16.795996+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "20cdd8f587": {
@@ -22510,8 +22510,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
 "date": "2026-12-22T18:41:55+00:00",
 "seen": "2026-12-22T20:25:34.936798+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Firmenanalyse, kein neues Modell"
 },
 "65f055f055": {
 "feed": "the-decoder",
@@ -22522,7 +22522,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/07/openai_red_Logo.png",
 "date": "2026-12-22T17:36:10+00:00",
 "seen": "2026-12-22T20:25:34.936798+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "29150994d6": {
@@ -22546,8 +22546,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/amazon_instinct.jpg",
 "date": "2026-12-22T13:58:21+00:00",
 "seen": "2026-12-22T20:25:34.936798+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Geschäftsmeldung, Firmenstrategie"
 },
 "3b00c45aff": {
 "feed": "the-decoder",
@@ -22558,7 +22558,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/06/kimi_logo.png",
 "date": "2026-12-22T11:34:59+00:00",
 "seen": "2026-12-22T20:25:34.936798+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "e7e483aaf8": {
@@ -23756,8 +23756,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
 "date": "2026-12-23T08:15:56+00:00",
 "seen": "2026-12-23T11:27:40.828446+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Forschungsanalyse, kein neues Modell"
 },
 "41208d1fa5": {
 "feed": "simonwillison",
@@ -23768,8 +23768,8 @@
 "img": "",
 "date": "2026-12-23T10:29:47+00:00",
 "seen": "2026-12-23T11:27:40.828446+00:00",
-"decision": null,
-"reason": "",
+"decision": "drop",
+"reason": "KI-Zitat zu Codeanteil, keine Neuerung",
 "img_tried": true
 },
 "3e45609ad1": {
@@ -23781,7 +23781,7 @@
 "img": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
 "date": "2026-12-22T23:58:27+00:00",
 "seen": "2026-12-23T11:27:40.828446+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -23794,7 +23794,7 @@
 "img": "",
 "date": "2026-12-22T23:57:20+00:00",
 "seen": "2026-12-23T11:27:40.828446+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -23807,7 +23807,7 @@
 "img": "",
 "date": "2026-12-22T23:53:09+00:00",
 "seen": "2026-12-23T11:27:40.828446+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -23820,7 +23820,7 @@
 "img": "",
 "date": "2026-12-22T23:49:26+00:00",
 "seen": "2026-12-23T11:27:40.828446+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -23833,7 +23833,7 @@
 "img": "",
 "date": "2026-12-21T04:55:00+00:00",
 "seen": "2026-12-23T11:27:40.828446+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -24633,8 +24633,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
 "date": "2026-12-23T14:42:09+00:00",
 "seen": "2026-12-23T19:57:45.662818+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Forschung, kein neues Modell oder Tipp"
 },
 "49f877941f": {
 "feed": "the-decoder",
@@ -24645,7 +24645,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/google_music_tools.jpg",
 "date": "2026-12-23T13:57:59+00:00",
 "seen": "2026-12-23T19:57:45.662818+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "5220a0a433": {
@@ -24657,8 +24657,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/07/china_flag_visual-2.png",
 "date": "2026-12-23T11:53:16+00:00",
 "seen": "2026-12-23T19:57:45.662818+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Politik und Förderung"
 },
 "d0004cb994": {
 "feed": "eos",
@@ -25117,8 +25117,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_logo_wall-2.png",
 "date": "2026-12-24T09:31:58+00:00",
 "seen": "2026-12-24T11:27:50.063153+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Regulierung und Politik"
 },
 "96cd1c79b7": {
 "feed": "the-decoder",
@@ -25141,7 +25141,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_chatgpt-3.png",
 "date": "2026-12-24T08:29:06+00:00",
 "seen": "2026-12-24T11:27:50.063153+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "8bad20858a": {
@@ -25153,7 +25153,7 @@
 "img": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
 "date": "2026-12-23T23:55:15+00:00",
 "seen": "2026-12-24T11:27:50.063153+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -25658,7 +25658,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/claude_code_dog.png",
 "date": "2026-12-24T13:45:33+00:00",
 "seen": "2026-12-24T19:58:40.324246+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "c66b796ca7": {
@@ -25670,7 +25670,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/google_gemini_helium.png",
 "date": "2026-12-24T11:37:27+00:00",
 "seen": "2026-12-24T19:58:40.324246+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "84b0548688": {
@@ -25941,8 +25941,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
 "date": "2026-12-25T10:15:53+00:00",
 "seen": "2026-12-25T11:30:22.939299+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Studie, keine neue Funktion"
 },
 "5a84f2c521": {
 "feed": "the-decoder",
@@ -25953,7 +25953,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
 "date": "2026-12-25T09:20:41+00:00",
 "seen": "2026-12-25T11:30:22.939299+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "dcc8155e27": {
@@ -25965,8 +25965,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
 "date": "2026-12-25T08:00:10+00:00",
 "seen": "2026-12-25T11:30:22.939299+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Benchmark-Studie"
 },
 "c82b83cbe2": {
 "feed": "simonwillison",
@@ -25977,7 +25977,7 @@
 "img": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
 "date": "2026-12-24T22:58:15+00:00",
 "seen": "2026-12-25T11:30:22.939299+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -26362,7 +26362,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
 "date": "2026-12-25T19:06:47+00:00",
 "seen": "2026-12-25T19:49:39.854552+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "e046774534": {
@@ -26374,7 +26374,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
 "date": "2026-12-25T18:27:28+00:00",
 "seen": "2026-12-25T19:49:39.854552+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "d718765a02": {
@@ -26398,8 +26398,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
 "date": "2026-12-25T14:05:20+00:00",
 "seen": "2026-12-25T19:49:39.854552+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Erklärung zu Datenschutz, keine neue Funktion"
 },
 "3ea188d089": {
 "feed": "simonwillison",
@@ -26410,7 +26410,7 @@
 "img": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
 "date": "2026-12-25T15:45:33+00:00",
 "seen": "2026-12-25T19:49:39.854552+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "03cb349e16": {
@@ -26422,7 +26422,7 @@
 "img": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
 "date": "2026-12-25T11:31:54+00:00",
 "seen": "2026-12-25T19:49:39.854552+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -26720,7 +26720,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
 "date": "2026-12-26T10:19:36+00:00",
 "seen": "2026-12-26T10:58:06.598205+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "bcd805dab4": {
@@ -26744,7 +26744,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/09/tencent_Logo.png",
 "date": "2026-12-26T09:48:43+00:00",
 "seen": "2026-12-26T10:58:06.598205+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "b299d12239": {
@@ -26756,7 +26756,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
 "date": "2026-12-26T09:34:13+00:00",
 "seen": "2026-12-26T10:58:06.598205+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "029cb2c672": {
@@ -26780,8 +26780,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
 "date": "2026-12-26T07:51:33+00:00",
 "seen": "2026-12-26T10:58:06.598205+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Benchmark-Studie"
 },
 "1cfda80c05": {
 "feed": "the-decoder",
@@ -26792,8 +26792,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/cale_qwen.jpg",
 "date": "2026-12-26T07:39:37+00:00",
 "seen": "2026-12-26T10:58:06.598205+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Forschungsprojekt, kein neues Modell"
 },
 "5f686e9c30": {
 "feed": "simonwillison",
@@ -27196,7 +27196,7 @@
 "img": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp",
 "date": "2026-12-25T08:57:27+00:00",
 "seen": "2026-12-26T18:51:32.036708+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "4d2362df88": {
@@ -27507,8 +27507,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/09/openai_math_solutions.png",
 "date": "2026-12-27T10:21:24+00:00",
 "seen": "2026-12-27T11:09:13.622459+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Behauptung, Analyse statt neuer Funktion"
 },
 "ad2c52a52b": {
 "feed": "the-decoder",
@@ -27519,7 +27519,7 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
 "date": "2026-12-27T09:54:10+00:00",
 "seen": "2026-12-27T11:09:13.622459+00:00",
-"decision": null,
+"decision": "keep",
 "reason": ""
 },
 "e3ec039690": {
@@ -27531,8 +27531,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/pangram_logo.png",
 "date": "2026-12-27T09:23:42+00:00",
 "seen": "2026-12-27T11:09:13.622459+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Detektor-Test, keine neue Funktion"
 },
 "425a980a82": {
 "feed": "universetoday",
@@ -28097,8 +28097,8 @@
 "img": "https://the-decoder.de/wp-content/uploads/2026/12/neural_networks_humor.png",
 "date": "2026-12-27T14:01:44+00:00",
 "seen": "2026-12-27T18:51:55.266799+00:00",
-"decision": null,
-"reason": ""
+"decision": "drop",
+"reason": "KI-Studie"
 },
 "b2694981ac": {
 "feed": "the-decoder",
@@ -28121,7 +28121,7 @@
 "img": "",
 "date": "2026-12-27T12:25:25+00:00",
 "seen": "2026-12-27T18:51:55.266799+00:00",
-"decision": null,
+"decision": "keep",
 "reason": "",
 "img_tried": true
 },
@@ -28134,8 +28134,8 @@
 "img": "",
 "date": "2026-12-27T11:54:04+00:00",
 "seen": "2026-12-27T18:51:55.266799+00:00",
-"decision": null,
-"reason": "",
+"decision": "drop",
+"reason": "KI-Jahresrückblick, Meinung",
 "img_tried": true
 },
 "9a2b9257bc": {
@@ -28147,8 +28147,8 @@
 "img": "",
 "date": "2026-12-27T10:05:56+00:00",
 "seen": "2026-12-27T18:51:55.266799+00:00",
-"decision": null,
-"reason": "",
+"decision": "drop",
+"reason": "Interview und KI-Meinung",
 "img_tried": true
 },
 "c8c42aa165": {
@@ -28160,6 +28160,805 @@
 "img": "https://www.universetoday.com/article_images/niac-2026-phase-2-carr_20261227_131102.webp",
 "date": "2026-12-27T13:11:16+00:00",
 "seen": "2026-12-27T18:51:55.266799+00:00",
+"decision": "keep",
+"reason": ""
+},
+"a5607a8eae": {
+"feed": "pcgamer",
+"title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
+"link": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
+"html": "<div class=\"product star-deal\"><a data-dimension112=\"e0508a62-f23d-11f1-a234-6587e75a488f\" data-action=\"Star Deal Block\" data-label=\"AMD Radeon RX 9070 GREAMD's previously China-only mid-range card felt like sweet relief when it launched earlier this year with a $549 MSRP, although it's much pricier these days. Still, it's got 86% the performance of the RX 9070 proper—and can occasionally be found on discount while its mid-range competition soars to the moon. Amid a barren year for GPUs, it's pretty much the only pick.Key specs: 3072 shaders | 2920 MHz boost | 12 GB GDDR6\" data-dimension48=\"AMD Radeon RX 9070 GREAMD's previously China-only mid-range card felt like sweet relief when it launched earlier this year with a $549 MSRP, although it's much pricier these days. Still, it's got 86% the performance of the RX 9070 proper—and can occasionally be found on discount while its mid-range competition soars to the moon. Amid a barren year for GPUs, it's pretty much the only pick.Key specs: 3072 shaders | 2920 MHz boost | 12 GB GDDR6\" data-dimension25=\"$\" href=\"https://www.pcgamer.com/hardware/graphics-cards/amd-radeon-rx-9070-gre-review-acer-nitro/\" target=\"_blank\" rel=\"nofollow\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' style=\"max-width:800px;\"><p class=\"vanilla-image-block\" style=\"padding-top:100.00%;\"><img id=\"YerBVSP9VurNFAKwqiUnXn\" name=\"gigabyte_radeon_rx_9070_gre_graphics_card\" caption=\"\" alt=\"\" src=\"https://cdn.mos.cms.futurecdn.net/YerBVSP9VurNFAKwqiUnXn-1920-80.jpg\" mos=\"\" align=\"middle\" fullscreen=\"\" width=\"800\" height=\"800\" attribution=\"\" endorsement=\"\" credit=\"\" class=\"\" /></p></div></div></figure></a><div><span class=\"product__star-deal-label\">Best GPU 2026</span><p><strong>AMD Radeon RX 9070 GRE</strong><br />AMD's previously China-only mid-range card felt like sweet relief when it launched earlier this year with a $549 MSRP, although it's much pricier these days. Still, it's got 86% the performance of the RX 9070 proper—and can occasionally be found on discount while its mid-range competition soars to the moon. Amid a barren year for GPUs, it's pretty much the only pick.</p><p><strong>Key specs: 3072 shaders | 2920 MHz boost | 12 GB GDDR6</strong></p></div></div><a href=\"https://www.pcgamer.com/hardware/graphics-cards/amd-radeon-rx-9070-gre-review-acer-nitro/\" target=\"_blank\" class=\"button button--large button--secondary\">Read our full review</a><div data-widget-type=\"review\" data-widget-title=\"\" data-model-name=\"AMD Radeon RX 9070 GRE\"></div><p>Let's face it, 2026 has been a year to forget for graphics cards. Nvidia gave us precisely zero new consumer GPUs to play with this year, as the RTX 50-series hits middle age and the rumoured <a href=\"https://www.pcgamer.com/hardware/graphics-cards/schrodingers-gpu-set-for-an-early-2027-release-as-the-dead-alive-24-gb-rtx-5080-super-box-is-shaken-once-more/\" target=\"_blank\">Super refresh models are still AWOL</a>. And the <a href=\"https://www.pcgamer.com/hardware/graphics-cards/graphics-card-wholesale-prices-are-on-the-rise-once-again-in-china-so-its-time-to-brace-yourself-for-even-more-gpu-pricing-pain/\" target=\"_blank\">massive price increases</a> across the market, affecting Nvidia, AMD, and Intel alike, have made GPU shopping a painful experience. But the <a href=\"https://www.pcgamer.com/hardware/graphics-cards/amd-radeon-rx-9070-gre-review-acer-nitro/\" target=\"_blank\">AMD Radeon RX 9070 GRE</a> bucked the trend upon its worldwide release in June—at least for a while, anyway.</p><div  class=\"fancy-box\"><div class=\"fancy_box-title\">Gear of the Year</div><div class=\"fancy_box_body\"><figure class=\"van-image-figure \"  ><div class='image-full-width-wrapper'><div class='image-widthsetter' ><p class=\"vanilla-image-block\" style=\"padding-top:56.25%;\"><img id=\"cX9d7gHsx6BYt22XpFqbMA\" name=\"PCG HOTY 2026 1920x1080\" caption=\"\" alt=\"A custom Hardware of the Year 2026 PC Gamer award image.\" src=\"https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png\" mos=\"\" link=\"\" align=\"\" fullscreen=\"\" width=\"\" height=\"\" attribution=\"\" endorsement=\"\" class=\"pinterest-pin-exclude\" /></p></div></div><figcaption itemprop=\"caption description\" class=\"\"><span class=\"credit\" itemprop=\"copyrightHolder\">(Image credit: Future)</span></figcaption></figure><p class=\"fancy-box__body-text\"><strong>Check out more of the year's best tech in our </strong><a data-analytics-id=\"inline-link\" href=\"https://www.pcgamer.com/tag/hardware-awards-2026/\" target=\"_blank\"><strong>PC Gamer Hardware Awards 2026</strong></a><strong> coverage.</strong></p></div></div><p>With an MSRP of $549, it looked like AMD was going straight to bat with a mid-range card for <em>actual </em>mid-range prices, even if retailer markups were certain to arrive after it hit the shelves. And for a while, the RX 9070 GRE could be found for around the $550 to $600 mark, while its bigger brother, the <a href=\"https://www.pcgamer.com/hardware/graphics-cards/xfx-swift-radeon-rx-9070-oc-review/\" target=\"_blank\">RX 9070</a> proper, soared off into $750+ territory. Making the cut-down version a canny buy for those looking for proper performance for less than ludicrous sums.</p><p>The RX 9070 GRE might be a chopped-down variant of our <a href=\"https://www.pcgamer.com/the-best-graphics-cards/\" target=\"_blank\">best overall graphics card pick</a>, but it's still got enough grunt to make a very good case for itself. 3072 shaders, 48 CUs, and 12 GB of GDDR6 (albeit over a 192-bit bus) means it's got enough power to give the <a href=\"https://www.pcgamer.com/hardware/graphics-cards/nvidia-geforce-rtx-5060-ti-16-gb-review-palit-infinity-3/\" target=\"_blank\">RTX 5060 Ti 16 GB</a> a good kicking in the gaming benchmarks, and it can trade blows with the <a href=\"https://www.pcgamer.com/hardware/graphics-cards/nvidia-rtx-5070-founders-edition-review/\" target=\"_blank\">RTX 5070</a> more often than you might think.</p><div class=\"vizualizer-embed\"><style>@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper *, #fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper *:before, #fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper *:after, #fv-chart-1780405023983-hlhuk75et-slideshow *, #fv-chart-1780405023983-hlhuk75et-slideshow *:before, #fv-chart-1780405023983-hlhuk75et-slideshow *:after {box-sizing: border-box !important; margin: 0; padding: 0; border: 0;font-size: 100%; font: inherit; vertical-align: baseline;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper, #fv-chart-1780405023983-hlhuk75et-slideshow { font-family: 'Open Sans', sans-serif !important; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper {position: relative !important; overflow: visible !important;--riv-primary: #E33235;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-inner-wrapper {color: #1F2937 !important; background-color: #ededed !important;padding: 1.5rem 1.5rem 2rem !important; border-radius: 0.5rem !important;box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;margin: 1rem 0 !important; display: flex !important; flex-direction: column !important;overflow: hidden !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-inner-wrapper.fv-no-header.fv-is-image-compare {padding-top: 0 !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper.fv-full-bleed {width: 100vw !important;margin-left: calc(50% - 50vw) !important;}body {overflow-x: clip !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper.fv-full-bleed .fv-inner-wrapper {padding: 0 !important;border-radius: 0 !important;box-shadow: none !important;margin: 0 !important;background-color: transparent !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-inner-wrapper.fv-is-shop-the-look {padding: 0 !important;border-radius: 0 !important;box-shadow: none !important;margin: 0 !important;background-color: transparent !important;}#fv-chart-1780405023983-hlhuk75et-slideshow {position: relative !important;width: 100% !important;margin: 1rem 0 !important;--riv-primary: #E33235;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-slides-wrapper {position: relative !important;width: 100% !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-slide {width: 100% !important;animation: fv-fade-in 0.3s ease-in-out;}@keyframes fv-fade-in {from { opacity: 0; }to { opacity: 1; }}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-slideshow-nav-row {position: relative !important;display: flex !important;justify-content: space-between !important;align-items: center !important;padding: 0 0 16px 0 !important;width: 100% !important;z-index: 20 !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-nav-btn {background-color: var(--riv-primary) !important;color: #ffffff !important;border: none !important;border-radius: 4px !important;padding: 8px 16px !important;font-size: 14px !important;font-weight: 700 !important;cursor: pointer !important;display: flex !important;align-items: center !important;justify-content: center !important;gap: 6px !important;transition: opacity 0.2s, background-color 0.2s !important;height: 36px !important;text-transform: none !important;box-shadow: 0 1px 2px rgba(0,0,0,0.1) !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-nav-btn svg {width: 18px !important;height: 18px !important;stroke-width: 3px !important;filter: none !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-nav-btn:hover {opacity: 0.9 !important;transform: translateY(-1px) !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-nav-btn.disabled {background-color: #E5E7EB !important;color: #9CA3AF !important;cursor: default !important;pointer-events: none !important;box-shadow: none !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-slide-counter {font-family: 'Poppins', sans-serif !important;font-size: 14px !important;font-weight: 600 !important;color: #374151 !important;text-align: center !important;min-width: 40px !important;background-color: rgba(255,255,255,0.8) !important;padding: 2px 8px !important;border-radius: 10px !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-slideshow-select {position: absolute !important;top: 10px !important;right: 10px !important;z-index: 20 !important;appearance: none !important;-webkit-appearance: none !important;-moz-appearance: none !important;background-color: white !important;border: 1px solid #d1d5db !important;color: #1F2937 !important;font-family: 'Open Sans', sans-serif !important;font-size: 14px !important;font-weight: 600 !important;padding: 6px 32px 6px 12px !important;border-radius: 4px !important;cursor: pointer !important;box-shadow: 0 1px 2px rgba(0,0,0,0.05) !important;background-image: url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e\") !important;background-position: right 0.5rem center !important;background-repeat: no-repeat !important;background-size: 1.5em 1.5em !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-slideshow-select:focus {outline: 2px solid #E33235 !important;border-color: #E33235 !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-chart-title {font-weight: bold !important;text-align: center !important;margin-bottom: 0.5rem !important;color: var(--riv-primary) !important;font-size: 20px !important;line-height: 1.2 !important;font-family: 'Open Sans', sans-serif !important;text-transform: none !important;white-space: normal !important;overflow-wrap: break-word !important;padding: 0 20px !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-chart-subhead {font-size: 18px !important;font-weight: 500 !important;text-align: center !important;margin-bottom: 2rem !important;color: #374151 !important;line-height: 1.7 !important;font-family: 'Open Sans', sans-serif !important;display: block !important;text-transform: none !important;padding: 0 20px !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .rv-chart-caption { font-size: 15px !important; color: #374151 !important; text-align: center !important; font-style: normal !important; font-weight: normal !important; line-height: 1.7 !important; font-family: 'Open Sans', sans-serif !important; display: block !important; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-chart { display: flex; flex-direction: column; width: 100%; margin-top: 1rem; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding: 0 1rem; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select-wrapper { flex: 1; min-width: 0; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select-wrapper.fv-left { text-align: center; padding-right: 1rem; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select-wrapper.fv-right { text-align: center; padding-left: 1rem; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select-container { position: relative; display: inline-block; max-width: 100%; width: 100%; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-chevron { position: absolute; top: 50%; transform: translateY(-50%); pointer-events: none; width: 16px; height: 16px; flex-shrink: 0; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select-wrapper.fv-left .fv-versus-chevron { right: 0; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select-wrapper.fv-right .fv-versus-chevron { right: 0; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select { background: transparent; border: none; border-bottom: 2px solid; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 14px; padding: 0.25rem 0; cursor: pointer; outline: none; appearance: none; -webkit-appearance: none; -moz-appearance: none; max-width: 100%; width: 100%; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select.fv-select-left { text-align: center; direction: ltr; padding-right: 1.25rem; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select.fv-select-right { text-align: center; padding-right: 1.25rem; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-select option { font-family: 'Open Sans', sans-serif; font-weight: 400; font-size: 14px; color: #374151; direction: ltr; text-align: left; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-vs { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 14px; color: #374151; letter-spacing: 0.1em; padding: 0 1rem; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-body { display: flex; flex-direction: column; gap: 1.5rem; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-row { position: relative; height: auto; padding-top: 20px; margin-bottom: 0.25rem; display: block; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-bar-container { position: relative; height: 32px; display: flex; align-items: center; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-bar-left-wrapper { flex: 1; height: 100%; display: flex; justify-content: flex-end; align-items: center; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-bar-right-wrapper { flex: 1; height: 100%; display: flex; justify-content: flex-start; align-items: center; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-bar { height: 32px; width: var(--target-width); transition: width 0.8s ease-out; animation: fv-grow-max-width 0.8s ease-out forwards; display: flex; align-items: center; overflow: hidden; color: #ffffff; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-bar-left { border-radius: 4px 0 0 4px; justify-content: flex-end; padding: 0 8px; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-bar-right { border-radius: 0 4px 4px 0; justify-content: flex-start; padding: 0 8px; }@keyframes fv-grow-max-width {from { max-width: 0; }to { max-width: 100%; }}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-center-line { position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; background-color: #ffffff; transform: translateX(-50%); z-index: 1; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-inside-left { white-space: nowrap; flex-shrink: 0; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-inside-right { white-space: nowrap; flex-shrink: 0; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-val-text { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 14px; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-pct-diff { font-size: 12px; font-weight: 600; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-versus-label { position: absolute; left: 50%; transform: translateX(-50%); top: 0; background-color: transparent; border: none; box-shadow: none; padding: 0; font-family: 'Open Sans', sans-serif; font-weight: 700; font-size: 14px; color: #374151; white-space: nowrap; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-bottom-bar { display: flex !important; flex-direction: column !important; align-items: center !important; margin-top: 0.5rem !important; gap: 1rem !important; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-footer-content { text-align: center !important; width: 100% !important; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-logo {display: block !important;margin: 0 auto !important;width: 120px !important;min-width: 120px !important;max-width: 120px !important;height: auto !important;object-fit: contain !important;flex-shrink: 0 !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-dropdown-wrapper { text-align: center !important; margin-bottom: 16px !important; margin-top: 0 !important; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-dropdown-title-container { position: relative !important; display: inline-block !important; max-width: 100% !important; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-dropdown-title {appearance: none !important;-webkit-appearance: none !important;-moz-appearance: none !important;background: transparent !important;border: none !important;font-size: 18px !important;font-weight: 600 !important;color: var(--riv-primary) !important;padding-right: 28px !important;padding-left: 10px !important;cursor: pointer !important;text-align: center !important;text-align-last: center !important;width: auto !important;max-width: 100% !important;font-family: 'Open Sans', sans-serif !important;line-height: 1.3 !important;margin: 0 !important;text-overflow: ellipsis !important;overflow: hidden !important;white-space: nowrap !important;}#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-dropdown-title:focus { outline: none !important; }#fv-chart-1780405023983-hlhuk75et-slideshow .fv-chart-wrapper .fv-dropdown-title::-ms-expand { display: none !important; }#fv-chart-17804050239",
+"summary": "Best GPU 2026 AMD Radeon RX 9070 GRE AMD's previously China-only mid-range card felt like sweet relief when it launched earlier this year with a $549 MSRP, although it's much pricier these days. Still, it's got 86% the performance of the RX 9070 proper—and can occasionally be fou",
+"img": "https://cdn.mos.cms.futurecdn.net/fhnFTYBnqGFhJkeaCsHz5e-1920-80.png",
+"date": "2026-12-28T12:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"8d5a220e78": {
+"feed": "rockpapershotgun",
+"title": "The fourth RPS Christmas Cracker 2026",
+"link": "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
+"html": "<img src=\"https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp\" /> <p><em>In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny.</em></p>\n<p>Time to enjoy your lovely joke!</p>\n <p><a href=\"https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026\">Read more</a></p>",
+"summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time ",
+"img": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+"date": "2026-12-28T10:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"924fd5ef13": {
+"feed": "computerbase",
+"title": "Atari 2600+ und 7800+: Fan-Patch ermöglicht auf Ret­ro-Konsole Spie­le per USB",
+"link": "https://www.computerbase.de/news/gaming/atari-2600-plus-und-7800-plus-fan-patch-ermoeglicht-auf-retro-konsole-spiele-per-usb.101001/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/7/0/4-e6003ccae90ee76c/article-640x360.d18c30cf.jpg\"><p>Wer auf dem Atari 2600+ oder 7800+ Spiele vom USB-Stick starten wollte, schaute bislang selbst am modernen Flachbildfernseher in die sprichwörtliche Röhre, denn ab Werk spielen beide Retro-Konsolen nur Steckmodule ab. Dank inoffizieller Firmware-Patches haben Spieler beim Einschalten nun die Wahl zwischen Modul und USB-Stick.</p>",
+"summary": "Wer auf dem Atari 2600+ oder 7800+ Spiele vom USB-Stick starten wollte, schaute bislang selbst am modernen Flachbildfernseher in die sprichwörtliche Röhre, denn ab Werk spielen beide Retro-Konsolen nur Steckmodule ab. Dank inoffizieller Firmware-Patches haben Spieler beim Einscha",
+"img": "https://pics.computerbase.de/1/2/6/7/0/4-e6003ccae90ee76c/article-640x360.d18c30cf.jpg",
+"date": "2026-12-28T12:13:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"58bcda4e9e": {
+"feed": "computerbase",
+"title": "Lexar Thor Ultra SSD im Test: Der Donnergott kommt mit Controller-Premiere",
+"link": "https://www.computerbase.de/artikel/storage/lexar-thor-ultra-ssd-test.100713/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/3/7/5-485ea60ad4258e5e/article-640x360.d263a490.jpg\"><p>Manchmal sind SSD-Tests doppelt spannend, nämlich genau dann, wenn selbst wir vorher nicht wissen, welche Komponenten auf dem Testmuster sitzen werden. Das war bei der Lexar Thor Ultra SSD der Fall. Jetzt können wir das Rätsel weitgehend lösen und aufzeigen, wo die PCIe-5.0-SSD bei Leistung und Leistungsaufnahme steht.</p>",
+"summary": "Manchmal sind SSD-Tests doppelt spannend, nämlich genau dann, wenn selbst wir vorher nicht wissen, welche Komponenten auf dem Testmuster sitzen werden. Das war bei der Lexar Thor Ultra SSD der Fall. Jetzt können wir das Rätsel weitgehend lösen und aufzeigen, wo die PCIe-5.0-SSD b",
+"img": "https://pics.computerbase.de/1/2/6/3/7/5-485ea60ad4258e5e/article-640x360.d263a490.jpg",
+"date": "2026-12-28T12:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"51e46baf4b": {
+"feed": "computerbase",
+"title": "Intel Nova Lake-S: Händler nennt Preise für „Big Fucking Cache“-Prozessoren",
+"link": "https://www.computerbase.de/news/prozessoren/intel-nova-lake-s-haendler-nennt-preise-fuer-big-fucking-cache-prozessoren.101003/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/7/0/6-4e878e9e60122675/article-640x360.19f50d88.jpg\"><p>Sie sind mit Vorsicht zu genießen, könnten jedoch einen ersten Anhaltspunkt geben. Bei einem britischen Händler sind Preise für zwei noch nicht vorgestellte Desktop-Prozessoren der Generation Nova Lake-S aufgetaucht. Gelistet werden der Intel Core Ultra 9 4970K BFC und der Core Ultra 7 4870K BFC.</p>",
+"summary": "Sie sind mit Vorsicht zu genießen, könnten jedoch einen ersten Anhaltspunkt geben. Bei einem britischen Händler sind Preise für zwei noch nicht vorgestellte Desktop-Prozessoren der Generation Nova Lake-S aufgetaucht. Gelistet werden der Intel Core Ultra 9 4970K BFC und der Core U",
+"img": "https://pics.computerbase.de/1/2/6/7/0/6-4e878e9e60122675/article-640x360.19f50d88.jpg",
+"date": "2026-12-28T10:30:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"283e4af5de": {
+"feed": "computerbase",
+"title": "Galaxy Z Fold 9: Samsung Notes liefert Hinweise auf Rückkehr des S Pen",
+"link": "https://www.computerbase.de/news/smartphones/galaxy-z-fold-9-samsung-notes-liefert-hinweise-auf-rueckkehr-des-s-pen.100999/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/7/0/2-c90992f4638d560c/article-640x360.8657b340.jpg\"><p>In Samsungs eigener Notizen-App finden sich Hinweise darauf, dass das Galaxy Z Fold 9 wieder den S Pen unterstützen könnte. Die Gerätekennung F98, die im November durch Einträge in der GSMA-IMEI-Datenbank bestätigt wurde, taucht in zwei Funktionslisten auf, die mit Stifteingaben zusammenhängen.</p>",
+"summary": "In Samsungs eigener Notizen-App finden sich Hinweise darauf, dass das Galaxy Z Fold 9 wieder den S Pen unterstützen könnte. Die Gerätekennung F98, die im November durch Einträge in der GSMA-IMEI-Datenbank bestätigt wurde, taucht in zwei Funktionslisten auf, die mit Stifteingaben ",
+"img": "https://pics.computerbase.de/1/2/6/7/0/2-c90992f4638d560c/article-640x360.8657b340.jpg",
+"date": "2026-12-28T10:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"08df2d0282": {
+"feed": "computerbase",
+"title": "Vodafone: Mobiler Datenverkehr steigt 2026 um 28 Prozent",
+"link": "https://www.computerbase.de/news/internet/vodafone-mobiler-datenverkehr-steigt-2026-um-28-prozent.101000/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/7/0/3-19006191f2628064/article-640x360.9dd84efe.jpg\"><p>Auch im Jahr 2026 hat das mobile Datenaufkommen stark zugelegt. Im Mobilfunknetz von Vodafone stieg es um 28 Prozent, im Festnetz um 8 Prozent. Die genauen Datenmengen nennt Vodafone nicht. Vodafone hat 2026 insgesamt 1.150 neue Mobilfunkstandorte in Betrieb genommen und 260 Gemeinden erstmals überhaupt mit Mobilfunk versorgt.</p>",
+"summary": "Auch im Jahr 2026 hat das mobile Datenaufkommen stark zugelegt. Im Mobilfunknetz von Vodafone stieg es um 28 Prozent, im Festnetz um 8 Prozent. Die genauen Datenmengen nennt Vodafone nicht. Vodafone hat 2026 insgesamt 1.150 neue Mobilfunkstandorte in Betrieb genommen und 260 Geme",
+"img": "https://pics.computerbase.de/1/2/6/7/0/3-19006191f2628064/article-640x360.9dd84efe.jpg",
+"date": "2026-12-28T09:30:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"6d8f7a7818": {
+"feed": "computerbase",
+"title": "Unsere Notebooks & Smartphones: Mit dieser Hardware sind wir unterwegs – und womit ihr?",
+"link": "https://www.computerbase.de/artikel/notebooks/mobile-hardware-der-computerbase-redakteure-2026.100763/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/4/2/9-c7bcec62446b68c8/article-640x360.f7c5d66f.jpg\"><p>Notebooks und auch Smartphones sind 2026 teurer geworden. Wir zeigen, ob sich gegenüber dem Vorjahr 2025 dennoch etwas an unserer mobilen Ausstattung getan hat und mit welcher Hardware wir unterwegs ist. Außerdem wollen wir wissen: Welche mobilen Begleiter nutzt ihr Ende 2026 und warum?</p>",
+"summary": "Notebooks und auch Smartphones sind 2026 teurer geworden. Wir zeigen, ob sich gegenüber dem Vorjahr 2025 dennoch etwas an unserer mobilen Ausstattung getan hat und mit welcher Hardware wir unterwegs ist. Außerdem wollen wir wissen: Welche mobilen Begleiter nutzt ihr Ende 2026 und",
+"img": "https://pics.computerbase.de/1/2/6/4/2/9-c7bcec62446b68c8/article-640x360.f7c5d66f.jpg",
+"date": "2026-12-28T09:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Teuerung bei Geräten, Leserumfrage"
+},
+"583849ba41": {
+"feed": "computerbase",
+"title": "HBM4E: SK Hynix startet Serienfertigung mit 32 GB und 8 DRAM-Lagen",
+"link": "https://www.computerbase.de/news/arbeitsspeicher/hbm4e-sk-hynix-startet-serienfertigung-mit-32-gb-und-8-dram-lagen.100997/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/7/0/0-1fa17c933fb49fd6/article-640x360.a9d8cad3.jpg\"><p>SK Hynix hat mit der Serienfertigung von HBM4E begonnen. Den Anfang macht eine 8-Hi-Ausführung mit acht übereinandergestapelten DRAM-Chips und insgesamt 32 GB Kapazität. Der Speicher soll Übertragungsraten von mehr als 16 Gbit/s pro Pin erreichen. Eine Variante mit zwölf DRAM-Lagen und 48 GB ist ebenfalls geplant.</p>",
+"summary": "SK Hynix hat mit der Serienfertigung von HBM4E begonnen. Den Anfang macht eine 8-Hi-Ausführung mit acht übereinandergestapelten DRAM-Chips und insgesamt 32 GB Kapazität. Der Speicher soll Übertragungsraten von mehr als 16 Gbit/s pro Pin erreichen. Eine Variante mit zwölf DRAM-Lag",
+"img": "https://pics.computerbase.de/1/2/6/7/0/0-1fa17c933fb49fd6/article-640x360.a9d8cad3.jpg",
+"date": "2026-12-28T08:30:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"b6e0519247": {
+"feed": "computerbase",
+"title": "Weihnachts-Rätsel 2026: Auf die Plätze. Fertig. Schnitzeljagd! (Update 2)",
+"link": "https://www.computerbase.de/artikel/in-eigener-sache/weihnachtsraetsel-2026.100901/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/5/9/7-7d3b722b8f7078be/article-640x360.05fd4d3a.jpg\"><p>Die KI hat’s versaut: Selbst absurd um die Ecke gedachte Rätselfragen können ChatGPT und Konsorten inzwischen lösen, während solche Fragen zugleich jedem, der noch den eigenen Kopf einsetzen will, den Spaß verderben. Wir hatten das Weihnachts-Rätsel 2026 daher schon abgeschrieben. Aber als Schnitzeljagd kommt es jetzt doch 8-) !</p>",
+"summary": "Die KI hat’s versaut: Selbst absurd um die Ecke gedachte Rätselfragen können ChatGPT und Konsorten inzwischen lösen, während solche Fragen zugleich jedem, der noch den eigenen Kopf einsetzen will, den Spaß verderben. Wir hatten das Weihnachts-Rätsel 2026 daher schon abgeschrieben",
+"img": "https://pics.computerbase.de/1/2/6/5/9/7-7d3b722b8f7078be/article-640x360.05fd4d3a.jpg",
+"date": "2026-12-26T09:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Meinung im Anriss, Rätsel"
+},
+"5fd835766a": {
+"feed": "computerbase",
+"title": "1.100 Hz mit OLED: Für den neuen Rekord muss die Auflösung weichen",
+"link": "https://www.computerbase.de/news/monitore/neuer-oled-rekord-samsung-kuendigt-qd-oled-panel-mit-1-100-hz-an.100996/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/6/9/9-c6a8d284b1f046b7/article-640x360.078882ab.jpg\"><p>Bei LC-Monitoren wurde die Marke von 1.000 Hz bereits vor Monaten geknackt. Nun zieht OLED nach. Samsung Display hat im Vorfeld der CES 2027 mehrere neue QD-OLED-Panels angekündigt, von denen eines den bisherigen OLED-Rekord deutlich überbietet.</p>",
+"summary": "Bei LC-Monitoren wurde die Marke von 1.000 Hz bereits vor Monaten geknackt. Nun zieht OLED nach. Samsung Display hat im Vorfeld der CES 2027 mehrere neue QD-OLED-Panels angekündigt, von denen eines den bisherigen OLED-Rekord deutlich überbietet.",
+"img": "https://pics.computerbase.de/1/2/6/6/9/9-c6a8d284b1f046b7/article-640x360.078882ab.jpg",
+"date": "2026-12-28T07:41:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"06ccc74c8e": {
+"feed": "computerbase",
+"title": "Xbox Series „XS“: Bastler zersägt Microsofts Konsole für einen Handheld",
+"link": "https://www.computerbase.de/news/gaming/xbox-series-xs-bastler-zersaegt-microsofts-konsole-fuer-einen-handheld.100995/",
+"html": "<img src=\"https://pics.computerbase.de/1/2/6/6/9/8-cec7c327fde3b595/article-640x360.c04df29b.jpg\"><p>Der ROG Xbox Ally ist trotz seines Namens ein Handheld-PC mit Windows. Der unter dem Pseudonym wewillmakeitnow auftretende Bastler wollte eine echte Xbox für unterwegs haben. Sieben Monate lang hat er daran gearbeitet, Microsofts Xbox Series S auf Handheld-Größe zu schrumpfen.</p>",
+"summary": "Der ROG Xbox Ally ist trotz seines Namens ein Handheld-PC mit Windows. Der unter dem Pseudonym wewillmakeitnow auftretende Bastler wollte eine echte Xbox für unterwegs haben. Sieben Monate lang hat er daran gearbeitet, Microsofts Xbox Series S auf Handheld-Größe zu schrumpfen.",
+"img": "https://pics.computerbase.de/1/2/6/6/9/8-cec7c327fde3b595/article-640x360.c04df29b.jpg",
+"date": "2026-12-28T05:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"49018df5ff": {
+"feed": "deskmodder",
+"title": "CES 2027: HeyGears G1X kombiniert Vollfarb-3D-Druck und UV-Druck auf dem Schreibtisch",
+"link": "https://www.deskmodder.de/blog/2026/12/28/ces-2027-heygears-g1x-kombiniert-vollfarb-3d-druck-und-uv-druck-auf-dem-schreibtisch/",
+"html": "<div style=\"float: center;\"><img width=\"500\" height=\"231\" src=\"https://www.deskmodder.de/blog/wp-content/uploads/2025/12/ces-2026-logo-500x231.png\" class=\"attachment-medium size-medium wp-post-image\" alt=\"\" style=\"margin-bottom:10px;\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://www.deskmodder.de/blog/wp-content/uploads/2025/12/ces-2026-logo-500x231.png 500w, https://www.deskmodder.de/blog/wp-content/uploads/2025/12/ces-2026-logo-810x374.png 810w, https://www.deskmodder.de/blog/wp-content/uploads/2025/12/ces-2026-logo-306x141.png 306w, https://www.deskmodder.de/blog/wp-content/uploads/2025/12/ces-2026-logo.png 1280w\" sizes=\"(max-width: 500px) 100vw, 500px\" /></div>\n<p>Wer mehrfarbig mit einem herkömmlichen FDM-Drucker druckt, kennt das Problem mit den zahlreichen Filamentwechseln und dem damit verbundenen Materialverbrauch. Bei Farbverläufen oder gar transparenten Strukturen stößt man zudem recht schnell an die Grenzen der Technik. Einen anderen Ansatz verfolgt HeyGears&#8230; </p>\n<p>Der Beitrag <a href=\"https://www.deskmodder.de/blog/2026/12/28/ces-2027-heygears-g1x-kombiniert-vollfarb-3d-druck-und-uv-druck-auf-dem-schreibtisch/\">CES 2027: HeyGears G1X kombiniert Vollfarb-3D-Druck und UV-Druck auf dem Schreibtisch</a> erschien zuerst auf <a href=\"https://www.deskmodder.de/blog\">Deskmodder.de</a>. Tipp: Nutze <a href=\"https://www.google.com/preferences/source?q=deskmodder.de\" target=\"_blank\">Deskmodder als bevorzugte Quelle</a> in der Google-Suche.</p>\n<p><a href=\"https://www.amazon.de/gp/angebote?tag=deskmodderde-21\" rel=\"noopener\" target=\"_blank\"><b>Amazon Blitzangebote:</b> Immer die aktuellen Angebote im Überblick. Bei einem Kauf über diesen Link unterstützt ihr uns ohne weitere Kosten.</a></p>",
+"summary": "Wer mehrfarbig mit einem herkömmlichen FDM-Drucker druckt, kennt das Problem mit den zahlreichen Filamentwechseln und dem damit verbundenen Materialverbrauch. Bei Farbverläufen oder gar transparenten Strukturen stößt man zudem recht schnell an die Grenzen der Technik. Einen ander",
+"img": "https://www.deskmodder.de/blog/wp-content/uploads/2025/12/ces-2026-logo-500x231.png",
+"date": "2026-12-28T12:30:57+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"69b75955e1": {
+"feed": "hardwareluxx",
+"title": "Von KI-Servern bis zum Edge: Wie ADATA nach 25 Jahren seine Speicherstrategie erweitert",
+"link": "https://www.hardwareluxx.de/index.php/artikel/hardware/storage/71403-von-ki-servern-bis-zum-edge-wie-adata-nach-25-jahren-seine-speicherstrategie-erweitert.html",
+"html": "Advertorial / AnzeigeIn 25 Jahren hat sich die Welt der Speichertechnologien grundlegend verändert.",
+"summary": "Advertorial / AnzeigeIn 25 Jahren hat sich die Welt der Speichertechnologien grundlegend verändert.",
+"img": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/slick_performance_9t/adobestock_641644223_20261223_101131_2a49db_000_680px.jpg",
+"date": "2026-12-28T09:25:30+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Werbung (Advertorial/Anzeige)"
+},
+"969dadd432": {
+"feed": "hardwareluxx",
+"title": "Nova Lake-S mit bLLC: Erste Preise für zwei Core-Ultra-4000-Prozessoren aufgetaucht",
+"link": "https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71427-nova-lake-s-mit-bllc-erste-preise-fuer-zwei-core-ultra-4000-prozessoren-aufgetaucht.html",
+"html": "Intels kommende Core-Ultra-4000-Prozessoren sind erstmals mit Preisen beim britischen Händler lambda-tek.com aufgetaucht.",
+"summary": "Intels kommende Core-Ultra-4000-Prozessoren sind erstmals mit Preisen beim britischen Händler lambda-tek.com aufgetaucht.",
+"img": "https://www.hardwareluxx.de/tmpl/android-chrome-192x192.png",
+"date": "2026-12-28T08:58:05+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"e0e43c0bbc": {
+"feed": "hardwareluxx",
+"title": "Trotz Kritik an Chip-Exportkontrollen: Trump lässt Gesetz in Kraft treten",
+"link": "https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71426-trotz-kritik-an-chip-exportkontrollen-trump-laesst-gesetz-in-kraft-treten.html",
+"html": "US-Präsident Donald Trump hat angekündigt, den vom US-Kongress verabschiedeten Export Controls Modernization Act of 2026 nicht unterzeichnen zu wollen.",
+"summary": "US-Präsident Donald Trump hat angekündigt, den vom US-Kongress verabschiedeten Export Controls Modernization Act of 2026 nicht unterzeichnen zu wollen.",
+"img": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/fancy_case_8r/usa_china_chipkooperation_680px.png",
+"date": "2026-12-28T07:56:34+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Trump, US-Politik"
+},
+"b809afa838": {
+"feed": "hardwareluxx",
+"title": "HBM4E: SK hynix startet Massenproduktion mit zunächst acht Speicherlagen",
+"link": "https://www.hardwareluxx.de/index.php/news/hardware/arbeitsspeicher/71425-hbm4e-sk-hynix-startet-massenproduktion-mit-zunaechst-acht-speicherlagen.html",
+"html": "SK hynix hat die Entwicklung der nächsten Generation seines High Bandwidth Memory (HBM4E) abgeschlossen und nach eigenen Angaben bereits mit der Massenproduktion begonnen.",
+"summary": "SK hynix hat die Entwicklung der nächsten Generation seines High Bandwidth Memory (HBM4E) abgeschlossen und nach eigenen Angaben bereits mit der Massenproduktion begonnen.",
+"img": "https://www.hardwareluxx.de/images/cdn02/uploads/2026/Jun/ideal_energy_qh/sk_hynix_hbm4e_2_680px.jpg",
+"date": "2026-12-28T07:38:06+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"8f51cef055": {
+"feed": "techpowerup-news",
+"title": "SK hynix Explores 3D DRAM Stacked Directly on Compute Dies as HBM Successor",
+"link": "https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor",
+"html": "SK hynix has reportedly developed a successor to its high-bandwidth memory (HBM) technology. This new technology, called sHBM, involves a vertically stacked 3D DRAM placed directly on top of traditional compute dies, such as GPUs. The memory is interconnected by thousands of pins to maximize bandwidth. For instance, a U.S. startup, DensityAI, has been collaborating with memory manufacturers Samsung and SK hynix to place these 3D memory modules directly on compute dies, utilizing about 70,000 pins per module. This is approximately 34 times the 2,048 pins found in traditional HBM4 memory, allowing for a significant increase in memory bandwidth. The startup also plans to use more than 10 of these sHBM dies, resulting in over 700,000 pins connected directly to the compute die.<br />\n<br />\nHowever, SK hynix is not alone in the push to bring memory closer to computing. Samsung is also exploring ways to stack DRAM directly on compute dies with its technology called zHBM, while Micron has its own version for the same purpose, known as vHBM. All of these techniques address the biggest challenge modern accelerators face: data movement. By positioning memory closer to processing elements, data doesn't have to travel as far, reducing latency, while additional bandwidth ensures that data processing engines remain well-supplied.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/Wzf3jlzDinoHv3fB.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"675\" ><img src=\"https://tpucdn.com/img/Wzf3jlzDinoHv3fB_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/hZf2cBdG72BPAWlo.jpg\" target=\"_blank\" data-width=\"1102\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/hZf2cBdG72BPAWlo_thm.jpg\" width=\"149\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor\">Read full story</a></div>",
+"summary": "SK hynix has reportedly developed a successor to its high-bandwidth memory (HBM) technology. This new technology, called sHBM, involves a vertically stacked 3D DRAM placed directly on top of traditional compute dies, such as GPUs. The memory is interconnected by thousands of pins",
+"img": "https://www.techpowerup.com/img/hZf2cBdG72BPAWlo.jpg",
+"date": "2026-12-28T12:09:50+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"08c98b7e63": {
+"feed": "techpowerup-news",
+"title": "(PR) ASRock Defines Tomorrow with Next-Generation Motherboards and Innovative PC Solutions at CES 2027",
+"link": "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027",
+"html": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, will present its latest innovations at CES 2027. This year, ASRock will highlight its new generation of motherboards, featuring the upcoming Intel Z990 platform, alongside a diverse lineup of products spanning multiple categories. This comprehensive product showcase reflects ASRock's continued commitment to powering innovation and developing intelligent solutions. Through advanced technology, precision engineering, and forward-thinking design, ASRock continues to push the boundaries of PC hardware, delivering high-performance solutions that help shape the technology of tomorrow.<br />\n<br />\n<b>First Glance at the Long-awaited Intel Z990 Motherboards</b><br />\nASRock reveals a series of new Intel Z990 motherboards covering every segment. The Taichi family includes the Z990 Taichi OCF for extreme overclocking, the Z990 Taichi Creator for workstation and AI applications thanks to its immense networking capability, and the Z990 Taichi along with two variants, the Z990 Taichi White and Z990 Taichi Lite, which are essentially three magnificent flagship motherboards in different outfits. All ASRock Taichi motherboards are built with state-of-the-art technology and future-proof design that ensures the best performance and durability.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/wr9FvLkzDCK7oPyL.jpg\" target=\"_blank\" data-width=\"1920\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/wr9FvLkzDCK7oPyL_thm.jpg\" width=\"260\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/xAxIHz233Kz0JbiB.jpg\" target=\"_blank\" data-width=\"1200\" data-height=\"600\" ><img src=\"https://tpucdn.com/img/xAxIHz233Kz0JbiB_thm.jpg\" width=\"260\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027\">Read full story</a></div>",
+"summary": "ASRock, the global leading manufacturer of motherboards, graphics cards, mini PCs, gaming monitors, power supply units, and AIO liquid coolers, will present its latest innovations at CES 2027. This year, ASRock will highlight its new generation of motherboards, featuring the upco",
+"img": "https://www.techpowerup.com/img/xAxIHz233Kz0JbiB.jpg",
+"date": "2026-12-28T10:47:03+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"f419a106dc": {
+"feed": "techpowerup-news",
+"title": "(PR) Biostar Introduces the BIWCL-IHT Thin Mini-ITX Industrial Motherboard",
+"link": "https://www.techpowerup.com/356185/biostar-introduces-the-biwcl-iht-thin-mini-itx-industrial-motherboard",
+"html": "BIOSTAR, a leading manufacturer of edge AI solutions, industrial computers, motherboards, graphics cards, and storage devices, today introduced the BIWCL-IHT, a Thin Mini-ITX industrial motherboard powered by Intel Wildcat Lake processors. Developed for industrial PC manufacturers, system integrators, embedded system OEMs and ODMs, and industrial solution providers, the BIWCL-IHT brings triple display output, dual 2.5GbE LAN, and M.2 expansion together on a 170 × 170 mm board. It is suited to digital signage and multi-display systems, smart retail, interactive kiosks and self-service terminals, and industrial automation and HMI.<br />\n<br />\nThe BIWCL-IHT supports the Intel Wildcat Lake processor series. A single DDR5-6400 SO-DIMM slot supports up to 64 GB of memory. With this range of processors available on the same board, system builders can match computing performance to the needs of each project.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/v61PeHsqk5KmGoj7.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/v61PeHsqk5KmGoj7_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/k7BOfdEDzzbHJ2A1.jpg\" target=\"_blank\" data-width=\"979\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/k7BOfdEDzzbHJ2A1_thm.jpg\" width=\"133\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/N9JHyTNUYW3JsGtf.jpg\" target=\"_blank\" data-width=\"1167\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/N9JHyTNUYW3JsGtf_thm.jpg\" width=\"158\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/7HRr6kYZI703gMSt.jpg\" target=\"_blank\" data-width=\"270\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/7HRr6kYZI703gMSt_thm.jpg\" width=\"37\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/qJGPdvi2GEGd4J1z.jpg\" target=\"_blank\" data-width=\"993\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/qJGPdvi2GEGd4J1z_thm.jpg\" width=\"134\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356185/biostar-introduces-the-biwcl-iht-thin-mini-itx-industrial-motherboard\">Read full story</a></div>",
+"summary": "BIOSTAR, a leading manufacturer of edge AI solutions, industrial computers, motherboards, graphics cards, and storage devices, today introduced the BIWCL-IHT, a Thin Mini-ITX industrial motherboard powered by Intel Wildcat Lake processors. Developed for industrial PC manufacturer",
+"img": "https://www.techpowerup.com/img/qJGPdvi2GEGd4J1z.jpg",
+"date": "2026-12-28T10:24:13+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"37a92fa144": {
+"feed": "techpowerup-news",
+"title": "(PR) ESGAMING Launches NEBULA550 AIO Liquid Cooler with 5.5-Inch Rotatable LCD Display",
+"link": "https://www.techpowerup.com/356184/esgaming-launches-nebula550-aio-liquid-cooler-with-5-5-inch-rotatable-lcd-display",
+"html": "ESGAMING announces the global launch of the NEBULA550, an all-in-one (AIO) liquid cooler featuring a 5.5-inch high-resolution rotatable LCD display. Designed for PC builders who want to give their setups a more personal touch, NEBULA550 puts a large, customizable screen at the center of the build, providing plenty of space for hardware information, custom visuals, and animated content.<br />\n<br />\n<b>A 5.5-Inch Display That Makes Your Build Stand Out</b><br />\nNEBULA550 features a 5.5-inch LCD display with 960 × 480 resolution and a 60 Hz refresh rate for sharp visuals and smooth playback. The spacious screen can showcase real-time hardware information, custom GIF animations, MP4 videos, and images, giving users more room to bring their own style to a PC build.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/48vhlXhtfTbxmX3X.jpg\" target=\"_blank\" data-width=\"1707\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/48vhlXhtfTbxmX3X_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/44FYNmmWCeQkwAcV.jpg\" target=\"_blank\" data-width=\"881\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/44FYNmmWCeQkwAcV_thm.jpg\" width=\"119\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/jInb9jv7ODFwdtti.jpg\" target=\"_blank\" data-width=\"1171\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/jInb9jv7ODFwdtti_thm.jpg\" width=\"159\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/LWX70DTq9qw6EGjV.jpg\" target=\"_blank\" data-width=\"591\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/LWX70DTq9qw6EGjV_thm.jpg\" width=\"80\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/15CeprJjQGdF9M2M.jpg\" target=\"_blank\" data-width=\"1547\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/15CeprJjQGdF9M2M_thm.jpg\" width=\"209\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356184/esgaming-launches-nebula550-aio-liquid-cooler-with-5-5-inch-rotatable-lcd-display\">Read full story</a></div>",
+"summary": "ESGAMING announces the global launch of the NEBULA550, an all-in-one (AIO) liquid cooler featuring a 5.5-inch high-resolution rotatable LCD display. Designed for PC builders who want to give their setups a more personal touch, NEBULA550 puts a large, customizable screen at the ce",
+"img": "https://www.techpowerup.com/img/48vhlXhtfTbxmX3X.jpg",
+"date": "2026-12-28T10:12:25+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"d31fbc93e0": {
+"feed": "techpowerup-news",
+"title": "Intel Core Ultra 9 4970K BFC Shows Up at UK Retailer with £558 Price Tag",
+"link": "https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag",
+"html": "Intel has long been rumored to be releasing a new 28-core Core Ultra 9 4970K BFC CPU, with previous <a href=\"https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core\" target=\"_blank\">benchmarks showing healthy performance numbers</a> on early drivers. Now, ahead of the expected Q1 2027 launch, the Intel Core Ultra 9 4970K has shown up on a UK retailer's site ahead of launch. As spotted by <a rel=\"nofollow\" href=\"https://x.com/momomo_us/status/2137385485114945842/photo/1\" target=\"_blank\">@momomo_us on X</a>, both the Intel Core Ultra 9 4970K and Core Ultra 7 4870K have shown up on the product pages of the UK retailer, LambdaTek. <br />\n<br />\nThe product listings don't appear to be publicly listed on the retailer's site anymore, but, judging by the screenshots shared by the leaker on X, the Core Ultra 9 4970K BFC was listed at £557.99 (~$713 converted), while the Core Ultra 7 4870K BFC was listed at £399.94 (~$511 converted). That doesn't necessarily mean that those will be launch MSRPs, but if they are, the Nova Lake-S Core Ultra 9 CPU will be priced around £20 more than the Core Ultra 9 285K, which is currently listed at £536.10 on the same site. The listing also corroborates previous rumors about the Core Ultra 9 4970K BFC and Core Ultra 7 4870K BFC both featuring 144 MB of cache.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/4kLE5XG6BSpMcNGY.jpg\" target=\"_blank\" data-width=\"1447\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/4kLE5XG6BSpMcNGY_thm.jpg\" width=\"196\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/l4EOQOY6yEP9QtDY.jpg\" target=\"_blank\" data-width=\"2048\" data-height=\"876\" ><img src=\"https://tpucdn.com/img/l4EOQOY6yEP9QtDY_thm.jpg\" width=\"304\" height=\"130\" alt=\"\" /></a></div>",
+"summary": "Intel has long been rumored to be releasing a new 28-core Core Ultra 9 4970K BFC CPU, with previous benchmarks showing healthy performance numbers on early drivers. Now, ahead of the expected Q1 2027 launch, the Intel Core Ultra 9 4970K has shown up on a UK retailer's site ahead ",
+"img": "https://www.techpowerup.com/img/l4EOQOY6yEP9QtDY.jpg",
+"date": "2026-12-28T03:52:03+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"34d14612dc": {
+"feed": "techpowerup-news",
+"title": "Linux 7.5 Benchmarks Show Significant Performance Boosts on AMD Strix Halo",
+"link": "https://www.techpowerup.com/356179/linux-7-5-benchmarks-show-significant-performance-boosts-on-amd-strix-halo",
+"html": "A lot of Linux 7.5 code submissions we've seen so far revolve around CPU scheduler improvements and hardware enablement, and we're now seeing those improvements come to fruition, with new benchmarks out of <a rel=\"nofollow\" href=\"https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks\" target=\"_blank\">Phoronix</a> noting significant CPU performance improvement gains, even before the new Kernel version officially launches. In a recent batch of benchmarks run on the AMD Ryzen AI Max+ Pro 395 Strix Halo APU, the testing outfit noted performance benchmarks in graphically intensive tasks saw very minor or no improvements, while more lightweight games saw significant framerate bumps, all but confirming that these are improvements wrought by the new kernel scheduler improvements. <br />\n<br />\nThe scheduler being the basis for the performance improvements means that most modern AMD systems should benefit from the performance boost, and some CPUs from Intel may even benefit from these performance updates. In addition to raw computation performance boosts, there were also notable improvements in network throughput and numerous other tests in the Stress-NG benchmark—with some improvements on the order of 35%—once again confirming those improvements come from the CPU side of things. These comparisons were also between the new 7.5 kernel and the current stable kernel 7.4, suggesting there may be additional performance improvements to come as 7.5 gets more bug fixes and a full stable release in early 2027.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/BxsLAuRHydmBNs0F.jpg\" target=\"_blank\" data-width=\"1340\" data-height=\"908\" ><img src=\"https://tpucdn.com/img/BxsLAuRHydmBNs0F_thm.jpg\" width=\"192\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/H8XuOTauCIF6h6cP.jpg\" target=\"_blank\" data-width=\"600\" data-height=\"228\" ><img src=\"https://tpucdn.com/img/H8XuOTauCIF6h6cP_thm.jpg\" width=\"342\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/RjdK8uCWMCjB2cda.jpg\" target=\"_blank\" data-width=\"600\" data-height=\"228\" ><img src=\"https://tpucdn.com/img/RjdK8uCWMCjB2cda_thm.jpg\" width=\"342\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/GDTSzU7HNCXVbeOi.jpg\" target=\"_blank\" data-width=\"805\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/GDTSzU7HNCXVbeOi_thm.jpg\" width=\"109\" height=\"130\" alt=\"\" /></a></div>",
+"summary": "A lot of Linux 7.5 code submissions we've seen so far revolve around CPU scheduler improvements and hardware enablement, and we're now seeing those improvements come to fruition, with new benchmarks out of Phoronix noting significant CPU performance improvement gains, even before",
+"img": "https://www.techpowerup.com/img/BxsLAuRHydmBNs0F.jpg",
+"date": "2026-12-28T03:18:09+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"7e4d25b258": {
+"feed": "techpowerup-news",
+"title": "Modder Runs macOS 27 on a 128-Core Arm PC With a Radeon RX 9070 XT",
+"link": "https://www.techpowerup.com/356178/modder-runs-macos-27-on-a-128-core-arm-pc-with-a-radeon-rx-9070-xt",
+"html": "It looked like macOS 27 had killed off the &quot;Hackintosh&quot; by <a href=\"https://www.techpowerup.com/348408/end-of-an-era-macos-27-drops-support-for-intel-based-macs\" target=\"_blank\">dropping Intel Macs</a>, but YouTuber Jeff Geerling now has it <a rel=\"nofollow\" href=\"https://github.com/geerlingguy/macos-on-ampere\" target=\"_blank\">running natively</a> on a 128-core Arm workstation. The machine in question is a System76 Thelio Astra with an Ampere Altra Max CPU as well as a Radeon RX 9070 XT. It took three patches to get all 128 CPU cores working, since Apple's kernel tops out at 32 cores here. The results were impressive too, as the 128-core system scored 58% higher in Cinebench 2026 compared to 64 cores, and the Geekbench 7 multi-core score was also 22% higher. The graphics side relies on Windfall, which is Geerling's open-source Metal driver for AMD graphics cards. Interestingly, <a rel=\"nofollow\" href=\"https://github.com/geerlingguy/windfall\" target=\"_blank\">Windfall</a> also works on Apple's own hardware. <br />\n<br />\nWith everything in place, and the Radeon RX 9070 XT in an external dock, an M4 Mac mini scored <a rel=\"nofollow\" href=\"https://browser.geekbench.com/v7/gpu/548261\" target=\"_blank\">225,756 points</a> in Geekbench 7's Metal test. That's about four times what its built-in GPU managed. That gain doesn't directly translate to gaming, however. In vkQuake at 1080p, the Radeon GPU only reached 95 FPS, while the M4's own GPU hit 211 FPS. The project is still a work in progress, as its 3D support is unfinished and the card can't draw the desktop on a regular Mac yet. You're also better off not trying this on your everyday Mac, since you have to turn off System Integrity Protection, which is a key security feature for macOS. We also recently covered a project that <a href=\"https://www.techpowerup.com/355147/experimental-xnu-linux-project-boots-macos-27-desktop-on-linux\" target=\"_blank\">booted macOS 27 on Linux</a>.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/q2xD1aemRHtsIrby.jpg\" target=\"_blank\" data-width=\"1600\" data-height=\"900\" ><img src=\"https://tpucdn.com/img/q2xD1aemRHtsIrby_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/DHRf2nJYB170oh05.jpg\" target=\"_blank\" data-width=\"1280\" data-height=\"720\" ><img src=\"https://tpucdn.com/img/DHRf2nJYB170oh05_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/B9AZ7jk3cvoELCmh.jpg\" target=\"_blank\" data-width=\"722\" data-height=\"458\" ><img src=\"https://tpucdn.com/img/B9AZ7jk3cvoELCmh_thm.jpg\" width=\"205\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356178/modder-runs-macos-27-on-a-128-core-arm-pc-with-a-radeon-rx-9070-xt\">Read full story</a></div>",
+"summary": "It looked like macOS 27 had killed off the \"Hackintosh\" by dropping Intel Macs , but YouTuber Jeff Geerling now has it running natively on a 128-core Arm workstation. The machine in question is a System76 Thelio Astra with an Ampere Altra Max CPU as well as a Radeon RX 9070 XT. I",
+"img": "https://www.techpowerup.com/img/q2xD1aemRHtsIrby.jpg",
+"date": "2026-12-28T01:26:33+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"03a8866e12": {
+"feed": "techpowerup-news",
+"title": "Analyst Predicts Sony Will \"Subsidize the Hell Out Of\" Early PS6 Hardware",
+"link": "https://www.techpowerup.com/356176/analyst-predicts-sony-will-subsidize-the-hell-out-of-early-ps6-hardware",
+"html": "Given that the official launch is likely still over a year away, there is already a surprising amount of rumored and leaked information about the upcoming console generation floating around, including speculation about performance and <a href=\"https://www.techpowerup.com/350399/sony-spurs-usd-1-000-playstation-6-rumors\" target=\"_blank\">pricing strategy</a>, including that it <a href=\"https://www.techpowerup.com/354026/playstation-6-predicted-to-undercut-xbox-helix-by-usd-200\" target=\"_blank\">might come in over $200 cheaper than the Xbox Helix</a>. However, Omdia's James McWhirter predicts in the latest issue of Edge Magazine that the PlayStation 6 might not cost <a href=\"https://www.techpowerup.com/353834/ps6-ram-and-storage-alone-reportedly-cost-sony-over-usd-680-claims-leaker\" target=\"_blank\">quite as much as has been predicted</a> during the ongoing RAMpocalypse and general hardware crisis. <br />\n<br />\nMcWhirter suggests that PlayStation will price the PS6 aggressively, since it is &quot;hungry to lock in its most engages players,&quot; and expects it to do &quot;something similar to Nintendo's strategy and subsidize the hell out of the console early on, just to lock in those high-spending players.&quot; McWhirter also predicts that the upcoming PlayStation 6 handheld will tie into the PS6 console more closely, and that the PS6 &quot;might be a multi-device platform,&quot; and says that this multi-device nature may be part of Sony's reason for ditching discs in 2028.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/0gaggLhpVga0VEAk.jpg\" target=\"_blank\" data-width=\"1721\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/0gaggLhpVga0VEAk_thm.jpg\" width=\"233\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356176/analyst-predicts-sony-will-subsidize-the-hell-out-of-early-ps6-hardware\">Read full story</a></div>",
+"summary": "Given that the official launch is likely still over a year away, there is already a surprising amount of rumored and leaked information about the upcoming console generation floating around, including speculation about performance and pricing strategy , including that it might co",
+"img": "https://www.techpowerup.com/img/0gaggLhpVga0VEAk.jpg",
+"date": "2026-12-28T00:08:54+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Analystenspekulation zu Konsolenpreisen"
+},
+"bf246bf32c": {
+"feed": "techpowerup-news",
+"title": "PlayStation's New Privacy Policy Lets Sony Train AI on Player Data",
+"link": "https://www.techpowerup.com/356175/playstations-new-privacy-policy-lets-sony-train-ai-on-player-data",
+"html": "The personal information of PlayStation users may now end up training Sony's AI models. That's according to the updated <a rel=\"nofollow\" href=\"https://www.playstation.com/en-us/legal/privacy-policy/\" target=\"_blank\">PlayStation Privacy Policy</a> that took effect on September 29, but Sony's email about it only started making the rounds around Christmas. The policy states that personal information may go toward new technologies, including &quot;developing and training artificial intelligence and machine learning models.&quot; Sony collects gameplay recordings, purchases, and even the contents of messages, so that's a lot of personal data that's now being offered to train AI models. What's more concerning is that there isn't a dedicated opt-out for AI training itself. The closest option limits device data to what Sony deems necessary to run its services, and we don't know if that includes AI training. <br />\n<br />\nSony has been pretty open about embracing AI in general. In May, it <a href=\"https://www.techpowerup.com/350131/sony-highlights-playstation-ai-usage-in-legal-documentation\" target=\"_blank\">told investors</a> that PlayStation studios use AI to speed up quality assurance, 3D modeling, and animation. We have also covered several of its patent filings for AI-assisted technology, including a controller that <a href=\"https://www.techpowerup.com/356048/sony-patent-proposes-predictive-ai-system-and-magnets-to-press-controller-buttons-before-you\" target=\"_blank\">predicts button presses</a> and game bosses that <a href=\"https://www.techpowerup.com/353484/sony-patent-describes-bosses-that-learn-from-your-reaction-times-and-retries\" target=\"_blank\">learn from your playing style</a>. Of course, there is also the <a href=\"https://www.techpowerup.com/353313/playstation-5-gets-ai-upscaling-with-quick-spectral-super-resolution-technology\" target=\"_blank\">AI upscaling technology</a> in PlayStation consoles. As for this updated Privacy Policy, the best course of action currently seems to be to switch to limited device data in the PS5's privacy settings. We don't know whether the aforementioned AI training has already started, but it wouldn't be surprising if it has.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/SC7emSqnIvAzwLIa.jpg\" target=\"_blank\" data-width=\"1088\" data-height=\"612\" ><img src=\"https://tpucdn.com/img/SC7emSqnIvAzwLIa_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/fG4QhHAoYZawiDri.jpg\" target=\"_blank\" data-width=\"1354\" data-height=\"515\" ><img src=\"https://tpucdn.com/img/fG4QhHAoYZawiDri_thm.jpg\" width=\"342\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/3Zc0FUvuvuNtsmkj.jpg\" target=\"_blank\" data-width=\"1320\" data-height=\"412\" ><img src=\"https://tpucdn.com/img/3Zc0FUvuvuNtsmkj_thm.jpg\" width=\"417\" height=\"130\" alt=\"\" /></a></div>",
+"summary": "The personal information of PlayStation users may now end up training Sony's AI models. That's according to the updated PlayStation Privacy Policy that took effect on September 29, but Sony's email about it only started making the rounds around Christmas. The policy states that p",
+"img": "https://www.techpowerup.com/img/fG4QhHAoYZawiDri.jpg",
+"date": "2026-12-27T23:58:32+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Datenschutz-Streit"
+},
+"133b555f39": {
+"feed": "techpowerup-news",
+"title": "Jailbroken Nintendo Switch 2 Runs Dark Souls III Through an Unofficial Steam Client",
+"link": "https://www.techpowerup.com/356174/jailbroken-nintendo-switch-2-runs-dark-souls-iii-through-an-unofficial-steam-client",
+"html": "Developers and modders have been doing all sorts of wacky things with the Nintendo Switch 2 ever since its <a href=\"https://www.techpowerup.com/354036/nintendo-switch-2-gets-its-first-software-only-jailbreak-with-help-from-openai-codex\" target=\"_blank\">first jailbreak</a>. Apparently, the console can now even run Steam games as long as it's jailbroken. To achieve that, developer Marcus Andre has released <a rel=\"nofollow\" href=\"https://github.com/marcussacana/Steamgrator-Switch\" target=\"_blank\">Steamgrator</a>, which is an unofficial Steam client packed with game downloads, achievements, QR code sign-in, and cloud saves. The games aren't streamed from a PC either; they run locally on the console. For the process, you do need a separate port of Valve's Wine, while FEX translates the x86 code for the Arm-based NVIDIA chip in the Switch 2. <br />\n<br />\nAndre posted a <a rel=\"nofollow\" href=\"https://x.com/marcusandre1999/status/2134901171299250644\" target=\"_blank\">demo video</a> which shows Dark Souls III running on the handheld. The on-screen counter mostly reads between 27 and 29 FPS, which is mostly fine for a handheld. The dev says games needing up to 3 GB of RAM should work reliably, but he also warned not to expect a completely stable experience. Heavier games are possible, apparently, but players should expect some crashes. So it looks like it works, but there are still a lot of rough edges still. Most Switch 2 owners won't be able to try this at all, since Nintendo has <a href=\"https://www.techpowerup.com/354664/nintendo-switch-2-jailbreak-reportedly-patched-with-firmware-23-5-0\" target=\"_blank\">reportedly patched</a> the console's first software-only jailbreak. The Wine port also relies on kaiHEN, the same homebrew environment used by the <a href=\"https://www.techpowerup.com/354860/gta-5-boots-on-nintendo-switch-2-via-native-recomp\" target=\"_blank\">GTA 5 recomp</a> we covered last month. If you are to try this, it might be best to stick with single-player offline titles.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/1WUkdQI4JF8JRhfo.jpg\" target=\"_blank\" data-width=\"1104\" data-height=\"604\" ><img src=\"https://tpucdn.com/img/1WUkdQI4JF8JRhfo_thm.jpg\" width=\"238\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/ujwY4YgT7VPc2Azf.jpg\" target=\"_blank\" data-width=\"1104\" data-height=\"604\" ><img src=\"https://tpucdn.com/img/ujwY4YgT7VPc2Azf_thm.jpg\" width=\"238\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/2L2Fnes96OND3SRb.jpg\" target=\"_blank\" data-width=\"550\" data-height=\"300\" ><img src=\"https://tpucdn.com/img/2L2Fnes96OND3SRb_thm.jpg\" width=\"238\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/zAD2WpYy2blgEAGT.jpg\" target=\"_blank\" data-width=\"1104\" data-height=\"604\" ><img src=\"https://tpucdn.com/img/zAD2WpYy2blgEAGT_thm.jpg\" width=\"238\" height=\"130\" alt=\"\" /></a></div>",
+"summary": "Developers and modders have been doing all sorts of wacky things with the Nintendo Switch 2 ever since its first jailbreak . Apparently, the console can now even run Steam games as long as it's jailbroken. To achieve that, developer Marcus Andre has released Steamgrator , which i",
+"img": "https://www.techpowerup.com/img/2L2Fnes96OND3SRb.jpg",
+"date": "2026-12-27T23:36:32+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"e373d846f0": {
+"feed": "techpowerup-news",
+"title": "Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display",
+"link": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
+"html": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which <a href=\"https://www.techpowerup.com/351499/modder-turns-steam-deck-into-modern-game-boy\" target=\"_blank\">packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy</a>. In a similarly impressive effort, u/wewillmakeitnow on <a rel=\"nofollow\" href=\"https://www.reddit.com/r/Handhelds/comments/1yk9z96/xbox_series_s_handheld/\" target=\"_blank\">Reddit</a> has just published their Xbox Series S handheld build—aka the Xbox Series P—which packs all of the important internals of the Xbox Series S into a 7-inch handheld form factor, replete with custom controllers, custom cooling, and an AMOLED display. <br />\n<br />\nThe main goal simply appears to have been to turn the Xbox Series S into a handheld—a task that required trimming down the original motherboard to fit into a smaller enclosure, engineering a custom heat sink, and creating a custom battery. Looking at previous posts about the project, the new cooling solution seems to have been borrowed from a Gigabyte blower-style GPU cooler, and the battery pack is built with 18650 cells controlled by a discrete ESP32-S3 that has its own built-in display to show and manage battery level, system temperature, and power monitoring duties.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/Y4Q7k1sacZcK3K7S.jpg\" target=\"_blank\" data-width=\"1286\" data-height=\"1373\" ><img src=\"https://tpucdn.com/img/Y4Q7k1sacZcK3K7S_thm.jpg\" width=\"122\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/k6atBwCN1aHAcJ7q.jpg\" target=\"_blank\" data-width=\"950\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/k6atBwCN1aHAcJ7q_thm.jpg\" width=\"129\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/gXh5pN66vC6XXAtq.jpg\" target=\"_blank\" data-width=\"602\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/gXh5pN66vC6XXAtq_thm.jpg\" width=\"82\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display\">Read full story</a></div>",
+"summary": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy . In a similarly impressive effort, u/wewil",
+"img": "https://www.techpowerup.com/img/k6atBwCN1aHAcJ7q.jpg",
+"date": "2026-12-27T23:31:32+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"da631237ea": {
+"feed": "techpowerup-news",
+"title": "GALAX Joins the RTX 3070 Ti Comeback in China at $536",
+"link": "https://www.techpowerup.com/356172/galax-joins-the-rtx-3070-ti-comeback-in-china-at-usd-536",
+"html": "We know that NVIDIA is <a href=\"https://www.techpowerup.com/355871/nvidia-rtx-3070-ti-re-release-rumors-tip-limited-availability-and-pricing-below-rtx-5060-ti\" target=\"_blank\">bringing back the RTX 3070 Ti</a> from 2021 with a new limited production run, and it looks like GALAX is invited to the party too. GALAX now has its GeForce RTX 3070 Ti FIRE <a rel=\"nofollow\" href=\"https://www.ithome.com/1/048/256.htm\" target=\"_blank\">listed on JD.com</a> in Chine for 3,599 yuan, which is roughly $536. That's also 49 yuan less than <a href=\"https://www.techpowerup.com/355947/nvidias-geforce-rtx-3070-ti-returns-to-chinese-stores-with-repurposed-rtx-3080-ti-dies\" target=\"_blank\">Gainward's revived model</a>, so it is undercutting the competition a bit. <a href=\"https://www.techpowerup.com/356023/msi-joins-the-rtx-3070-ti-comeback-with-two-ventus-3x-plus-cards\" target=\"_blank\">MSI</a> and <a href=\"https://www.techpowerup.com/355970/gigabytes-revived-rtx-3070-ti-shows-up-in-europe-at-eur-707\" target=\"_blank\">GIGABYTE</a> have already listed their revived RTX 3070 Ti models too. As for the GALAX FIRE model, it has the reference 1,770 MHz boost clock, so it's a fairly basic variant with no factory overclock. It also has 8 GB of GDDR6X memory, three 90 mm fans, and requires 2x 8-pin PCIe power. <br />\n<br />\nCuriously, the card is rated at 320 W, while the original RTX 3070 Ti from 2021 was a 290 W card. However, we have already seen this play out before with MSI and Gainward's model. The theory there is that the revived RTX 3070 Tis use the bigger GA102 die instead of the original's GA104 GPU. The former was originally used in the RTX 3080 Ti, which also had a 320 W TDP. We don't officially know which die the GALAX model uses. It is a tough sell regardless, since Gainward's RTX 5060 was going for 3,548 yuan in China earlier this month, and is probably a better buy for most gamers.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/QvT8rTAhTjc6b3vL.jpg\" target=\"_blank\" data-width=\"1262\" data-height=\"952\" ><img src=\"https://tpucdn.com/img/QvT8rTAhTjc6b3vL_thm.jpg\" width=\"172\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/LBY3P5Y3NHAzCjOB.jpg\" target=\"_blank\" data-width=\"1302\" data-height=\"734\" ><img src=\"https://tpucdn.com/img/LBY3P5Y3NHAzCjOB_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a></div>",
+"summary": "We know that NVIDIA is bringing back the RTX 3070 Ti from 2021 with a new limited production run, and it looks like GALAX is invited to the party too. GALAX now has its GeForce RTX 3070 Ti FIRE listed on JD.com in Chine for 3,599 yuan, which is roughly $536. That's also 49 yuan l",
+"img": "https://www.techpowerup.com/img/LBY3P5Y3NHAzCjOB.jpg",
+"date": "2026-12-27T23:14:47+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"13314dc4da": {
+"feed": "techpowerup-news",
+"title": "Tex Electronics Reveals Ergonomic Keyboard with Integrated Trackpoint",
+"link": "https://www.techpowerup.com/356170/tex-electronics-reveals-ergonomic-keyboard-with-integrated-trackpoint",
+"html": "Tex is a niche keyboard maker known for designing and producing mechanical keyboards with uniquely retro looks and integrated trackpoint pointing devices and mouse buttons. Now, the Taiwanese keyboard maker appears to be tackling the world of split ergonomic keyboards with the Tex Ergo, and the design also appears to be taking something of a left turn compared to the brand's older models. No official launch date has yet been set for the Tex Ergo, but the keyboard does have its own section of the <a rel=\"nofollow\" href=\"https://tex.com.tw/#ergo\" target=\"_blank\">Tex site, which reveals a number of key features</a>.<br />\n<br />\nThe Tex Ergo will be a split ergonomic keyboard with a 65% split layout and a trackpoint built into the right half of the keyboard, adjacent to the H key. The 65% layout means that the Ergo will have dedicated arrow keys and a four-key navigation cluster on the right side of the keyboard. Additionally, it will feature four mouse keys—two on each side of the keyboard, under each side's respective space bar key. The design of the Tex Ergo is unique among the Tex line-up in that it embodies something of a minimalist cassette-futurism aesthetic, with what looks like an aluminium case housing and a large forehead that houses a large programmable knob, an on and off switch for each half, a selector for the Bluetooth channel, a profile selector, and another dial that appears to be related to the keyboard's trackpoint sensitivity. It also swaps out the black retro SA-like keycaps for more pedestrian Cherry keycaps, which look to be of the double-shot variety.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/6R10WhSzL0yRAqP7.jpg\" target=\"_blank\" data-width=\"1420\" data-height=\"924\" ><img src=\"https://tpucdn.com/img/6R10WhSzL0yRAqP7_thm.jpg\" width=\"200\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/peucIwCTi8oJ3C6c.jpg\" target=\"_blank\" data-width=\"1100\" data-height=\"734\" ><img src=\"https://tpucdn.com/img/peucIwCTi8oJ3C6c_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/1i6h8Zr3AEs5iix7.jpg\" target=\"_blank\" data-width=\"1100\" data-height=\"734\" ><img src=\"https://tpucdn.com/img/1i6h8Zr3AEs5iix7_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356170/tex-electronics-reveals-ergonomic-keyboard-with-integrated-trackpoint\">Read full story</a></div>",
+"summary": "Tex is a niche keyboard maker known for designing and producing mechanical keyboards with uniquely retro looks and integrated trackpoint pointing devices and mouse buttons. Now, the Taiwanese keyboard maker appears to be tackling the world of split ergonomic keyboards with the Te",
+"img": "https://www.techpowerup.com/img/u1vKwjwdBvFwfcXu.jpg",
+"date": "2026-12-27T22:57:49+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"e6485c604f": {
+"feed": "techpowerup-news",
+"title": "NVIDIA Plans Top-Tier AI Models, Leaves the Specializing to Partners",
+"link": "https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners",
+"html": "It shouldn't come as a surprise that NVIDIA wants a spot among the companies building top-tier AI models, and that's what CEO Jensen Huang confirmed recently on the <a rel=\"nofollow\" href=\"https://www.youtube.com/watch?v=RW2ExRs1U3o\" target=\"_blank\">No Priors podcast</a>. In his first interview since <a href=\"https://www.techpowerup.com/355111/jensen-huang-reinstated-as-ceo-of-nvidia\" target=\"_blank\">being reinstated</a>, Huang said NVIDIA is &quot;going to be a frontier AI model company.&quot; It currently has five families of open models. Cosmos is for physical AI, GR00T for humanoid robots, Alpamayo for self-driving, BioNeMo for biology, and <a href=\"https://www.techpowerup.com/344102/nvidia-debuts-nemotron-3-family-of-open-models\" target=\"_blank\">Nemotron for language</a>. Huang says NVIDIA already leads in all of them except language, which is the same category as chatbots and coding agents. <br />\n<br />\nNVIDIA is apparently betting on Nemotron 4 to close that gap. Huang isn't promising a rival to ChatGPT, and he fully expects OpenAI, Anthropic, and Google to stay strong in general-purpose models. Instead, NVIDIA would build the base model and rely on partners such as Perplexity, Mistral, and Cognition to train it further for specialized work. In an early example, <a rel=\"nofollow\" href=\"https://mistral.ai/news/mistral-5/\" target=\"_blank\">Mistral's 5 Nano and 5 Flash</a> were both pre-trained together with NVIDIA's Nemotron team. The two companies also <a href=\"https://www.techpowerup.com/343621/nvidia-mistral-ai-partner-up-collab-will-accelerate-new-family-of-open-models\" target=\"_blank\">worked together</a> on the Mistral 3 family last year. <a rel=\"nofollow\" href=\"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries\" target=\"_blank\">NVIDIA said</a> earlier this month that Nemotron 4 Super will arrive first in early 2027, with Ultra and Lightning to follow.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/IZ2AnwRuAHqxBzwM.jpg\" target=\"_blank\" data-width=\"1280\" data-height=\"853\" ><img src=\"https://tpucdn.com/img/IZ2AnwRuAHqxBzwM_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/D9MAgnn2OYwH0S2B.jpg\" target=\"_blank\" data-width=\"638\" data-height=\"357\" ><img src=\"https://tpucdn.com/img/D9MAgnn2OYwH0S2B_thm.jpg\" width=\"232\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/tYLuI4GHFMinAW4E.jpg\" target=\"_blank\" data-width=\"745\" data-height=\"450\" ><img src=\"https://tpucdn.com/img/tYLuI4GHFMinAW4E_thm.jpg\" width=\"215\" height=\"130\" alt=\"\" /></a></div>",
+"summary": "It shouldn't come as a surprise that NVIDIA wants a spot among the companies building top-tier AI models, and that's what CEO Jensen Huang confirmed recently on the No Priors podcast . In his first interview since being reinstated , Huang said NVIDIA is \"going to be a frontier AI",
+"img": "https://www.techpowerup.com/img/tYLuI4GHFMinAW4E.jpg",
+"date": "2026-12-27T22:52:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Firmenstrategie"
+},
+"54520197cd": {
+"feed": "techpowerup-news",
+"title": "Akko Teases 65% Low-Profile Mechanical Keyboard with AI Integrations for Global Launch in 2027",
+"link": "https://www.techpowerup.com/356165/akko-teases-65-low-profile-mechanical-keyboard-with-ai-integrations-for-global-launch-in-2027",
+"html": "With CES 2027 fast approaching, it's not a surprise to see brands starting to show off new products planned for launch in 2027, and Akko is no different. The peripherals maker known for its mechanical keyboards recently published a teaser on X revealing a new keyboard called the Linx68. Akko already launched the Linx68 in July 2026 <a rel=\"nofollow\" href=\"https://linx.akkogear.com/\" target=\"_blank\">in China</a>, but it appears to be planning an international launch for the new keyboard as well as packing a few new tricks up its sleeve for that launch. <br />\n<br />\nThe Linx68 has a fairly standard compact 65% layout, with four navigation keys to the right of the main alphanumeric cluster, and an aluminium chassis. The headline feature of the Linx68, however, is its large 29 mm knob, LED light bar, and 2.79-inch, 148 × 428 pixel, full-color LCD on the left edge of the keyboard. One addition that Akko appears to be making for the international launch is AI integrations in that screen. Where the Chinese product page doesn't officially mention anything about AI integration, Akko's preview on X shows a ChatGPT Codex dashboard with token usage recorded on the display. It will also apparently have custom apps built into the display, but Akko didn't specify what those apps would be able to do.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/vd3NiPKDiEj9krXg.jpg\" target=\"_blank\" data-width=\"1199\" data-height=\"959\" ><img src=\"https://tpucdn.com/img/vd3NiPKDiEj9krXg_thm.jpg\" width=\"163\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/aW7gt4zWyaKMVggL.jpg\" target=\"_blank\" data-width=\"1799\" data-height=\"927\" ><img src=\"https://tpucdn.com/img/aW7gt4zWyaKMVggL_thm.jpg\" width=\"252\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/aB73xbydF4xpA9Xb.jpg\" target=\"_blank\" data-width=\"743\" data-height=\"900\" ><img src=\"https://tpucdn.com/img/aB73xbydF4xpA9Xb_thm.jpg\" width=\"107\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356165/akko-teases-65-low-profile-mechanical-keyboard-with-ai-integrations-for-global-launch-in-2027\">Read full story</a></div>",
+"summary": "With CES 2027 fast approaching, it's not a surprise to see brands starting to show off new products planned for launch in 2027, and Akko is no different. The peripherals maker known for its mechanical keyboards recently published a teaser on X revealing a new keyboard called the ",
+"img": "https://www.techpowerup.com/img/OifCaHMDbrO8L4pH.jpg",
+"date": "2026-12-27T22:24:24+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"dbf2fd20dc": {
+"feed": "techpowerup-news",
+"title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E",
+"link": "https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
+"html": "SK hynix Inc. (or &quot;the company&quot;, www.skhynix.com) announced today that it has completed the development of 'HBM4E,' its next-generation, ultra-high-performance DRAM for AI, and has started mass production.<blockquote class=\"quote\"><small>Justin Kim, President and Head of AI Infra (Chief Marketing Officer) at SK hynix</small>&quot;By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level optimization tailored to their needs,&quot; &quot;We will work closely with our customers to ensure we can deliver at scale right when they need it, aligned with their product launch schedules.&quot;</blockquote><div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/DfDOhvXZttJSaCzg.jpg\" target=\"_blank\" data-width=\"1260\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/DfDOhvXZttJSaCzg_thm.jpg\" width=\"171\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/z092hX9pC8mZNClW.jpg\" target=\"_blank\" data-width=\"1102\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/z092hX9pC8mZNClW_thm.jpg\" width=\"149\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356167/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e\">Read full story</a></div>",
+"summary": "SK hynix Inc. (or \"the company\", www.skhynix.com) announced today that it has completed the development of 'HBM4E,' its next-generation, ultra-high-performance DRAM for AI, and has started mass production. Justin Kim, President and Head of AI Infra (Chief Marketing Officer) at SK",
+"img": "https://www.techpowerup.com/img/DfDOhvXZttJSaCzg.jpg",
+"date": "2026-12-27T21:31:01+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"e162b0ca51": {
+"feed": "techpowerup-news",
+"title": "ASUS Walks Back \"Next-Generation Graphics Cards\" Promise for CES 2027",
+"link": "https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027",
+"html": "We <a href=\"https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027\" target=\"_blank\">recently covered that ASUS had released a teaser promising &quot;next-generation graphics cards and power solutions&quot;</a> at CES 2027, with new hardware specifically coming to the ROG Zephyrus line-up, but it now appears as though the hardware OEM has walked back that claim, with an updated version of the press release now reading &quot;innovative graphics card and power solutions,&quot; instead. By the sounds of the rest of the announcement, ASUS still plans on launching new hardware at CES 2027, but it's likely that the &quot;next-gen&quot; language was flagged and edited out because it sounded too much like NVIDIA or AMD was planning to launch a new series of gaming GPUs. <br />\n<br />\nAs our original report on the teaser pointed out, with the RTX 5080 24 GB and RTX 50 Super-series GPUs seemingly on ice over high DRAM prices, and AMD only slated to launch new GPUs around 2028, the &quot;innovative graphics card and power solutions&quot; are likely simple visual and cooler updates to existing NVIDIA GPUs. ASUS is also promising hardware updates to the ROG Zephyrus line-up, which is its high-end compact gaming laptop series, which is <a href=\"https://www.techpowerup.com/356025/asus-shows-first-glimpse-of-new-rog-zephyrus-laptops-for-ces-2027\" target=\"_blank\">lining up to be a solid launch based on Intel's Core Ultra 9 386H CPU</a>.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/DtlZArveBNYe9tau.jpg\" target=\"_blank\" data-width=\"1266\" data-height=\"712\" ><img src=\"https://tpucdn.com/img/DtlZArveBNYe9tau_thm.jpg\" width=\"231\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/LpUwhx9OnIDyc4Ko.jpg\" target=\"_blank\" data-width=\"1175\" data-height=\"573\" ><img src=\"https://tpucdn.com/img/LpUwhx9OnIDyc4Ko_thm.jpg\" width=\"267\" height=\"130\" alt=\"\" /></a></div>",
+"summary": "We recently covered that ASUS had released a teaser promising \"next-generation graphics cards and power solutions\" at CES 2027, with new hardware specifically coming to the ROG Zephyrus line-up, but it now appears as though the hardware OEM has walked back that claim, with an upd",
+"img": "https://www.techpowerup.com/img/LpUwhx9OnIDyc4Ko.jpg",
+"date": "2026-12-27T20:38:42+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"7057af52fa": {
+"feed": "techpowerup-news",
+"title": "Keychron Publishes Magnetic Keyboard Firmware Underpinning HE 8K-Series Gaming Keyboards",
+"link": "https://www.techpowerup.com/356159/keychron-publishes-magnetic-keyboard-firmware-underpinning-he-8k-series-gaming-keyboards",
+"html": "Keychron was once known for using the open-source QMK firmware in its mechanical keyboards and publishing firmware files as dictated by <a rel=\"nofollow\" href=\"https://qmk.fm/licence\" target=\"_blank\">QMK's licensing terms</a>, although sometimes with a notable delay in publishing following the launch of an actual product. One of the big questions surrounding the launch of the new HE 8K keyboards, <a href=\"https://www.techpowerup.com/354273/keychron-launches-steampunk-q19-he-8k-gaming-keyboard\" target=\"_blank\">like the Q19 HE 8K</a>, was what happened to those open firmware policies that previously enabled a lot of mods and custom firmware hacks. Much like it has with its open-source mouse firmware, Keychron has officially published that keyboard firmware in <a rel=\"nofollow\" href=\"https://mkf.gg/?v=2\" target=\"_blank\">MKF</a> (Magnetic Keyboard Firmware). <br />\n<br />\nThe keyboard firmware includes features like 8 kHz polling, support for both rapid trigger and adjustable actuation with a resolution of up to 0.01 mm, as well as SOCD, DKS, and analogue input, among others. Some of Keychron's other claims include single-key latency of 1.4 ms and multi-key latency of 1.5 ms. As is the case in Keychron Launcher, the firmware includes the code necessary for analogue input curve adjustment. MKF is published under the Gnu Public License version 3.0, and allows for community contributions, redistribution, and open development. Keychron also notes that, while MKF is designed for 8 kHz polling and high-performance wired connectivity, &quot;future directions may include other polling rates, such as 1 kHz, and wireless connectivity as the project evolves.&quot;<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/C6DuG2qyG2CSlcNl.jpg\" target=\"_blank\" data-width=\"1008\" data-height=\"710\" ><img src=\"https://tpucdn.com/img/C6DuG2qyG2CSlcNl_thm.jpg\" width=\"185\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/idUoDCjeskDsw8Jp.jpg\" target=\"_blank\" data-width=\"1349\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/idUoDCjeskDsw8Jp_thm.jpg\" width=\"183\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356159/keychron-publishes-magnetic-keyboard-firmware-underpinning-he-8k-series-gaming-keyboards\">Read full story</a></div>",
+"summary": "Keychron was once known for using the open-source QMK firmware in its mechanical keyboards and publishing firmware files as dictated by QMK's licensing terms , although sometimes with a notable delay in publishing following the launch of an actual product. One of the big question",
+"img": "https://www.techpowerup.com/img/C6DuG2qyG2CSlcNl.jpg",
+"date": "2026-12-27T20:14:02+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"6b8ca8fbab": {
+"feed": "techpowerup-news",
+"title": "AI-Powered Reverse Engineering Comes for Firmware: MSI QD-OLED Monitor Gets New Features with Custom Firmware",
+"link": "https://www.techpowerup.com/356157/ai-powered-reverse-engineering-comes-for-firmware-msi-qd-oled-monitor-gets-new-features-with-custom-firmware",
+"html": "While the <a href=\"https://www.techpowerup.com/354820/video-game-workers-and-ai-40-use-it-but-55-think-its-bad-news\" target=\"_blank\">impact of generative AI and LLMs has been hotly debated</a> on and off the internet, it can be argued that it has enabled amateur developers and even non-technical users to get more out of their hardware and software via AI-powered decompilation and reverse-engineering. Recently, u/Jazzlike-Row-1969 on <a rel=\"nofollow\" href=\"https://www.reddit.com/r/OLED_Gaming/comments/1yudu07/i_made_custom_firmware_for_my_msi_mpg_322urx/\" target=\"_blank\">Reddit</a> ran into a feature wall with their MSI MPG 322URX QD-OLED monitor when trying to correct for VRR anti-flicker, so they used ChatGPT and Codex to reverse-engineer and add new features to the monitor's firmware. <br />\n<br />\n[Editor's note: Our <a href=\"https://www.techpowerup.com/review/msi-mpg-322urx-qd-oled/\" target=\"_blank\">in-depth review of the MSI MPG 322URX QD-OLED monitor</a> is now live]<br />\n<br />\nThe new features range from basic things, like anti-flicker with three intensity levels, SDR brightness adjustment saturation adjustment, and gamma adjustment, to more niche features, like additional Navi Key shortcuts, corner uniformity settings, six-axis color and hue settings, and OSD position adjustments. The main goal was to get VRR anti-flicker implemented, and that was achieved by implementing three separate VRR ranges; 60-240 Hz, 100-240 Hz, and 120-240 Hz. This takes inspiration from MSI's own anti-flicker tech in newer OLED monitors, and the user says that there is an observable reduction in flicker, although there is no scientific testing to back that up.<div class=\"imgcontainer\"><a href=\"https://www.techpowerup.com/img/fhKqx2vVDs7SVSB5.jpg\" target=\"_blank\" data-width=\"960\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/fhKqx2vVDs7SVSB5_thm.jpg\" width=\"130\" height=\"130\" alt=\"\" /></a> <a href=\"https://www.techpowerup.com/img/RnOYQihZ80juH45p.jpg\" target=\"_blank\" data-width=\"1440\" data-height=\"960\" ><img src=\"https://tpucdn.com/img/RnOYQihZ80juH45p_thm.jpg\" width=\"195\" height=\"130\" alt=\"\" /></a> </div><div class=\"readmore\"><a href=\"https://www.techpowerup.com/356157/ai-powered-reverse-engineering-comes-for-firmware-msi-qd-oled-monitor-gets-new-features-with-custom-firmware\">Read full story</a></div>",
+"summary": "While the impact of generative AI and LLMs has been hotly debated on and off the internet, it can be argued that it has enabled amateur developers and even non-technical users to get more out of their hardware and software via AI-powered decompilation and reverse-engineering. Rec",
+"img": "https://www.techpowerup.com/img/fhKqx2vVDs7SVSB5.jpg",
+"date": "2026-12-27T19:09:37+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"45d71fb15c": {
+"feed": "techpowerup-reviews",
+"title": "Zalman D40 Review",
+"link": "https://www.techpowerup.com/review/zalman-d40/",
+"html": "Zalman's D40 ATX case has seven RGB fans and tinted glass panels as standard despite costing just $80. It's quiet, can house 360 mm AIO liquid coolers and the end result is a great-looking case for budget builders. But has it had to cut corners elsewhere to hit that low price tag?",
+"summary": "Zalman's D40 ATX case has seven RGB fans and tinted glass panels as standard despite costing just $80. It's quiet, can house 360 mm AIO liquid coolers and the end result is a great-looking case for budget builders. But has it had to cut corners elsewhere to hit that low price tag",
+"img": "https://www.techpowerup.com/review/zalman-d40/images/small.png",
+"date": "2026-12-27T19:08:27+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"d8ca3b8a78": {
+"feed": "windowslatest",
+"title": "I tested a free Rust rebuild of Windows 11’s shell, and it ran up to 10x faster than Microsoft’s, from Task Manager to File Explorer and the taskbar",
+"link": "https://www.windowslatest.com/2026/12/28/i-tested-a-free-rust-rebuild-of-windows-11s-shell-and-it-ran-up-to-10x-faster-than-microsofts-from-task-manager-to-file-explorer-and-the-taskbar/",
+"html": "<p>Windows 11’s Media Player needed four seconds to show a short video on our 4GB RAM virtual machine. WinRust, a free open-source project written in Rust, did it in half a second and left 600MB more memory free. But it isn’t code-signed, and its roadmap says many features were “not run on a live system.”</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.windowslatest.com/2026/12/28/i-tested-a-free-rust-rebuild-of-windows-11s-shell-and-it-ran-up-to-10x-faster-than-microsofts-from-task-manager-to-file-explorer-and-the-taskbar/\">I tested a free Rust rebuild of Windows 11&#8217;s shell, and it ran up to 10x faster than Microsoft&#8217;s, from Task Manager to File Explorer and the taskbar</a> appeared first on <a rel=\"nofollow\" href=\"https://www.windowslatest.com\">Windows Latest</a></p>",
+"summary": "Windows 11’s Media Player needed four seconds to show a short video on our 4GB RAM virtual machine. WinRust, a free open-source project written in Rust, did it in half a second and left 600MB more memory free. But it isn’t code-signed, and its roadmap says many features were “not",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Hands-on-with-WinRust-Windows-11-with-Rust.jpg",
+"date": "2026-12-28T11:50:48+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"24858eabb5": {
+"feed": "windowslatest",
+"title": "“Why can’t it vibe-code using its own frameworks?”: An ex-Microsoft Windows 7 manager questions why Windows 11’s AI-built Photos app is a web app",
+"link": "https://www.windowslatest.com/2026/12/28/why-cant-it-vibe-code-using-its-own-frameworks-an-ex-microsoft-windows-7-manager-questions-why-windows-11s-ai-built-photos-app-is-a-web-app/",
+"html": "<p>Nadella once said that 20% to 30% of the code at Microsoft was being written using AI. He made that bold claim almost a year ago, but it looks like the number is on the higher side. More recently, Microsoft said it built the Windows Photos app using WebView2 and WebGL with Claude Code, and [&#8230;]</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.windowslatest.com/2026/12/28/why-cant-it-vibe-code-using-its-own-frameworks-an-ex-microsoft-windows-7-manager-questions-why-windows-11s-ai-built-photos-app-is-a-web-app/\">&#8220;Why can&#8217;t it vibe-code using its own frameworks?&#8221;: An ex-Microsoft Windows 7 manager questions why Windows 11&#8217;s AI-built Photos app is a web app</a> appeared first on <a rel=\"nofollow\" href=\"https://www.windowslatest.com\">Windows Latest</a></p>",
+"summary": "Nadella once said that 20% to 30% of the code at Microsoft was being written using AI. He made that bold claim almost a year ago, but it looks like the number is on the higher side. More recently, Microsoft said it built the Windows Photos app using WebView2 and WebGL with Claude",
+"img": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-Photos-app-coded-using-WebView2-and-AI.jpg",
+"date": "2026-12-27T22:08:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Meinung/Debatte, kein neues Modell",
+"img_tried": true
+},
+"f1bbaac5e5": {
+"feed": "ghacks",
+"title": "PlayStation Privacy Policy Lets Sony Train AI on Player Data, and There Is No Opt-Out Setting",
+"link": "https://www.ghacks.net/2026/12/28/playstation-privacy-policy-sony-ai-training/",
+"html": "<p>The PlayStation privacy policy now allows Sony to use players' personal information to develop and train artificial intelligence models.</p>\n<p>Thank you for being a Ghacks reader. The post <a href=\"https://www.ghacks.net/2026/12/28/playstation-privacy-policy-sony-ai-training/\">PlayStation Privacy Policy Lets Sony Train AI on Player Data, and There Is No Opt-Out Setting</a> appeared first on <a href=\"https://www.ghacks.net\">gHacks</a>.</p>",
+"summary": "The PlayStation privacy policy now allows Sony to use players' personal information to develop and train artificial intelligence models. Thank you for being a Ghacks reader. The post PlayStation Privacy Policy Lets Sony Train AI on Player Data, and There Is No Opt-Out Setting app",
+"img": "https://www.ghacks.net/wp-content/uploads/2026/12/playstation-privacy-policy-sony-ai-training.webp",
+"date": "2026-12-28T11:44:14+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Datennutzung, Datenschutzstreit"
+},
+"0fd9a13d90": {
+"feed": "heise",
+"title": "macOS: ChatGPT-App verliert Intel-Unterstützung",
+"link": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht.",
+"summary": "Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/2/4/shutterstock_2427127537_effekt_glitch-720c72ab3d98e702.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T11:46:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Meldung ohne neue Funktion",
+"img_tried": true
+},
+"2d1aa399b0": {
+"feed": "heise",
+"title": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
+"link": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.",
+"summary": "Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/5/0/5/Megaspeed-Logo-66d408c80118eee1.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T11:40:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Anklage, Exportkontrollen, KI-Chips, Politikkonflikt",
+"img_tried": true
+},
+"27031c2a3c": {
+"feed": "heise",
+"title": "heise-Angebot: Webinar: Der Q-Tag rückt näher – jetzt quantensicher werden!",
+"link": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Krypto-Bestandsaufnahme, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren - unser Webinar zeigt, wie Sie diese Aufgaben angehen.",
+"summary": "Krypto-Bestandsaufnahme, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren - unser Webinar zeigt, wie Sie diese Aufgaben angehen.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/7/3/Quanten-sicher_ticker_1920x1080-11e4fbb84bfff70a.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T11:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Werbung für Webinar",
+"img_tried": true
+},
+"c2c5921f35": {
+"feed": "heise",
+"title": "iPhone Duo: Apple warnt vor Dingen, die Nutzer nicht tun sollten",
+"link": "https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Apples teuerstes iPhone überhaupt ist teilweise recht empfindlich. Die entsprechenden Bereiche trägt Apple in einem offiziellen Hilfsdokument zusammen.",
+"summary": "Apples teuerstes iPhone überhaupt ist teilweise recht empfindlich. Die entsprechenden Bereiche trägt Apple in einem offiziellen Hilfsdokument zusammen.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/2/6/sstk-4215453729-bangkok-thailand-23-oktober-2026-mehrere-neue-ap-87e8f8b7fd9d3ec3.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T10:54:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"da440a8a84": {
+"feed": "heise",
+"title": "40C3: Warum ein geknackter Bahnfunk noch keinen Zug steuert",
+"link": "https://www.heise.de/news/40C3-Warum-ein-geknackter-Bahnfunk-noch-keinen-Zug-steuert-11572289.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Die GSM-R-Verschlüsselung ist geknackt, Fahrbefehle lassen sich damit nicht fälschen. Auf dem 40C3 erklären Forschende, warum – und was das für FRMCS heißt.",
+"summary": "Die GSM-R-Verschlüsselung ist geknackt, Fahrbefehle lassen sich damit nicht fälschen. Auf dem 40C3 erklären Forschende, warum – und was das für FRMCS heißt.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/3/1/gsm-r-7a6499e0a77b4836.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T10:10:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"d9ae0408e4": {
+"feed": "heise",
+"title": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen",
+"link": "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Der Kongress will Peking von den besten KI-Chips abschneiden. Trump bangt um die Beziehung zu China und macht bei dem Gesetzespaket einen Rückzieher.",
+"summary": "Der Kongress will Peking von den besten KI-Chips abschneiden. Trump bangt um die Beziehung zu China und macht bei dem Gesetzespaket einen Rückzieher.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/9/4/shutterstock_2344284257-eb43e125e12af658.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T10:02:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Trump, Politikkonflikt mit China",
+"img_tried": true
+},
+"1e82fd5ab7": {
+"feed": "heise",
+"title": "heise-Angebot: c’t-Webinar: Photovoltaik für Einsteiger",
+"link": "https://www.heise.de/news/c-t-Webinar-Photovoltaik-fuer-Einsteiger-11559652.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Module, Wechselrichter, Speicher: Im Webinar lernen Einsteiger, wie sie ihre Photovoltaikanlage richtig planen und wirtschaftlich bewerten.",
+"summary": "Module, Wechselrichter, Speicher: Im Webinar lernen Einsteiger, wie sie ihre Photovoltaikanlage richtig planen und wirtschaftlich bewerten.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/8/4/photovoltaik_fuer_einsteiger_ticker-1920x1080px-7121d11c777141e2.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T09:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Werbung für Webinar",
+"img_tried": true
+},
+"954e6f3008": {
+"feed": "heise",
+"title": "40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+"link": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.",
+"summary": "Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/3/9/martin-eafad4c8197cfaaa.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T07:42:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"ce60202449": {
+"feed": "heise",
+"title": "heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
+"link": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.",
+"summary": "Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/4/0/2/Mobile-Device-Management-Ticker-Header-16-9-b0e3e3468e2406ec.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T07:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Werbung für Workshop",
+"img_tried": true
+},
+"dc72a25d14": {
+"feed": "heise",
+"title": "Contra E-Autos schnell Laden: Faszinierend, aber nur selten tatsächlich wichtig",
+"link": "https://www.heise.de/meinung/Contra-E-Autos-schnell-Laden-Faszinierend-aber-nur-selten-tatsaechlich-wichtig-11547153.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Rasantes Laden nimmt in vielen Debatten rund um den Antriebswandel eine zentrale Rolle ein. Dabei ist es nur selten wirklich nötig, kommentiert Martin Franz.",
+"summary": "Rasantes Laden nimmt in vielen Debatten rund um den Antriebswandel eine zentrale Rolle ein. Dabei ist es nur selten wirklich nötig, kommentiert Martin Franz.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/7/3/8/61-98424f2ffbdbb8e8.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T06:33:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Meinungskommentar",
+"img_tried": true
+},
+"5f0ec3ec1e": {
+"feed": "heise",
+"title": "Elektroautos: Warum Schnellladen unausweichlich ist",
+"link": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
+"summary": "E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/8/3/1/XPeng_G9-125e50da795496dc.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T06:33:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Meinungskommentar",
+"img_tried": true
+},
+"4e9c318f70": {
+"feed": "heise",
+"title": "China setzt Touchscreens im Auto Grenzen",
+"link": "https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen die Bedienung von Autos ins Visier.",
+"summary": "Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen die Bedienung von Autos ins Visier.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/5/2/03-4fb281549bb25c1f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T06:08:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"1155e89bdd": {
+"feed": "heise",
+"title": "40C3: Warum die EU-Staaten die EUDI-Wallet-Frist gerissen haben",
+"link": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist.",
+"summary": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/0/3/bianca-2a95878ca9dff19d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-27T19:51:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"a0c47a69e8": {
+"feed": "heise",
+"title": "Die besten Saugroboter im Test: Aufzug für die Wischmopps, Greifarm für Socken",
+"link": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-die-wischmopps-greifarm-fuer-socken/2dxtvlp?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+"html": "Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.",
+"summary": "Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.",
+"img": "https://ocdn.eu/pulscms-transforms/1/9MIk9kpTURBXy81NjViZDI1ZGNhNTgwNjFjMzUzNDBmN2U4YWUzNDI4NS5qcGeSlQMBAM0PHM0IgJUCzQSwzQJ2w8PeAAGhMAI",
+"date": "2026-12-27T19:00:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"6f11133038": {
+"feed": "heise-security",
+"title": "40C3: Warum ein geknackter Bahnfunk noch keinen Zug steuert",
+"link": "https://www.heise.de/news/40C3-Warum-ein-geknackter-Bahnfunk-noch-keinen-Zug-steuert-11572289.html",
+"html": "Die GSM-R-Verschlüsselung ist geknackt, Fahrbefehle lassen sich damit nicht fälschen. Auf dem 40C3 erklären Forschende, warum – und was das für FRMCS heißt.",
+"summary": "Die GSM-R-Verschlüsselung ist geknackt, Fahrbefehle lassen sich damit nicht fälschen. Auf dem 40C3 erklären Forschende, warum – und was das für FRMCS heißt.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/3/1/gsm-r-7a6499e0a77b4836.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T10:10:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"f0d5f2f706": {
+"feed": "heise-security",
+"title": "40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+"link": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
+"html": "Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.",
+"summary": "Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/3/9/martin-eafad4c8197cfaaa.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-28T07:42:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"63c1143374": {
+"feed": "heise-security",
+"title": "40C3: Warum die EU-Staaten die EUDI-Wallet-Frist gerissen haben",
+"link": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html",
+"html": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist.",
+"summary": "Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist.",
+"img": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/4/0/3/bianca-2a95878ca9dff19d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+"date": "2026-12-27T19:51:00+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": "",
+"img_tried": true
+},
+"57519d61c1": {
+"feed": "igorslab",
+"title": "Bots, Proxys, KI-Sperren und betreutes Crawlen: Warum man die Firewall besser atmen und der KI damit bewusst Luft lassen sollte",
+"link": "https://www.igorslab.de/bots-proxys-ki-sperren-und-betreutes-crawlen-warum-ich-meine-firewall-jetzt-atmen-und-der-ki-damit-bewusst-luft-lasse/",
+"html": "Der Bericht beschreibt den Wechsel von dauerhaft gepflegten Firewall-Regeln zu einer automatisierten, zeitlich begrenzten Prüfung auffälliger Zugriffe. Nach Darstellung des Autors hält ein Wächterprogramm auf einem Mini-PC den Server seit dem 19. Dezember ruhig, während es verdächtige Anfragen weiterhin prüft und erwünschte Such- und KI-Dienste möglichst passieren lässt. Die zugrunde liegenden Zahlen stammen überwiegend aus Cloudflare-Analysen und werden im Artikel als hochgerechnete Stichproben ausgewiesen. Wichtigste Fakten Die Bot-Wellen wechselten zwischen Heimanschlüssen, Rechenzentren und Cloud-Anbietern.",
+"summary": "Der Bericht beschreibt den Wechsel von dauerhaft gepflegten Firewall-Regeln zu einer automatisierten, zeitlich begrenzten Prüfung auffälliger Zugriffe. Nach Darstellung des Autors hält ein Wächterprogramm auf einem Mini-PC den Server seit dem 19. Dezember ruhig, während es verdäc",
+"img": "https://www.igorslab.de/wp-content/uploads/2026/12/Desktop-New.jpg",
+"date": "2026-12-28T04:30:30+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Crawler-Debatte, kein neues Modell"
+},
+"4ad56b1fa7": {
+"feed": "arstechnica",
+"title": "TV Technica: Our picks for best 2026 shows",
+"link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+"html": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+"summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg",
+"date": "2026-12-28T12:00:05+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"721598f6e6": {
+"feed": "the-decoder",
+"title": "Google schränkt ab Januar 2027 den Zugriff durch KI-Agenten auf Werbeplattformen ein",
+"link": "https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/",
+"html": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.de/wp-content/uploads/2026/04/google_logo_wall.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" style=\"height: auto; margin-bottom: 10px;\" decoding=\"async\" fetchpriority=\"high\" /></p>\n<p>        Google verbietet ab Januar 2027 den unbefugten Zugriff durch KI-Agenten und autonome Browser auf seine Werbeplattformen. Wer bisher Drittanbieter-Tools, Cloud-VMs oder eigene Skripte auf der Web-Oberfläche von Google Ad Manager nutzt, muss auf offizielle APIs umstellen. Google begründet den Schritt mit dem Schutz vor schädlichen Aktivitäten und der Stabilität seiner Plattformen.</p>\n<p>Der Artikel <a href=\"https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/\">Google schränkt ab Januar 2027 den Zugriff durch KI-Agenten auf Werbeplattformen ein</a> erschien zuerst auf <a href=\"https://the-decoder.de\">The Decoder</a>.</p>",
+"summary": "Google verbietet ab Januar 2027 den unbefugten Zugriff durch KI-Agenten und autonome Browser auf seine Werbeplattformen. Wer bisher Drittanbieter-Tools, Cloud-VMs oder eigene Skripte auf der Web-Oberfläche von Google Ad Manager nutzt, muss auf offizielle APIs umstellen. Google be",
+"img": "https://the-decoder.de/wp-content/uploads/2026/04/google_logo_wall.png",
+"date": "2026-12-28T11:33:23+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Regulierung/Firmenstrategie, keine neue Funktion"
+},
+"25fcd50331": {
+"feed": "the-decoder",
+"title": "Deepmind-Forscher: Warum erst bessere KI-Koordination die Wirtschaft umkrempeln könnte",
+"link": "https://the-decoder.de/deepmind-forscher-warum-erst-bessere-ki-koordination-die-wirtschaft-umkrempeln-koennte/",
+"html": "<p><img width=\"1360\" height=\"768\" src=\"https://the-decoder.de/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" style=\"height: auto; margin-bottom: 10px;\" decoding=\"async\" /></p>\n<p>        Ein theoretisches Modell von Google-Deepmind-Forschern erklärt, warum der große wirtschaftliche KI-Umbruch bisher ausbleibt: Aktuelle Modelle überzeugen zwar in Einzelaufgaben, sind aber noch schwach in der Koordination. Dank \"Mosaik-Intelligenz\" können menschliche Teams sie deshalb ausstechen. Überschreitet KI diese Schwelle, droht jedoch ein abrupter Wandel bei Firmengrößen, Jobs und Löhnen.</p>\n<p>Der Artikel <a href=\"https://the-decoder.de/deepmind-forscher-warum-erst-bessere-ki-koordination-die-wirtschaft-umkrempeln-koennte/\">Deepmind-Forscher: Warum erst bessere KI-Koordination die Wirtschaft umkrempeln könnte</a> erschien zuerst auf <a href=\"https://the-decoder.de\">The Decoder</a>.</p>",
+"summary": "Ein theoretisches Modell von Google-Deepmind-Forschern erklärt, warum der große wirtschaftliche KI-Umbruch bisher ausbleibt: Aktuelle Modelle überzeugen zwar in Einzelaufgaben, sind aber noch schwach in der Koordination. Dank \"Mosaik-Intelligenz\" können menschliche Teams sie desh",
+"img": "https://the-decoder.de/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
+"date": "2026-12-28T10:16:06+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Studie/Analyse zur Wirtschaft"
+},
+"e1b61bd8ab": {
+"feed": "the-decoder",
+"title": "KI-Agenten bestimmen zunehmend, welche statistischen Methoden Forscher verwenden",
+"link": "https://the-decoder.de/ki-agenten-bestimmen-zunehmend-welche-statistischen-methoden-forscher-verwenden/",
+"html": "<p><img width=\"1344\" height=\"756\" src=\"https://the-decoder.de/wp-content/uploads/2026/12/ai_resaerch_impact.jpg\" class=\"attachment-full size-full wp-post-image\" alt=\"\" style=\"height: auto; margin-bottom: 10px;\" decoding=\"async\" /></p>\n<p>        KI-Agenten beeinflussen zunehmend, welche statistischen Methoden in wissenschaftlichen Studien zum Einsatz kommen. Eine Großstudie mit 1,4 Millionen Preprints zeigt: Bestimmte Verfahren nahmen 2026 auf arXiv um das bis zu 16-Fache zu, besonders in Arbeiten mit KI‑Nutzung. Zugleich entsteht eine Rückkopplungsschleife, weil KI-gestützte Gutachten genau jene Methoden einfordern, die KI-Modelle selbst bevorzugen.</p>\n<p>Der Artikel <a href=\"https://the-decoder.de/ki-agenten-bestimmen-zunehmend-welche-statistischen-methoden-forscher-verwenden/\">KI-Agenten bestimmen zunehmend, welche statistischen Methoden Forscher verwenden</a> erschien zuerst auf <a href=\"https://the-decoder.de\">The Decoder</a>.</p>",
+"summary": "KI-Agenten beeinflussen zunehmend, welche statistischen Methoden in wissenschaftlichen Studien zum Einsatz kommen. Eine Großstudie mit 1,4 Millionen Preprints zeigt: Bestimmte Verfahren nahmen 2026 auf arXiv um das bis zu 16-Fache zu, besonders in Arbeiten mit KI‑Nutzung. Zugleic",
+"img": "https://the-decoder.de/wp-content/uploads/2026/12/ai_resaerch_impact.jpg",
+"date": "2026-12-28T09:14:36+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "KI-Studie, keine neue Funktion"
+},
+"2e5ee33cbf": {
+"feed": "the-decoder",
+"title": "Streit um strengere US-Chipregeln: Trump warnt vor Konflikt mit China und Gefahr für Taiwan",
+"link": "https://the-decoder.de/streit-um-strengere-us-chipregeln-trump-warnt-vor-konflikt-mit-china-und-gefahr-fuer-taiwan/",
+"html": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.de/wp-content/uploads/2026/09/konkurrenz_usa_china.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" style=\"height: auto; margin-bottom: 10px;\" decoding=\"async\" /></p>\n<p>        Donald Trump warnt laut Axios vor einem Dritten Weltkrieg durch verschärfte US-Exportkontrollen für Chips. Den Export-Controls-Modernization-Act will er nicht unterschreiben: Das Gesetz mache einen Angriff auf Taiwan unvermeidlich und treibe Peking zu einer eigenen Chipindustrie. Ein Veto kündigte Trump nicht an. Zum Jahresende könnte das Gesetz trotzdem in Kraft treten.</p>\n<p>Der Artikel <a href=\"https://the-decoder.de/streit-um-strengere-us-chipregeln-trump-warnt-vor-konflikt-mit-china-und-gefahr-fuer-taiwan/\">Streit um strengere US-Chipregeln: Trump warnt vor Konflikt mit China und Gefahr für Taiwan</a> erschien zuerst auf <a href=\"https://the-decoder.de\">The Decoder</a>.</p>",
+"summary": "Donald Trump warnt laut Axios vor einem Dritten Weltkrieg durch verschärfte US-Exportkontrollen für Chips. Den Export-Controls-Modernization-Act will er nicht unterschreiben: Das Gesetz mache einen Angriff auf Taiwan unvermeidlich und treibe Peking zu einer eigenen Chipindustrie.",
+"img": "https://the-decoder.de/wp-content/uploads/2026/09/konkurrenz_usa_china.png",
+"date": "2026-12-28T08:45:37+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "drop",
+"reason": "Trump, Konflikt, Kriegswarnung"
+},
+"e59d2269fd": {
+"feed": "universetoday",
+"title": "Alien Rings Could Be Brighter Than Their Own Planets",
+"link": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
+"html": "<p><img src=\"https://www.universetoday.com/article_images/55a63b93-033c-4bad-82ef-d0132153ab71_20261228_031244.jpg\" alt=\"Artist’s illustration depicting a large exomoon orbiting a distant exoplanet. (Credit: Columbia University/Helena Valenzuela Widerström)\" width=\"1280\" height=\"720\" /></p><p>NASA’s Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific opportunities. This includes using HWO to identify exomoons and exorings, as discussed in a theme of studies published in July 2024 and May 2026 titled “Exomoons and Exorings with the Habitable Worlds Observatory. I. On the Detection of Earth–Moon Analog Shadows and Eclipses” and “Exomoons and Exorings with the Habitable Worlds Observatory. II. Finding “Endor” with Lunar Eclipses”, respectively.</p>",
+"summary": "NASA’s Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific opportunities. This includes using HWO t",
+"img": "https://www.universetoday.com/article_images/55a63b93-033c-4bad-82ef-d0132153ab71_20261228_031244.jpg",
+"date": "2026-12-28T03:17:08+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
+"decision": "keep",
+"reason": ""
+},
+"ff96ab65fc": {
+"feed": "universetoday",
+"title": "Young Star System PDS 70 Mirrors Our Early Solar System",
+"link": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+"html": "<p><img src=\"https://www.universetoday.com/article_images/protoplanetary-system-pds-70.png_750_20261227_224528.png\" alt=\"The planetary system, PDS 70, as observed by the Atacama Large Millimeter/submillimeter Array (ALMA). (Credit: NASA)\" width=\"1280\" height=\"720\" /></p><p>Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out. However, this architecture was almost instantly challenged when the first confirmed exoplanet orbiting a Sun-like star, 51 Pegasi b, was discovered in 1995. What was remarkable about this discovery was it featured a Jupiter-sized exoplanet orbiting dangerously close to its star, known as a “hot Jupiter”, which contradicts our own solar system. But what can solar systems that mimic our own teach us about our solar system’s formation and evolution?</p>",
+"summary": "Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out. However, this architecture was almost instantly challenged when the first confirmed exoplanet orbiting a",
+"img": "https://www.universetoday.com/article_images/protoplanetary-system-pds-70.png_750_20261227_224528.png",
+"date": "2026-12-27T22:49:33+00:00",
+"seen": "2026-12-28T12:32:44.841721+00:00",
 "decision": "keep",
 "reason": ""
 }
