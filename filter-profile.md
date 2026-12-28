@@ -17,6 +17,12 @@ Wissenschaft ab.
   Katastrophenprognosen (auch Klima-Hiobsbotschaften ohne konstruktiven Kern).
 - **KI als Gefahr:** KI für Krieg, Waffen, Überwachung, Tod; KI vernichtet Jobs;
   KI-Untergangswarnungen; Skandale und Streit rund um KI-Firmen.
+- **KI allgemein:** Jede KI-Meldung, die weder ein neues Modell oder eine neue
+  Funktion vorstellt noch praktische Tipps gibt, zum Beispiel Analysen, Meinungen,
+  Kommentare, Studien und Umfragen, Geschäftszahlen, Investitionen und
+  Finanzierungsrunden, Personalien, Firmenstrategie, Rechtsstreit, Regulierung und
+  Politik, Debatten über Folgen der KI, Interviews, Podcasts, Wochenrückblicke und
+  Linksammlungen. Das gilt für alle Feeds, nicht nur für die KI-Kategorie.
 - **Tod, Leid, Katastrophen:** Unglücke, Todesfälle, schwere Krankheiten als
   Schreckensmeldung, Naturkatastrophen mit Opfern.
 - **Werbung:** als "Anzeige" markierte Artikel, reine Deals/Schnäppchen-Werbung.
@@ -30,8 +36,11 @@ Wissenschaft ab.
 ## Behalten (keep)
 
 - Neue Produkte, Tests, Updates, Technik-Erklärungen, Spiele-News.
-- **Positive und neutrale KI-Meldungen:** neue Funktionen und Modelle von Claude,
-  Gemini, ChatGPT und anderen, nützliche Anwendungen. Diese ausdrücklich behalten.
+- **KI-Meldungen nur in zwei Fällen:** (1) Vorstellung oder Einführung eines neuen
+  KI-Modells oder einer neuen Funktion (Claude, Gemini, ChatGPT und andere), also
+  Ankündigung, Start, Freischaltung oder Update mit neuen Fähigkeiten; (2) praktische
+  Tipps, Tricks und Anleitungen zur Nutzung von KI-Werkzeugen. Diese ausdrücklich
+  behalten. Alle anderen KI-Meldungen aussortieren (siehe "KI allgemein").
 - Wissenschaft: Entdeckungen, Astronomie, Geologie, Forschungsergebnisse, auch
   zu Erdbeben oder Vulkanen, wenn sachlich-wissenschaftlich und ohne Opferfokus.
 - Sicherheitslücken und Patches als sachliche Technik-Information (heise security).
