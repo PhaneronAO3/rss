@@ -4,7 +4,47 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<item>
+<title>Ohne neue Hardware: Radeon RX 7900 XT dekodiert AV2 in 4K mit 189 FPS</title>
+<link>https://www.computerbase.de/news/audio-video-foto/ohne-neue-hardware-radeon-rx-7900-xt-dekodiert-av2-in-4k-mit-189-fps.101022/</link>
+<guid isPermaLink="false">1e6d743eb4</guid>
+<pubDate>Tue, 29 Dec 2026 19:10:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/3/5-c2aa4e2b2bd65fb1/article-640x360.34da495b.jpg"><p>YouTube will im kommenden Jahr erste Videos im neuen AV2-Format anbieten. Aktuellen Grafikkarten fehlen jedoch dedizierte Hardwaredecoder für den AV1-Nachfolger. Das Open-Source-Projekt AV2-Vulkan zeigt, wie sich diese Einschränkung umgehen lässt.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/3/5-c2aa4e2b2bd65fb1/article-640x360.34da495b.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Neue Grafikkarten: Auch Intel „Druid“ mit Xe4 soll nicht für Gamer kommen</title>
+<link>https://www.computerbase.de/news/grafikkarten/neue-grafikkarten-auch-intel-druid-mit-xe4-soll-nicht-fuer-gamer-kommen.101027/</link>
+<guid isPermaLink="false">f407316ce4</guid>
+<pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/4/3-e7da1c99d69daac9/article-640x360.b68dd6e3.jpg"><p>Der in Bezug auf Intel wiederholt sehr gut informierte X-Account @jaykihn0 sieht Intel auch mit der nächsten Grafikkarten-Architektur „Xe4“ keine neuen Gaming-Grafikkarten auf den Markt bringen. „Druid“ als separate Gaming-Grafikkarte ist aktuell nicht mehr geplant, heißt es. Schon bei „Celestial“ mit Xe3 gab es sie nicht.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/4/3-e7da1c99d69daac9/article-640x360.b68dd6e3.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Nova Lake und Zen 6: Intel und AMD öffnen NPU-Tuning für Anwender</title>
+<link>https://www.computerbase.de/news/prozessoren/nova-lake-und-zen-6-intel-und-amd-oeffnen-npu-tuning-fuer-anwender.101026/</link>
+<guid isPermaLink="false">98b57a3509</guid>
+<pubDate>Tue, 29 Dec 2026 15:20:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/4/2-e1f873940d9b6e48/article-640x360.f323c873.jpg"><p>Die sogenannte Neural Processing Unit (NPU) für KI-Aufgaben ist aus modernen Prozessoren inzwischen kaum noch wegzudenken. Bei den kommenden CPU-Generationen von AMD und Intel erhalten Anwender mehr Möglichkeiten, die integrierte NPU zu nutzen und zu übertakten.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/4/2-e1f873940d9b6e48/article-640x360.f323c873.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>TPM-Schwachstellen: Windows-Hello-PIN in 40 Stunden geknackt</title>
+<link>https://www.computerbase.de/news/apps/tpm-schwachstellen-windows-hello-pin-in-40-stunden-geknackt.101023/</link>
+<guid isPermaLink="false">a0ec210718</guid>
+<pubDate>Tue, 29 Dec 2026 14:15:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/3/6-9f4585eada6ab5c2/article-640x360.a3da9210.jpg"><p>Sicherheitsforscher haben auf verschlüsselten Testgeräten die Wartezeiten nach falschen PIN-Eingaben umgangen. Eine vierstellige PIN für Windows Hello ermittelten sie in 40 Stunden, eine sechsstellige BitLocker-PIN in 20 Tagen. Dafür benötigten sie physischen Zugriff auf die Geräte und eigens entwickelte Hardware.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/3/6-9f4585eada6ab5c2/article-640x360.a3da9210.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Goldenes Gehäuse: Cooler Master vergoldet das MasterFrame 400 doppelt</title>
+<link>https://www.computerbase.de/news/gehaeuse/goldenes-gehaeuse-cooler-master-vergoldet-das-masterframe-400-doppelt.101024/</link>
+<guid isPermaLink="false">1fd188a8c8</guid>
+<pubDate>Tue, 29 Dec 2026 12:59:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/4/0-e450105ae160953c/article-640x360.43197933.jpg"><p>Steht ein goldenes Gehäuse auf der Wunschliste, hat Cooler Master jetzt das richtige Modell im Angebot. Die Sonderedition des MasterFrame 400 besitzt darüber hinaus auch einen besonderen Lüfter. Vergolden lässt Cooler Master aber nicht nur die Paneele des flexiblen Micro-ATX-Gehäuses.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/4/0-e450105ae160953c/article-640x360.43197933.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Jetzt auch für GeForce: Modder schalten bis zu 20 Prozent mehr CUDA-Kerne frei</title>
 <link>https://www.computerbase.de/news/grafikkarten/jetzt-auch-fuer-geforce-modder-schalten-bis-zu-20-prozent-mehr-cuda-kerne-frei.101014/</link>
@@ -1164,46 +1204,6 @@
 <pubDate>Tue, 15 Dec 2026 18:30:00 +0000</pubDate>
 <description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/1/3-a17da65ea016549a/article-640x360.34014c7e.jpg"><p>Ein Programmierfehler in Googles KI-Entwicklungsumgebung Antigravity kann den Verschleiß von SSDs massiv beschleunigen. Einem Anwenderbericht zufolge verursachte die Software innerhalb von nur zehn Minuten rund 1 TB an Schreibzugriffen. Google hat inzwischen mit Updates reagiert.</p>]]></description>
 <enclosure url="https://pics.computerbase.de/1/2/6/5/1/3-a17da65ea016549a/article-640x360.34014c7e.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>PlayStation: Astro Bot erweitert den PS-Plus-Spielekatalog zum Jahresende</title>
-<link>https://www.computerbase.de/news/gaming/playstation-astro-bot-erweitert-den-ps-plus-spielekatalog-zum-jahresende.100839/</link>
-<guid isPermaLink="false">cd57f0c2a6</guid>
-<pubDate>Tue, 15 Dec 2026 18:05:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/2/4-9d0b90b23015f51d/article-640x360.525302a1.jpg"><p>Astro Bot ist ab sofort im Spielekatalog von PlayStation Plus für Abonnenten der Tarife Extra und Premium verfügbar. Gleichzeitig gibt Sony zum Jahresende ein paar Statistiken zur Nutzung des Spielekatalogs bekannt. Demnach verbrachten Mitglieder mehr als 2,5 Milliarden Stunden mit Spielen aus dem PS-Plus-Katalog.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/2/4-9d0b90b23015f51d/article-640x360.525302a1.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Samsung: Diese Smartphones bekommen 2027 kein neues Android mehr</title>
-<link>https://www.computerbase.de/news/smartphones/samsung-diese-smartphones-bekommen-2027-kein-neues-android-mehr.100837/</link>
-<guid isPermaLink="false">5ee4073992</guid>
-<pubDate>Tue, 15 Dec 2026 17:44:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/2/2-49626131ec14504b/article-640x360.a8c5a335.jpg"><p>Für mehrere Galaxy-Smartphones enden 2027 die Android- und One-UI-Updates. Sicherheitsupdates sollen viele der betroffenen Modelle noch bis 2028 erhalten. Bei älteren Smartphones laufen hingegen auch die Sicherheitsupdates aus, darunter die Galaxy-S22-Reihe sowie das Galaxy Z Fold 4 und das Z Flip 4.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/2/2-49626131ec14504b/article-640x360.a8c5a335.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Oracle VirtualBox: Der bekannten Virtualisierungs­software droht das Aus</title>
-<link>https://www.computerbase.de/news/apps/oracle-virtualbox-der-bekannten-virtualisierungssoftware-droht-das-aus.100827/</link>
-<guid isPermaLink="false">f905fcb878</guid>
-<pubDate>Tue, 15 Dec 2026 17:30:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/1/2-43b923d96402edfd/article-640x360.83c1e0bc.jpg"><p>Mal eben eine Linux-Distribution ausprobieren oder eine Windows-Installation für Softwaretests aufsetzen: Für viele PC-Nutzer war und ist VirtualBox die erste Wahl, wenn es um virtuelle Maschinen geht. Kurz vor dem 20. Geburtstag der Software verliert Oracle allerdings mehrere langjährige Entwickler.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/1/2-43b923d96402edfd/article-640x360.83c1e0bc.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Oracle VirtualBox: Der bekannten Virtualisierungs­software droht das Aus (Update)</title>
-<link>https://www.computerbase.de/news/apps/oracle-virtualbox-der-bekannten-virtualisierungssoftware-droht-das-aus.100827/</link>
-<guid isPermaLink="false">4d0b679ad9</guid>
-<pubDate>Tue, 15 Dec 2026 17:30:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/1/2-43b923d96402edfd/article-640x360.83c1e0bc.jpg"><p>Mal eben eine Linux-Distribution ausprobieren oder eine Windows-Installation für Softwaretests aufsetzen: Für viele PC-Nutzer war und ist VirtualBox die erste Wahl, wenn es um virtuelle Maschinen geht. Kurz vor dem 20. Geburtstag der Software verliert Oracle allerdings mehrere langjährige Entwickler.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/1/2-43b923d96402edfd/article-640x360.83c1e0bc.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Tesla Assisted Driving: EU-Staaten geben grünes Licht – Deutschland ist dafür</title>
-<link>https://www.computerbase.de/news/mobilitaet/tesla-assisted-driving-eu-staaten-geben-gruenes-licht-deutschland-ist-dafuer.100834/</link>
-<guid isPermaLink="false">f70ab7eff8</guid>
-<pubDate>Tue, 15 Dec 2026 17:02:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/1/9-d1b0b76793c3b81a/article-640x360.b12708b8.jpg"><p>Der Technische Ausschuss für Kraftfahrzeuge hat für die EU-weite Anerkennung der niederländischen Ausnahmegenehmigung für das Fahrerassistenzsystem Tesla Assisted Driving gestimmt. Deutschland unterstützte den Beschluss. Für eine unionsweit gültige Typgenehmigung kann die Kommission nun einen Durchführungsrechtsakt erlassen.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/1/9-d1b0b76793c3b81a/article-640x360.b12708b8.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,31 @@
 <title>Hardwareluxx</title>
 <link>https://www.hardwareluxx.de/hwl.feed</link>
 <description>Hardwareluxx (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<item>
+<title>Intels GPU-Strategie: Explorer Island mit Xe5 für 2028, keine Gaming-Grafikkarten mit Xe4</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71431-intels-gpu-strategie-explorer-island-mit-xe5-fuer-2028-keine-gaming-grafikkarten-mit-xe4.html</link>
+<guid isPermaLink="false">c6b5638709</guid>
+<pubDate>Tue, 29 Dec 2026 15:23:20 +0000</pubDate>
+<description><![CDATA[Explorer Island soll die Nachfolge von Crescent Island antreten, das Intel inzwischen als GPU D270 vorgestellt hat.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2025/Oct/patri_offset_b4/intel_itt_us_panther_lake_gpu_npu_006_680px.jpeg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Ubiquiti UniFi UPS-Tower im Kurztest: Simulierte Sinuswelle als größte Schwachstelle</title>
+<link>https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70090-ubiquiti-unifi-ups-tower-im-kurztest-simulierte-sinuswelle-als-groesste-schwachstelle.html</link>
+<guid isPermaLink="false">37bbfafe59</guid>
+<pubDate>Tue, 29 Dec 2026 14:59:14 +0000</pubDate>
+<description><![CDATA[Ubiquiti ist bei vielen Netzwerk-affinen Interessenten und Anwendern eine der ersten Anlaufstellen und gerade das Netzwerk-Portfolio fällt für die Prosumer sehr umfangreich aus.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Aug/divine_nfrai_na/ubiquiti_unifi_ups_tower_kurztest_000_680px.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Aus dem ID. EVERY1 wird der ID.Up: Volkswagen bringt seinen Kleinwagen 2027 zurück</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/auto/71430-aus-dem-id-every1-wird-der-id-up-volkswagen-bringt-seinen-kleinwagen-2027-zurueck.html</link>
+<guid isPermaLink="false">4bd6ef0ca2</guid>
+<pubDate>Tue, 29 Dec 2026 12:48:45 +0000</pubDate>
+<description><![CDATA[Volkswagen hat den offiziellen Namen seines kommenden elektrischen Einstiegsmodells bekannt gegeben.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/easy_byte_da/db2026au01349_large_680px.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>96 GB Grafikspeicher: Moore Threads stellt die MTT S180 für Gaming und KI vor</title>
 <link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71429-96-gb-grafikspeicher-moore-threads-stellt-die-mtt-s180-fuer-gaming-und-ki-vor.html</link>
@@ -1180,14 +1204,6 @@
 <pubDate>Wed, 09 Dec 2026 16:50:46 +0000</pubDate>
 <description><![CDATA[Meta hat mit der Einführung einer neuen Sicherheitsfunktion für WhatsApp begonnen, die Anwender mithilfe künstlicher Intelligenz vor betrügerischen Nachrichten schützen soll.]]></description>
 <enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2025/Jun/fervid_tech_yt/whatsapp_logo_000_680px.jpeg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>KI-Inferenz ohne eigene Grafikkarte: Hetzner startet eigene Inference API</title>
-<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71238-ki-inferenz-ohne-eigene-grafikkarte-hetzner-startet-eigene-inference-api.html</link>
-<guid isPermaLink="false">0eaa914138</guid>
-<pubDate>Wed, 09 Dec 2026 16:46:08 +0000</pubDate>
-<description><![CDATA[Der deutsche Hosting- und Cloud-Anbieter Hetzner hat sein Produktportfolio um eine eigene Programmierschnittstelle für KI-Inferenz erweitert.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Jun/easy_theorem_oi/hetzner_rechenzentrum_falkenstein_680px.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

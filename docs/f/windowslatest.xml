@@ -4,7 +4,16 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<item>
+<title>Microsoft explains why ghost icons of closed apps stayed in Windows until you hovered over them, and it goes back to Windows 95’s 4MB of RAM</title>
+<link>https://www.windowslatest.com/2026/12/29/microsoft-explains-why-ghost-icons-of-closed-apps-stayed-in-windows-until-you-hovered-over-them-and-it-goes-back-to-windows-95s-4mb-of-ram/</link>
+<guid isPermaLink="false">203bfc3b04</guid>
+<pubDate>Tue, 29 Dec 2026 17:57:15 +0000</pubDate>
+<description><![CDATA[<p>Veteran Microsoft engineer Raymond Chen explains why Windows 95 used to leave some system tray icons after an app crashed or closed unexpectedly and exactly the OS' 4MB of RAM had to do with it. </p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/29/microsoft-explains-why-ghost-icons-of-closed-apps-stayed-in-windows-until-you-hovered-over-them-and-it-goes-back-to-windows-95s-4mb-of-ram/">Microsoft explains why ghost icons of closed apps stayed in Windows until you hovered over them, and it goes back to Windows 95&#8217;s 4MB of RAM</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-taskbar-ghost-icons.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Microsoft says it’s working on Windows 11’s buggy search indexer, as File Explorer can take over 8 minutes to find a file taskbar Search finds in a second</title>
 <link>https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/</link>

@@ -4,7 +4,15 @@
 <title>Google AI Blog</title>
 <link>https://blog.google/technology/ai/rss/</link>
 <description>Google AI Blog (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<item>
+<title>The latest AI news we announced in December 2026</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+<guid isPermaLink="false">72045da3e6</guid>
+<pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+<description><![CDATA[Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.]]></description>
+<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>6 ways to stick to your 2027 resolutions with Search</title>
 <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
@@ -92,22 +100,6 @@
 <pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
 <description><![CDATA[Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.]]></description>
 <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Create and edit images in Search with Nano Banana 3, our best image model yet.</title>
-<link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
-<guid isPermaLink="false">5ba7aebf0b</guid>
-<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp">Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.]]></description>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
-<link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
-<guid isPermaLink="false">d9231a0098</guid>
-<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.]]></description>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,15 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<item>
+<title>XMG Neo 16 (M26) + Oasis Water Cooler Review - An OLED Equipped Wonder</title>
+<link>https://www.techpowerup.com/review/xmg-neo-16-m26-oasis-water-cooler/</link>
+<guid isPermaLink="false">0ba96c8aae</guid>
+<pubDate>Tue, 29 Dec 2026 14:00:01 +0000</pubDate>
+<description><![CDATA[XMG Neo 16 (M26) keeps the strong chassis, cooling, and NVIDIA GeForce RTX 5090 from last year's E25, but alongside a CPU upgrade, the OLED panel is the real star. It looks excellent and boosts battery life, while the OASIS cooler lets the system run faster and quieter than most 16-inch gaming laptops.]]></description>
+<enclosure url="https://www.techpowerup.com/review/xmg-neo-16-m26-oasis-water-cooler/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>ID-Cooling FROZN A410 V2 Black Review</title>
 <link>https://www.techpowerup.com/review/id-cooling-frozn-a410-v2-black-cpu-air-cooler/</link>
@@ -124,14 +132,6 @@
 <pubDate>Wed, 09 Dec 2026 14:48:09 +0000</pubDate>
 <description><![CDATA[The mighty Fractal Design Torrent returns with the Torrent 2 featuring a curious new layout, big fans, a browser-controlled fan and lighting hub and an obsession with air cooling. It also has extensive RGB lighting, but can it live up to the wow-factor of its predecessor as well as match the competition?]]></description>
 <enclosure url="https://www.techpowerup.com/review/fractal-design-torrent-2-ambience-pro-rgb/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>LiberNovo Maxis Airflow Review - Futuristic, Comfy and Pricey</title>
-<link>https://www.techpowerup.com/review/libernovo-maxis-airflow/</link>
-<guid isPermaLink="false">90edd6ec2c</guid>
-<pubDate>Tue, 08 Dec 2026 19:00:00 +0000</pubDate>
-<description><![CDATA[The LiberNovo Maxis Airflow offers excellent comfort with a huge seat, electric lumbar support, and a fan that actually improves comfort during long hours of sitting. It feels premium and thoughtfully engineered for larger users, even if the armrests and backrest have a little wobble.]]></description>
-<enclosure url="https://www.techpowerup.com/review/libernovo-maxis-airflow/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>
