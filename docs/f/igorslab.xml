@@ -4,7 +4,15 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 23:50:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<item>
+<title>Vier Terabyte für meine KI-Werkbank: Ein massives USB4-NVMe-Gehäuse mit ASMedia ASM2464PD im Test</title>
+<link>https://www.igorslab.de/vier-terabyte-fuer-meine-ki-werkbank-ein-massives-usb4-nvme-gehaeuse-mit-asmedia-asm2464pd-im-test/</link>
+<guid isPermaLink="false">c1242982bb</guid>
+<pubDate>Tue, 29 Dec 2026 04:30:22 +0000</pubDate>
+<description><![CDATA[Das Qwiizlab-ES40UR-Gehäuse mit ASMedia ASM2464PD ermöglicht mit der eingesetzten KIOXIA EXCERIA G3 über USB4 hohe sequenzielle Leseraten und arbeitet passiv. Bei großen Schreibtests brach die Leistung in einem Profil jedoch stark ein. Ob dafür der QLC-Speicher, sein Cachezustand oder der externe Datenpfad verantwortlich ist, lässt sich anhand der vorliegenden Messungen nicht eindeutig bestimmen. Wichtigste Fakten Der Autor kaufte das Gehäuse selbst. Sein Exemplar entspricht nach seiner Einschätzung weitgehend dem Qwiizlab ES40UR; vergleichbare Varianten werden auch unter den Namen Hagibis MC40 und Colorii MC40 angeboten.]]></description>
+<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/11/Accessory.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Langzeittest mit Burn-On oder Burn-Out: Reichlich fünf Jahre mit dem LG OLED55G19LA als gestresstem PC-Monitor</title>
 <link>https://www.igorslab.de/langzeittest-mit-burn-on-oder-burn-out-reichlich-fuenf-jahre-mit-dem-lg-oled55g19la-als-gestresstem-pc-monitor/</link>
@@ -140,14 +148,6 @@
 <pubDate>Wed, 09 Dec 2026 14:00:08 +0000</pubDate>
 <description><![CDATA[Das Fractal Design Torrent 2 setzt auf zwei große Frontlüfter und einen offen gestalteten Innenraum statt auf möglichst viele Montageplätze. Im Test blieb die Radeon RX 7900 XTX bei moderater Lüfterdrehzahl kühl; die CPU-Temperatur lässt sich wegen des verwendeten Prozessorkühlers nicht allein dem Gehäuse zuschreiben. Das Konzept überzeugt vor allem bei der Luftkühlung, bietet für umfangreiche Wasserkühlungen aber vergleichsweise wenig Spielraum. Wichtigste Fakten Das Torrent 2 übernimmt die Airflow-Ausrichtung des Vorgängers und kombiniert zwei 200-mm-Frontlüfter mit integrierten Luftführungen. Der Innenraum ist gut zugänglich; Gehäuseteile lassen sich laut Artikel werkzeuglos abnehmen.]]></description>
 <enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/4-18.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Creality Sermoon P1S im Test – wenn weniger Geld plötzlich mehr Laser bedeutet</title>
-<link>https://www.igorslab.de/creality-sermoon-p1s-im-test-wenn-weniger-geld-ploetzlich-mehr-laser-bedeutet/</link>
-<guid isPermaLink="false">b619578612</guid>
-<pubDate>Tue, 08 Dec 2026 04:30:31 +0000</pubDate>
-<description><![CDATA[Der Creality Sermoon P1S liefert im Vergleich zum teureren Sermoon P1 bei der Erfassung einer bestückten Soundkarte eine ähnlich gute, in einzelnen tiefer liegenden Bereichen sogar vollständigere Geometrie. Für die hier untersuchten technischen Anwendungen ist er damit die wirtschaftlichere Wahl – sofern die Verarbeitung am PC erfolgt und funktionskritische Maße separat kontrolliert werden. Die Ergebnisse gelten für die beschriebenen Objekte und den verwendeten Arbeitsablauf, nicht als allgemeine Genauigkeitsprüfung.]]></description>
-<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/ISO-Back-Left.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

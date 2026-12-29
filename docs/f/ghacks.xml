@@ -4,7 +4,16 @@
 <title>gHacks</title>
 <link>https://www.ghacks.net/feed/</link>
 <description>gHacks (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 23:50:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<item>
+<title>Project Tournament Rebuilds Unreal Tournament 99 in Unreal Engine 5.9 With All 31 Original Maps</title>
+<link>https://www.ghacks.net/2026/12/29/project-tournament-unreal-tournament-99-remake/</link>
+<guid isPermaLink="false">d0c6f05d09</guid>
+<pubDate>Tue, 29 Dec 2026 12:06:09 +0000</pubDate>
+<description><![CDATA[<p>Project Tournament is a fan remake of Unreal Tournament 99, rebuilt in Unreal Engine 5.9 and now out in public beta.</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/29/project-tournament-unreal-tournament-99-remake/">Project Tournament Rebuilds Unreal Tournament 99 in Unreal Engine 5.9 With All 31 Original Maps</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/project-tournament-unreal-tournament-99-remake.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>macOS 27 Runs on a Raspberry Pi 5 Without a Virtual Machine in Two Hobby Projects</title>
 <link>https://www.ghacks.net/2026/12/28/macos-27-raspberry-pi-5-malum-pectin/</link>
@@ -580,42 +589,6 @@
 <description><![CDATA[<p>LibreOffice downloads came close to 6 million in November, a record for the free office suite.</p>
 <p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/09/libreoffice-downloads-near-6-million-a-month-as-donations-reach-record-levels/">LibreOffice Downloads Near 6 Million a Month as Donations Reach Record Levels</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
 <enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/1-libreoffice-downloads-near-6-million-a-month-as-do-option1.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Path of Exile 2 Leaves Early Access on December 11 as a Free Game With Two New Classes</title>
-<link>https://www.ghacks.net/2026/12/08/path-of-exile-2-leaves-early-access-on-december-11-as-a-free-game-with-two-new-classes/</link>
-<guid isPermaLink="false">f595322e80</guid>
-<pubDate>Tue, 08 Dec 2026 08:45:31 +0000</pubDate>
-<description><![CDATA[<p>Grinding Gear Games has published the full patch notes for Path of Exile 2's 1.0 update, which takes the action RPG out of early access on December 11&#8230;</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/08/path-of-exile-2-leaves-early-access-on-december-11-as-a-free-game-with-two-new-classes/">Path of Exile 2 Leaves Early Access on December 11 as a Free Game With Two New Classes</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/hhh.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Chrome 160 Will Be the Last Version for Windows 10 Builds Older Than 1809</title>
-<link>https://www.ghacks.net/2026/12/08/chrome-160-will-be-the-last-version-for-windows-10-builds-older-than-1809/</link>
-<guid isPermaLink="false">a9c4b25b2d</guid>
-<pubDate>Tue, 08 Dec 2026 08:44:20 +0000</pubDate>
-<description><![CDATA[<p>Google will end Chrome support for Windows 10 versions older than 1809. According to Google's release notes, "Chrome 160 will be the final version of Chrome to support&#8230;</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/08/chrome-160-will-be-the-last-version-for-windows-10-builds-older-than-1809/">Chrome 160 Will Be the Last Version for Windows 10 Builds Older Than 1809</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/3-chrome-160-will-be-the-last-version-for-windows-10-option1.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Corsair Halts Nautilus II Cooler Shipments Over Coolant Leaks and Offers Free Replacement Brackets</title>
-<link>https://www.ghacks.net/2026/12/08/corsair-halts-nautilus-ii-cooler-shipments-over-coolant-leaks-and-offers-free-replacement-brackets/</link>
-<guid isPermaLink="false">a376f7eb38</guid>
-<pubDate>Tue, 08 Dec 2026 08:33:31 +0000</pubDate>
-<description><![CDATA[<p>Corsair has stopped shipping its Nautilus II all-in-one CPU liquid coolers after confirming that some units leak coolant.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/08/corsair-halts-nautilus-ii-cooler-shipments-over-coolant-leaks-and-offers-free-replacement-brackets/">Corsair Halts Nautilus II Cooler Shipments Over Coolant Leaks and Offers Free Replacement Brackets</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/2-corsair-halts-nautilus-ii-cooler-shipments-over-co-option3.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>TeamViewer Update Fixes Maximum-Severity Flaws That Let Attackers Run Code Without Logging In</title>
-<link>https://www.ghacks.net/2026/12/08/teamviewer-fixes-a-maximum-severity-flaw-chain-that-lets-attackers-run-code-without-logging-in/</link>
-<guid isPermaLink="false">091167ec86</guid>
-<pubDate>Tue, 08 Dec 2026 08:31:00 +0000</pubDate>
-<description><![CDATA[<p>TeamViewer has fixed a chain of vulnerabilities in its remote access clients that lets attackers run code on unpatched devices over a network.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/08/teamviewer-fixes-a-maximum-severity-flaw-chain-that-lets-attackers-run-code-without-logging-in/">TeamViewer Update Fixes Maximum-Severity Flaws That Let Attackers Run Code Without Logging In</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/1-teamviewer-fixes-a-maximum-severity-flaw-chain-tha-option3.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>

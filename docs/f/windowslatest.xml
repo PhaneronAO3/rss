@@ -4,7 +4,25 @@
 <title>Windows Latest</title>
 <link>https://www.windowslatest.com/feed/</link>
 <description>Windows Latest (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 23:50:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<item>
+<title>Microsoft says it’s working on Windows 11’s buggy search indexer, as File Explorer can take over 8 minutes to find a file taskbar Search finds in a second</title>
+<link>https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/</link>
+<guid isPermaLink="false">9f08445177</guid>
+<pubDate>Tue, 29 Dec 2026 12:10:27 +0000</pubDate>
+<description><![CDATA[<p>Microsoft now says it’s working on improving the Search Indexer, which indexes your files so Windows Search and Explorer can locate them.</p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/">Microsoft says it&#8217;s working on Windows 11&#8217;s buggy search indexer, as File Explorer can take over 8 minutes to find a file taskbar Search finds in a second</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-faster-Taskbar-search.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Exclusive: Lenovo’s ThinkBook 6-in-1 concept turns a laptop into two side-by-side monitors on a kickstand, with a detachable keyboard</title>
+<link>https://www.windowslatest.com/2026/12/29/exclusive-lenovos-thinkbook-6-in-1-concept-turns-a-laptop-into-two-side-by-side-monitors-on-a-kickstand-with-a-detachable-keyboard/</link>
+<guid isPermaLink="false">ba2b940a9e</guid>
+<pubDate>Tue, 29 Dec 2026 11:00:26 +0000</pubDate>
+<description><![CDATA[<p>In one of the leaked renders, the webcam is at the bottom of the left screen, because Lenovo flips the lid to place both displays next to each other. The ThinkBook 6-in-1 AI PC Concept has Intel Core Ultra 7 Series 3, and it’s thinner than the ASUS Zenbook Duo. </p>
+<p>The post <a rel="nofollow" href="https://www.windowslatest.com/2026/12/29/exclusive-lenovos-thinkbook-6-in-1-concept-turns-a-laptop-into-two-side-by-side-monitors-on-a-kickstand-with-a-detachable-keyboard/">Exclusive: Lenovo’s ThinkBook 6-in-1 concept turns a laptop into two side-by-side monitors on a kickstand, with a detachable keyboard</a> appeared first on <a rel="nofollow" href="https://www.windowslatest.com">Windows Latest</a></p>]]></description>
+<enclosure url="https://www.windowslatest.com/wp-content/uploads/2026/12/Lenovo-ThinkBook-6-in-1-AI-PC-Concept-with-two-screens-side-by-side.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Google engineers are rebuilding Chrome’s tabs, address bar and toolbar in Rust for Windows 11 and Mac, as Google weighs Rust against a web-based UI</title>
 <link>https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/</link>

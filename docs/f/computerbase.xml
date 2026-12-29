@@ -4,7 +4,63 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Mon, 28 Dec 2026 23:50:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:30:54 +0000</lastBuildDate>
+<item>
+<title>Jetzt auch für GeForce: Modder schalten bis zu 20 Prozent mehr CUDA-Kerne frei</title>
+<link>https://www.computerbase.de/news/grafikkarten/jetzt-auch-fuer-geforce-modder-schalten-bis-zu-20-prozent-mehr-cuda-kerne-frei.101014/</link>
+<guid isPermaLink="false">b5e4042174</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/2/1-b9d7ead4b31a2502/article-640x360.b03c3e43.jpg"><p>Mithilfe eines Raspberry Pi Pico ist es jüngst gelungen, die Anzahl aktiver CUDA-Kerne auf einer Nvidia-Server-GPU zu verdoppeln. Auf einigen GeForce-Grafikkarten gelingt die Freischaltung zusätzlicher Recheneinheiten mittlerweile auch ohne Eingriff in die Hardware.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/2/1-b9d7ead4b31a2502/article-640x360.b03c3e43.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Killzone 3: Inoffizieller PC-Port mit 4K und 120 FPS er­schie­nen</title>
+<link>https://www.computerbase.de/news/gaming/killzone-3-inoffizieller-pc-port-mit-4k-und-120-fps-erschienen.101019/</link>
+<guid isPermaLink="false">c1c793b729</guid>
+<pubDate>Tue, 29 Dec 2026 11:30:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/3/2-20c2fedb72675d1d/article-640x360.bbb660ca.jpg"><p>Mit Killzone 3 ist nun die gesamte Trilogie auf dem PC spielbar. Die inoffizielle Portierung K3XPC soll den bislang PS3-exklusiven Shooter in 4K mit 120 FPS auf den Bildschirm bringen und unterstützt von Haus aus Maus und Tastatur. Die Shader übernimmt K3XPC unverändert aus der eigenen PS3-Fassung des Spiels.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/3/2-20c2fedb72675d1d/article-640x360.bbb660ca.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Volkswagen: Der neue elektrische Kleinwagen heißt ID. Up</title>
+<link>https://www.computerbase.de/news/mobilitaet/volkswagen-der-neue-elektrische-kleinwagen-heisst-id-up.100953/</link>
+<guid isPermaLink="false">56b2419d72</guid>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/5/6-7542fbd1c61153e5/article-640x360.73bd1799.jpg"><p>Zum Jahresende verrät Volkswagen den offiziellen Namen des bevorstehenden E-Kleinwagens, dessen Studie als ID. EVERY1 bereits Anfang 2025 angekündigt wurde. Aus dem ID. EVERY1 wird der ID. Up. Details zum konkreten Verkaufsstart und insbesondere auch zum Preis bleibt das Unternehmen heute aber noch schuldig.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/5/6-7542fbd1c61153e5/article-640x360.73bd1799.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Moore Threads MTT-S180: Neue Grafikkarte mit 96 GB ist auch ein „Gaming-Monster“</title>
+<link>https://www.computerbase.de/news/grafikkarten/mtt-s180-moore-threads-neue-allzweck-grafikkarte-hat-96-gb-speicher.101018/</link>
+<guid isPermaLink="false">116a015575</guid>
+<pubDate>Tue, 29 Dec 2026 10:36:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/3/1-91b9905eb3419ff5/article-640x360.270c80d6.jpg"><p>Vier Jahre sind vergangen, seitdem Moore Threads aus China mit einer ersten Gaming-Grafikkarte mit eigener GPU für Schlagzeilen sorgen konnte. Die Leistung der dedizierten Gaming-Grafikkarte MTT-S80 (Test) war allerdings sehr schwach, zumal zu Anfang nicht einmal DirectX 12 lief. Die neue MTT-S180 soll jetzt alles besser machen.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/3/1-91b9905eb3419ff5/article-640x360.270c80d6.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Nacon Revolution Pro X im Test: „The one to get“ ist trotzdem keine klare Sache</title>
+<link>https://www.computerbase.de/artikel/gaming/nacon-revolution-pro-x-review.100180/</link>
+<guid isPermaLink="false">fe4f5db68e</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/5/8/0/0-84caa481997c7723/article-640x360.53181433.jpg"><p>Nacons Revo-Max-Gamepad war völlig in Ordnung, doch leider schwankte die Qualität von Feature zu Feature stark. Der Revolution Pro X verspricht auf dem Papier lediglich mehr Features für mehr Geld, doch er liefert elegant mehr als das. Eine klare Sache? Die Antwort lautet trotzdem Nein. Die Details verrät der Test.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/5/8/0/0-84caa481997c7723/article-640x360.53181433.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Ohne GPS und IP-Ortung: Webseite nutzt Lichtgeschwindigkeit zur Standortbestimmung</title>
+<link>https://www.computerbase.de/news/internet/roughly-here-webseite-schaetzt-den-standort-anhand-von-netzwerklatenzen.101015/</link>
+<guid isPermaLink="false">7bb1c3d3c3</guid>
+<pubDate>Tue, 29 Dec 2026 06:49:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/2/2-7af8ef60b07a5563/article-640x360.399e9eaa.jpg"><p>Webseiten können aus der IP-Adresse eines Besuchers auf dessen ungefähren Aufenthaltsort schließen. Mit Roughly Here hat Gage Berghoff über Weihnachten eine Webseite vorgestellt, die sich dafür die Laufzeit von Daten im Internet zunutze macht.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/2/2-7af8ef60b07a5563/article-640x360.399e9eaa.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>VRR-Flackern: KI schreibt jetzt auch Monitor-Firmware und schaltet Funktionen frei</title>
+<link>https://www.computerbase.de/news/monitore/vrr-flackern-ki-schreibt-jetzt-auch-monitor-firmware-und-schaltet-funktionen-frei.101016/</link>
+<guid isPermaLink="false">cb0d3984db</guid>
+<pubDate>Tue, 29 Dec 2026 05:30:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/2/3-d9694f892f1c0f0f/article-640x360.b8f4505a.jpg"><p>Eine inoffizielle Firmware für den MSI MPG 322URX QD-OLED soll das Flackern bei variabler Bildwiederholfrequenz verringern und zusätzliche SDR-Helligkeitsmodi freischalten. Entwickelt hat die Version S23 ein Besitzer des 32-Zoll-4K-Monitors mithilfe von ChatGPT und Codex. Die Nutzung erfolgt also ausdrücklich auf eigene Gefahr.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/2/3-d9694f892f1c0f0f/article-640x360.b8f4505a.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>MediaTek-WLAN-Treiber: Zehn Jahre alte Lücke ermöglicht Router-Übernahme</title>
 <link>https://www.computerbase.de/news/internet/mediatek-wlan-treiber-zehn-jahre-alte-luecke-ermoeglicht-router-uebernahme.101013/</link>
@@ -1148,62 +1204,6 @@
 <pubDate>Tue, 15 Dec 2026 17:02:00 +0000</pubDate>
 <description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/1/9-d1b0b76793c3b81a/article-640x360.b12708b8.jpg"><p>Der Technische Ausschuss für Kraftfahrzeuge hat für die EU-weite Anerkennung der niederländischen Ausnahmegenehmigung für das Fahrerassistenzsystem Tesla Assisted Driving gestimmt. Deutschland unterstützte den Beschluss. Für eine unionsweit gültige Typgenehmigung kann die Kommission nun einen Durchführungsrechtsakt erlassen.</p>]]></description>
 <enclosure url="https://pics.computerbase.de/1/2/6/5/1/9-d1b0b76793c3b81a/article-640x360.b12708b8.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Xbox-PC-App: Rust-Version ist 60 % schneller und braucht 70 % weniger RAM</title>
-<link>https://www.computerbase.de/news/apps/xbox-pc-app-rust-version-ist-60-prozent-schneller-und-braucht-70-prozent-weniger-ram.100829/</link>
-<guid isPermaLink="false">84b1bce5b3</guid>
-<pubDate>Tue, 15 Dec 2026 13:35:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/1/4-5b09f118a7c56371/article-640x360.5eb466b4.jpg"><p>Microsoft hat die Xbox-App für Windows in der Programmiersprache Rust neu geschrieben. Die von Xbox-Chefin Asha Sharma angekündigte Version soll noch schneller starten und weniger Arbeitsspeicher benötigen. Laut Microsoft öffnet sich die App in weniger als zwei Sekunden und der RAM-Verbrauch sinkt um bis zu 70 Prozent.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/1/4-5b09f118a7c56371/article-640x360.5eb466b4.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Speicher-Offensive: Japan zieht nach TSMC auch SK Hynix an</title>
-<link>https://www.computerbase.de/news/arbeitsspeicher/chip-subventionen-sk-hynix-plant-test-und-packaging-in-japan.100826/</link>
-<guid isPermaLink="false">439b05d856</guid>
-<pubDate>Tue, 15 Dec 2026 11:24:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/9/6-f11199c384fc36ec/article-640x360.abf80744.jpg"><p>Was macht Japan gegenüber Europa anders? Es lockt mit massiven Subventionen modernste Chipindustrie an. Auf TSMCs zwei Fabrikbauten für fortschrittliche Chips bis in die 3-nm-Klasse folgt nun SK Hynix, die in Japan Speicher testen und packen wollen. Es wäre schon die zweite Ankündigung einer Fab dieser Art binnen weniger Wochen.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/4/9/6-f11199c384fc36ec/article-640x360.abf80744.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Reflex 2 im Test: Nvidias neue Latenz-Technologie analysiert</title>
-<link>https://www.computerbase.de/artikel/grafikkarten/nvidia-reflex-2-test-the-finals.100808/</link>
-<guid isPermaLink="false">adc4016778</guid>
-<pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/7/4-0493790aec6a593e/article-640x360.3b44ed42.jpg"><p>Nvidia hat – fast zwei Jahre nach der Ankündigung – überraschend Reflex 2 in The Finals veröffentlicht. Wir haben uns die Technologie mit Latenzmessungen und Benchmarks auf einer GeForce RTX 5090, RTX 5070 und RTX 4060 genauer angesehen. Dabei zeigen sich die Vorteile der Technologie – aber auch Einschränkungen.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/4/7/4-0493790aec6a593e/article-640x360.3b44ed42.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Apple 27.3 Releases: Updates bringen neue Funktionen auf iPhone, Mac und mehr</title>
-<link>https://www.computerbase.de/news/betriebssysteme/apple-27-3-releases-updates-bringen-neue-funktionen-auf-iphone-mac-und-mehr.100825/</link>
-<guid isPermaLink="false">ef668ffb1b</guid>
-<pubDate>Tue, 15 Dec 2026 08:51:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/9/5-cc8eaa658be38d0e/article-640x360.f6d437e5.jpg"><p>Apple hat mit iOS 27.3 ein größeres Funktionsupdate veröffentlicht, das Neuerungen für Safari, Apple Music, die Health-App, Fitness+, Home und iPhone Duo mitbringt. Auch Siri kann nun mehr, jedoch weiterhin nicht in der EU. Neu sind zudem KI-Nutzungslimits. Updates gibt es auch für macOS, iPadOS, watchOS, tvOS und visionOS.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/4/9/5-cc8eaa658be38d0e/article-640x360.f6d437e5.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>OpenAI Skydive: ChatGPT schafft 1,6 Stunden menschliche PC-Arbeit in 2 Minuten (Update)</title>
-<link>https://www.computerbase.de/news/apps/openai-skydive-chatgpt-steuert-den-pc-in-echtzeit-per-spracheingabe.100824/</link>
-<guid isPermaLink="false">a9a72b3961</guid>
-<pubDate>Tue, 15 Dec 2026 07:29:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/9/4-e3740ad25f30d57e/article-640x360.b6e348a8.jpg"><p>Wie ChatGPT autonom den Computer steuern kann, zählt zu den beeindruckenderen Fähigkeiten des Chatbots. Nun hat OpenAI mit Skydive einen neuen Modus vorgestellt, der den Computer in Echtzeit per Spracheingabe steuert. Das ist mehr als zehnmal schneller als bisher.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/4/9/4-e3740ad25f30d57e/article-640x360.b6e348a8.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Samsung V-NAND: Weil V10 humpelt, erhalten V8 und V9 ein High-Speed-Upgrade</title>
-<link>https://www.computerbase.de/news/storage/samsung-v-nand-weil-v10-humpelt-erhalten-v8-und-v9-ein-high-speed-upgrade.100822/</link>
-<guid isPermaLink="false">5641ee73f9</guid>
-<pubDate>Tue, 15 Dec 2026 05:30:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/9/2-3a49e45af9aadbfb/article-640x360.5c6db6ee.jpg"><p>Laut einem Bericht aus Südkorea kommt Samsungs jüngste Generation von 3D-NAND alias V-NAND V10 aus mehreren Gründen nicht so recht in Fahrt. Daher soll Samsung nun an einem High-Speed-Upgrade der Vorgänger V8 und V9 arbeiten.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/4/9/2-3a49e45af9aadbfb/article-640x360.5c6db6ee.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>VRAMShare: Zehn Jahre alte Radeon wird zur VRAM-Erweiterung einer RTX 3080</title>
-<link>https://www.computerbase.de/news/grafikkarten/vramshare-macht-es-moeglich-geforce-und-radeon-teilen-sich-ihren-grafikspeicher.100819/</link>
-<guid isPermaLink="false">59454d5e33</guid>
-<pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/8/9-69545c62989bd1c0/article-640x360.cacec515.jpg"><p>Das Open-Source-Projekt VRAMShare ermöglicht Grafikkarten von AMD und Nvidia unter Linux den direkten Zugriff auf den Grafikspeicher der jeweils anderen Karte. Selbst eine rund zehn Jahre alte Radeon RX 470 kann auf diese Weise noch als Speichererweiterung für eine GeForce dienen.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/4/8/9-69545c62989bd1c0/article-640x360.cacec515.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
