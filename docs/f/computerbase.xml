@@ -4,7 +4,39 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:52:20 +0000</lastBuildDate>
+<item>
+<title>Ampere-Comeback: Die GeForce RTX 3070 Ti 8 GB ist auch in Deutschland zurück</title>
+<link>https://www.computerbase.de/news/grafikkarten/ampere-comeback-die-geforce-rtx-3070-ti-8-gb-ist-auch-in-deutschland-zurueck.101033/</link>
+<guid isPermaLink="false">fd00c35713</guid>
+<pubDate>Wed, 30 Dec 2026 11:22:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/4/9-8a800089f5c118a3/article-640x360.523ebc84.jpg"><p>Die GeForce RTX 3070 Ti (Test) ist zurück in Deutschland. Nachdem mehrere OEMs die ursprünglich im Jahr 2021 vorgestellte Ampere-Grafikkarte zuletzt erneut ins Portfolio aufgenommen hatten und erste Händler Ware in Asien liefern konnten, findet sich die 8-GB-Grafikkarte jetzt auch in Deutschland im Online-Handel.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/4/9-8a800089f5c118a3/article-640x360.523ebc84.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Cubi NUC AI+ (3MG) im Test: MSIs derzeit stärkster kubischer Mini-PC</title>
+<link>https://www.computerbase.de/artikel/pc-systeme/msi-cubi-nuc-ai-3mg-mini-pc-test.100807/</link>
+<guid isPermaLink="false">b8954b22f9</guid>
+<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/7/3-bb52307e2127b939/article-640x360.4c5264f6.jpg"><p>Nach dem MSI Cubi NUC AI (1UMG) (Test) mit Core Ultra 100 „Meteor Lake“ haben wir uns jetzt das aktuelle Modell Cubi NUC AI+ (3MG) mit Core Ultra 300 „Panther Lake“ angesehen. Dessen Topmodell mit Core Ultra 9 386H klingt nach einem deutlichen Upgrade gegenüber der älteren Version mit Core Ultra 7 155H. Doch was ergibt der Test?</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/4/7/3-bb52307e2127b939/article-640x360.4c5264f6.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Für mehr RAM: SK Hynix kauft für 6,53 Mrd. Euro DUV-System bei ASML ein</title>
+<link>https://www.computerbase.de/news/wirtschaft/fuer-mehr-ram-sk-hynix-kauft-fuer-6-53-mrd-euro-duv-system-bei-asml-ein.101031/</link>
+<guid isPermaLink="false">14cf0a4342</guid>
+<pubDate>Wed, 30 Dec 2026 10:03:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/4/7-f937c8d12a616361/article-640x360.52e1d970.jpg"><p>SK Hynix hat zum Jahresende per Börsenmeldung bekannt gegeben, noch einen milliardenschweren Einkauf bei ASML in die Wege geleitet zu haben. Dabei geht es dieses Mal um DUV-Lithografiesysteme, die trotz des medialen Fokus’ auf EUV die meiste Arbeit stemmen und so letztlich das Rückgrat in der Chipfertigung sind.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/4/7-f937c8d12a616361/article-640x360.52e1d970.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Linux kann es besser: MacBook Pro hält ohne macOS im Leerlauf doppelt so lange durch</title>
+<link>https://www.computerbase.de/news/betriebssysteme/linux-kann-es-besser-macbook-pro-haelt-ohne-macos-im-leerlauf-doppelt-so-lange-durch.101028/</link>
+<guid isPermaLink="false">3146897377</guid>
+<pubDate>Wed, 30 Dec 2026 06:55:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/4/4-deb1d255ca106f0d/article-640x360.e3bd80d7.jpg"><p>Apple entwickelt die Prozessoren seiner Macs ebenso selbst wie das Betriebssystem macOS. Unter Linux benötigt ein MacBook Pro mit M4 Max im Leerlauf jedoch deutlich weniger Energie, wie Messungen eines Entwicklers des Open-Source-Projekts Aurora Silicon zeigen.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/4/4-deb1d255ca106f0d/article-640x360.e3bd80d7.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Ohne neue Hardware: Radeon RX 7900 XT dekodiert AV2 in 4K mit 189 FPS</title>
 <link>https://www.computerbase.de/news/audio-video-foto/ohne-neue-hardware-radeon-rx-7900-xt-dekodiert-av2-in-4k-mit-189-fps.101022/</link>
@@ -73,6 +105,14 @@
 <title>Moore Threads MTT-S180: Neue Grafikkarte mit 96 GB ist auch ein „Gaming-Monster“</title>
 <link>https://www.computerbase.de/news/grafikkarten/mtt-s180-moore-threads-neue-allzweck-grafikkarte-hat-96-gb-speicher.101018/</link>
 <guid isPermaLink="false">116a015575</guid>
+<pubDate>Tue, 29 Dec 2026 10:36:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/3/1-91b9905eb3419ff5/article-640x360.270c80d6.jpg"><p>Vier Jahre sind vergangen, seitdem Moore Threads aus China mit einer ersten Gaming-Grafikkarte mit eigener GPU für Schlagzeilen sorgen konnte. Die Leistung der dedizierten Gaming-Grafikkarte MTT-S80 (Test) war allerdings sehr schwach, zumal zu Anfang nicht einmal DirectX 12 lief. Die neue MTT-S180 soll jetzt alles besser machen.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/3/1-91b9905eb3419ff5/article-640x360.270c80d6.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Moore Threads MTT-S180: Neue Grafikkarte mit 96 GB ist auch ein „Gaming-Monster“ (Update)</title>
+<link>https://www.computerbase.de/news/grafikkarten/mtt-s180-moore-threads-neue-allzweck-grafikkarte-hat-96-gb-speicher.101018/</link>
+<guid isPermaLink="false">9cf1a2dc96</guid>
 <pubDate>Tue, 29 Dec 2026 10:36:00 +0000</pubDate>
 <description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/3/1-91b9905eb3419ff5/article-640x360.270c80d6.jpg"><p>Vier Jahre sind vergangen, seitdem Moore Threads aus China mit einer ersten Gaming-Grafikkarte mit eigener GPU für Schlagzeilen sorgen konnte. Die Leistung der dedizierten Gaming-Grafikkarte MTT-S80 (Test) war allerdings sehr schwach, zumal zu Anfang nicht einmal DirectX 12 lief. Die neue MTT-S180 soll jetzt alles besser machen.</p>]]></description>
 <enclosure url="https://pics.computerbase.de/1/2/6/7/3/1-91b9905eb3419ff5/article-640x360.270c80d6.jpg" length="0" type="image/jpeg"/>
@@ -1164,46 +1204,6 @@
 <pubDate>Wed, 16 Dec 2026 07:11:00 +0000</pubDate>
 <description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/2/9-b2b43e9f5756d58f/article-640x360.e5d5933a.jpg"><p>Weil Meta der französischen Firma Adloox fast sechs Jahre lang den Zugang zu Werbedaten von Facebook und Instagram verweigerte, hat die französische Wettbewerbsbehörde ein Bußgeld von 275 Millionen Euro gegen den Konzern verhängt. Wie eine interne E-Mail zeigt, kannte Meta die möglichen Folgen für Adloox.</p>]]></description>
 <enclosure url="https://pics.computerbase.de/1/2/6/5/2/9-b2b43e9f5756d58f/article-640x360.e5d5933a.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Metroid Ravenous: Nintendo kündigt Direct für den 7. Januar an</title>
-<link>https://www.computerbase.de/news/gaming/metroid-ravenous-nintendo-kuendigt-direct-fuer-den-7-januar-an.100840/</link>
-<guid isPermaLink="false">716619ac6f</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/2/5-1b585edff33240f8/article-640x360.d18f9f98.jpg"><p>Nintendo widmet seine erste Direct-Präsentation des Jahres 2027 vollständig Metroid Ravenous, dem neuesten Teil der 2D-Metroid-Reihe. Die rund 15 Minuten lange Direct findet am 7. Januar statt. Samus’ nächstes Abenteuer soll bereits drei Wochen später erscheinen. Am 28. Januar kommt das Spiel exklusiv für die Nintendo Switch 2.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/2/5-1b585edff33240f8/article-640x360.d18f9f98.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Magnitude: 249 GB großes KI-Modell läuft auf einer GeForce RTX 3060</title>
-<link>https://www.computerbase.de/news/apps/magnitude-249-gb-grosses-ki-modell-laeuft-auf-einer-geforce-rtx-3060.100841/</link>
-<guid isPermaLink="false">00c3874bec</guid>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/2/8-08de5c3571839437/article-640x360.75220f20.jpg"><p>Ein 249 GB großes KI-Modell auf einem PC mit 32 GB RAM und einer GeForce RTX 3060 mit 12 GB Grafikspeicher ausführen? Mit dem Open-Source-Projekt Magnitude gelingt dies, indem ein Großteil des Modells auf der SSD verbleibt. Auch die jüngste Version von DeepSeek V4.1 Flash wird bereits unterstützt.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/2/8-08de5c3571839437/article-640x360.75220f20.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Kingdom Come Deliverance 2: Fan setzt Heinrichs Geschichte mit eigener Erweiterung fort</title>
-<link>https://www.computerbase.de/news/gaming/kingdom-come-deliverance-2-fan-setzt-heinrichs-geschichte-mit-eigener-erweiterung-fort.100832/</link>
-<guid isPermaLink="false">e2fb811f4d</guid>
-<pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/1/7-dacbf9a10f32d099/article-640x360.ac053434.jpg"><p>Wer sich nach dem Ende von Kingdom Come: Deliverance 2 nur schwer von Heinrich von Skalitz trennen konnte, erhält dank eines Fans nun Nachschub. Mit „Become a Knight – Burgrave of Maleshov“ ist das erste Kapitel einer kostenlosen Story-Erweiterung erschienen, die Heinrich zum Burgherrn macht.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/1/7-dacbf9a10f32d099/article-640x360.ac053434.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Restbestände: Comeback der GeForce RTX 3070 Ti steht angeblich bevor</title>
-<link>https://www.computerbase.de/news/grafikkarten/restbestaende-comeback-der-geforce-rtx-3070-ti-steht-angeblich-bevor.100835/</link>
-<guid isPermaLink="false">00a5f08b91</guid>
-<pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/2/0-d2210bd379c39d56/article-640x360.8c993a35.jpg"><p>Offenbar gibt es noch so einige Restbestände aus der vorletzten GeForce-Generation mit Ampere-Architektur. Die GeForce RTX 3070 Ti soll nämlich ihr Comeback feiern. Laut einem Bericht planen Gigabyte, MSI und Palit die Auslieferung für Ende 2026 respektive Januar 2027.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/2/0-d2210bd379c39d56/article-640x360.8c993a35.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund</title>
-<link>https://www.computerbase.de/news/apps/google-antigravity-ki-assistent-laesst-ssds-im-zeitraffer-altern.100828/</link>
-<guid isPermaLink="false">384c8dbe51</guid>
-<pubDate>Tue, 15 Dec 2026 18:30:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/1/3-a17da65ea016549a/article-640x360.34014c7e.jpg"><p>Ein Programmierfehler in Googles KI-Entwicklungsumgebung Antigravity kann den Verschleiß von SSDs massiv beschleunigen. Einem Anwenderbericht zufolge verursachte die Software innerhalb von nur zehn Minuten rund 1 TB an Schreibzugriffen. Google hat inzwischen mit Updates reagiert.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/1/3-a17da65ea016549a/article-640x360.34014c7e.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

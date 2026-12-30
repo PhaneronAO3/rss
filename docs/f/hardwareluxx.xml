@@ -4,7 +4,15 @@
 <title>Hardwareluxx</title>
 <link>https://www.hardwareluxx.de/hwl.feed</link>
 <description>Hardwareluxx (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:52:20 +0000</lastBuildDate>
+<item>
+<title>Sicherheitslücke im Touchpad-Treiber: ASUS empfiehlt die Stilllegung von 239 Notebook-Modellen</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/notebooks/71433-sicherheitsluecke-im-touchpad-treiber-asus-empfiehlt-die-stilllegung-von-239-notebook-modellen.html</link>
+<guid isPermaLink="false">fdc8ef830e</guid>
+<pubDate>Wed, 30 Dec 2026 08:15:25 +0000</pubDate>
+<description><![CDATA[ASUS hat auf eine Sicherheitslücke in einem älteren Touchpad-Treiber aufmerksam gemacht, die zahlreiche Notebooks des Herstellers betrifft.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/like_bot_za/asus_rog_g752vy_680px.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Intels GPU-Strategie: Explorer Island mit Xe5 für 2028, keine Gaming-Grafikkarten mit Xe4</title>
 <link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71431-intels-gpu-strategie-explorer-island-mit-xe5-fuer-2028-keine-gaming-grafikkarten-mit-xe4.html</link>
@@ -1196,14 +1204,6 @@
 <pubDate>Wed, 09 Dec 2026 16:53:09 +0000</pubDate>
 <description><![CDATA[Sony arbeitet offenbar an einem KI-gestützten Verfahren zur Verbesserung der Grafikqualität, das sich grundlegend von herkömmlichen Upscaling-Techniken unterscheidet.]]></description>
 <enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Apr/young_silicone_od/sony_playstation_6_000_680px.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Lokale KI gegen Chat-Betrüger: WhatsApp legt Modellgewichte seiner Betrugserkennung offen</title>
-<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71246-lokale-ki-gegen-chat-betrueger-whatsapp-legt-modellgewichte-seiner-betrugserkennung.html</link>
-<guid isPermaLink="false">92b251089a</guid>
-<pubDate>Wed, 09 Dec 2026 16:50:46 +0000</pubDate>
-<description><![CDATA[Meta hat mit der Einführung einer neuen Sicherheitsfunktion für WhatsApp begonnen, die Anwender mithilfe künstlicher Intelligenz vor betrügerischen Nachrichten schützen soll.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2025/Jun/fervid_tech_yt/whatsapp_logo_000_680px.jpeg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

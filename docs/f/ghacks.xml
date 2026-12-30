@@ -4,7 +4,7 @@
 <title>gHacks</title>
 <link>https://www.ghacks.net/feed/</link>
 <description>gHacks (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:52:20 +0000</lastBuildDate>
 <item>
 <title>Starlink Dish Exploit Needed No Physical Access, and SpaceX Patched It the Same Day</title>
 <link>https://www.ghacks.net/2026/12/29/starlink-dish-exploit-40c3-tu-wien/</link>
@@ -13,6 +13,15 @@
 <description><![CDATA[<p>A Starlink dish exploit shown by two TU Wien students gave them full control of the satellite terminal without touching it, needing only access to its local network.&#8230;</p>
 <p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/29/starlink-dish-exploit-40c3-tu-wien/">Starlink Dish Exploit Needed No Physical Access, and SpaceX Patched It the Same Day</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
 <enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/starlink-dish-exploit-40c3-tu-wien.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>WinPOPBit 1.1 Gets Windows 11 Running on Almost Every 64-Bit Intel, AMD and VIA Processor</title>
+<link>https://www.ghacks.net/2026/12/29/winpopbit-windows-11-old-processors/</link>
+<guid isPermaLink="false">c28e9f9582</guid>
+<pubDate>Tue, 29 Dec 2026 13:07:17 +0000</pubDate>
+<description><![CDATA[<p>WinPOPBit 1.1, a free patcher released on December 25, gets Windows 11 running on almost every 64-bit processor from Intel, AMD and VIA, including chips from the Windows&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/29/winpopbit-windows-11-old-processors/">WinPOPBit 1.1 Gets Windows 11 Running on Almost Every 64-Bit Intel, AMD and VIA Processor</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/winpopbit-windows-11-old-processors.webp" length="0" type="image/webp"/>
 </item>
 <item>
 <title>Project Tournament Rebuilds Unreal Tournament 99 in Unreal Engine 5.9 With All 31 Original Maps</title>

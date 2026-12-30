@@ -4,7 +4,15 @@
 <title>igor'sLAB</title>
 <link>https://www.igorslab.de/feed/</link>
 <description>igor'sLAB (gefiltert)</description>
-<lastBuildDate>Tue, 29 Dec 2026 21:12:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:52:20 +0000</lastBuildDate>
+<item>
+<title>MSI EdgeMesa N AI+ mit 128 GB Speicher im Test – RTX Spark als heißer KI-Kandidat auf leisen Sohlen</title>
+<link>https://www.igorslab.de/msi-rtx-spark-edgemesa-mit-128gb-speicher-im-test-heisser-ki-kandidat-auf-leisen-sohlen/</link>
+<guid isPermaLink="false">302611aa5a</guid>
+<pubDate>Wed, 30 Dec 2026 04:30:37 +0000</pubDate>
+<description><![CDATA[Der MSI EdgeMesa N AI+ verbindet einen kompakten Mini-PC mit dem NVIDIA RTX Spark N1X und viel gemeinsamem LPDDR5X-Speicher. Im Test lieferte die 64-GB-Grafikspeicherzuweisung bei lokalen KI-Aufgaben ein anderes Bild als die ursprüngliche Einstellung mit 8 GB; den Einfluss der Speicheränderung kann der Autor wegen zugleich veränderter Ausführungsrechte jedoch nicht isolieren. Auffällig sind außerdem die hohen Temperaturen bei längerer Last und der leise Betrieb unter Maximallast. Der Test belegt damit ein interessantes Einsatzfeld als ergänzender Rechner für größere lokale Modelle, aber keinen allgemeinen Ersatz für eine Workstation.]]></description>
+<enclosure url="https://www.igorslab.de/wp-content/uploads/2026/12/Accessory-5.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Vier Terabyte für meine KI-Werkbank: Ein massives USB4-NVMe-Gehäuse mit ASMedia ASM2464PD im Test</title>
 <link>https://www.igorslab.de/vier-terabyte-fuer-meine-ki-werkbank-ein-massives-usb4-nvme-gehaeuse-mit-asmedia-asm2464pd-im-test/</link>
