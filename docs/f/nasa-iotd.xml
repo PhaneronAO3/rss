@@ -4,7 +4,15 @@
 <title>NASA Image of the Day</title>
 <link>https://www.nasa.gov/feeds/iotd-feed/</link>
 <description>NASA Image of the Day (gefiltert)</description>
-<lastBuildDate>Wed, 30 Dec 2026 11:52:20 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 20:47:18 +0000</lastBuildDate>
+<item>
+<title>Snowy Chicago</title>
+<link>https://www.nasa.gov/image-detail/iss075e0327335/</link>
+<guid isPermaLink="false">e5c907fd2f</guid>
+<pubDate>Wed, 30 Dec 2026 16:36:00 +0000</pubDate>
+<description><![CDATA[A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this photograph taken from the International Space Station as it orbited 259 miles above Earth.]]></description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Dramatic, Colorful Scene in Orion A</title>
 <link>https://www.nasa.gov/image-detail/chandra-orion-a/</link>
@@ -100,22 +108,6 @@
 <pubDate>Thu, 10 Dec 2026 16:13:00 +0000</pubDate>
 <description><![CDATA[A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.]]></description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>A Colorful View from the International Space Station</title>
-<link>https://www.nasa.gov/image-detail/iss075e0292191/</link>
-<guid isPermaLink="false">732fe8b4f0</guid>
-<pubDate>Wed, 09 Dec 2026 18:52:00 +0000</pubDate>
-<description><![CDATA[The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Webb's Near-infrared View Highlights Heavyweight Stars</title>
-<link>https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/</link>
-<guid isPermaLink="false">7c6cb6c412</guid>
-<pubDate>Wed, 09 Dec 2026 17:10:00 +0000</pubDate>
-<description><![CDATA[The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel).]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
