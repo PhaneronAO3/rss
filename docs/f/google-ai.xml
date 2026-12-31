@@ -4,7 +4,7 @@
 <title>Google AI Blog</title>
 <link>https://blog.google/technology/ai/rss/</link>
 <description>Google AI Blog (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 12:18:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
 <item>
 <title>The latest AI news we announced in December 2026</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
@@ -68,30 +68,6 @@
 <pubDate>Tue, 15 Dec 2026 17:30:00 +0000</pubDate>
 <description><![CDATA[Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.]]></description>
 <enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>New updates to SynthID Detector</title>
-<link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
-<guid isPermaLink="false">5b9c740f7b</guid>
-<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.]]></description>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Playground is expanding to more countries and languages around the world.</title>
-<link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
-<guid isPermaLink="false">a44b52728e</guid>
-<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.]]></description>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Search Live adds new visual responses for your voice conversations.</title>
-<link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/</link>
-<guid isPermaLink="false">0282b6deeb</guid>
-<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp">Google Search Live now delivers visual responses to support voice conversations. Get the details.]]></description>
-<enclosure url="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>

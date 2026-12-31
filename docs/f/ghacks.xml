@@ -4,7 +4,52 @@
 <title>gHacks</title>
 <link>https://www.ghacks.net/feed/</link>
 <description>gHacks (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 12:18:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
+<item>
+<title>Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch</title>
+<link>https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/</link>
+<guid isPermaLink="false">f424153480</guid>
+<pubDate>Thu, 31 Dec 2026 16:31:34 +0000</pubDate>
+<description><![CDATA[<p>Intel Computing Improvement Program, an optional data collection app from Intel, wrote 11.5GB to a laptop's SSD in one day, according to measurements by the developer of the&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/">Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/intel-computing-improvement-program-ssd-writes.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>glibc Flaw Let Local Users Get Root on Most Linux Distributions for 26 Years</title>
+<link>https://www.ghacks.net/2026/12/31/glibc-flaw-cve-2026-136270-linux-root/</link>
+<guid isPermaLink="false">75d83314d1</guid>
+<pubDate>Thu, 31 Dec 2026 15:51:11 +0000</pubDate>
+<description><![CDATA[<p>A glibc flaw tracked as CVE-2026-136270 lets a local user without admin rights get root on default installs of Debian, Ubuntu Desktop, Fedora, RHEL, Amazon Linux and Arch.&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/31/glibc-flaw-cve-2026-136270-linux-root/">glibc Flaw Let Local Users Get Root on Most Linux Distributions for 26 Years</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/glibc-flaw-cve-2026-136270-linux-root.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>WhatsApp Will Stop Working From January on iPhones Running Vulnerable iOS Versions</title>
+<link>https://www.ghacks.net/2026/12/31/whatsapp-vulnerable-ios-january-block/</link>
+<guid isPermaLink="false">f6916dd1c7</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:47 +0000</pubDate>
+<description><![CDATA[<p>WhatsApp will stop working in January on iPhones running vulnerable iOS versions, according to a WhatsApp help center article updated in December 2026. Affected users must update iOS&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/31/whatsapp-vulnerable-ios-january-block/">WhatsApp Will Stop Working From January on iPhones Running Vulnerable iOS Versions</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/iphone-software-update-whatsapp-vulnerable-ios-scaled.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>Mozilla Revenue Reached $783 Million in 2025, and 85% of Customer Revenue Came From One Company</title>
+<link>https://www.ghacks.net/2026/12/31/mozilla-revenue-2025-783-million/</link>
+<guid isPermaLink="false">6e1a54c961</guid>
+<pubDate>Thu, 31 Dec 2026 13:47:12 +0000</pubDate>
+<description><![CDATA[<p>Mozilla revenue reached $783.3 million in 2025, up from $680.4 million in 2024. About 85% of the money Mozilla earned from customers with contracts came from one single&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/31/mozilla-revenue-2025-783-million/">Mozilla Revenue Reached $783 Million in 2025, and 85% of Customer Revenue Came From One Company</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/mozilla-revenue-2025-783-million.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>PlayStation Plus January 2027 Games Include Ghost of Yōtei Legends and Kena: Bridge of Spirits</title>
+<link>https://www.ghacks.net/2026/12/31/playstation-plus-january-2027-ghost-yotei-legends/</link>
+<guid isPermaLink="false">a6a9950654</guid>
+<pubDate>Thu, 31 Dec 2026 12:38:38 +0000</pubDate>
+<description><![CDATA[<p>PlayStation Plus January 2027 games are Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals and Tails of Iron 2: Whiskers of Winter, Sony announced on December&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/31/playstation-plus-january-2027-ghost-yotei-legends/">PlayStation Plus January 2027 Games Include Ghost of Yōtei Legends and Kena: Bridge of Spirits</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/playstation-plus-january-2027-ghost-yotei-legends.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Apple Will Require Parents to Confirm Ages on Under-18 New Apple Accounts in California</title>
 <link>https://www.ghacks.net/2026/12/30/apple-account-age-confirmation-california/</link>
@@ -571,42 +616,6 @@
 <description><![CDATA[<p>BioShock is back.</p>
 <p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/11/bioshock-returns-with-a-2028-remake-new-game-memento-mori-and-a-free-legacy-collection-update/">BioShock Is Back: 2K Announces a 2028 Remake, New Game Memento Mori and a Free Legacy Update</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
 <enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T232637.712.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Diablo First Person Mod Is Complete and Lets You Play the 1996 Classic From a New View</title>
-<link>https://www.ghacks.net/2026/12/10/diablo-first-person-mod-is-complete-and-lets-you-play-the-1996-classic-from-a-new-view/</link>
-<guid isPermaLink="false">746db9a6db</guid>
-<pubDate>Thu, 10 Dec 2026 17:34:56 +0000</pubDate>
-<description><![CDATA[<p>A free mod that turns the original Diablo into a first-person game is now complete.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/10/diablo-first-person-mod-is-complete-and-lets-you-play-the-1996-classic-from-a-new-view/">Diablo First Person Mod Is Complete and Lets You Play the 1996 Classic From a New View</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T003428.597.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Spotify Adds Unlimited Listening for More Than 10,000 Audiobooks, but Only for Audiobooks+</title>
-<link>https://www.ghacks.net/2026/12/10/spotify-adds-unlimited-listening-for-more-than-10000-audiobooks-but-only-for-audiobooks/</link>
-<guid isPermaLink="false">89d0849e4c</guid>
-<pubDate>Thu, 10 Dec 2026 17:33:13 +0000</pubDate>
-<description><![CDATA[<p>Spotify is adding an Unlimited Listening Catalog for audiobooks.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/10/spotify-adds-unlimited-listening-for-more-than-10000-audiobooks-but-only-for-audiobooks/">Spotify Adds Unlimited Listening for More Than 10,000 Audiobooks, but Only for Audiobooks+</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T003223.271.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Google Releases Nano Banana 3 With Image Layers, Transparent Backgrounds and 8K Upscaling</title>
-<link>https://www.ghacks.net/2026/12/10/google-releases-nano-banana-3-with-image-layers-transparent-backgrounds-and-8k-upscaling/</link>
-<guid isPermaLink="false">c992d718b2</guid>
-<pubDate>Thu, 10 Dec 2026 17:31:39 +0000</pubDate>
-<description><![CDATA[<p>Google has released Nano Banana 3, its new image generation and editing model.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/10/google-releases-nano-banana-3-with-image-layers-transparent-backgrounds-and-8k-upscaling/">Google Releases Nano Banana 3 With Image Layers, Transparent Backgrounds and 8K Upscaling</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T003031.409.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Windows 11 KB5135566 Update Breaks Bluetooth Hands-Free Calling and Phone Link Calls</title>
-<link>https://www.ghacks.net/2026/12/10/microsoft-confirms-windows-11-december-update-breaks-bluetooth-hands-free-calling/</link>
-<guid isPermaLink="false">fba25ec3ac</guid>
-<pubDate>Thu, 10 Dec 2026 17:28:29 +0000</pubDate>
-<description><![CDATA[<p>Microsoft has confirmed that the December 2026 security update for Windows 11 breaks Bluetooth hands-free calling on some PCs.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/10/microsoft-confirms-windows-11-december-update-breaks-bluetooth-hands-free-calling/">Windows 11 KB5135566 Update Breaks Bluetooth Hands-Free Calling and Phone Link Calls</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T002718.612.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,23 @@
 <title>heise security News</title>
 <link>https://www.heise.de/security/feed.xml</link>
 <description>heise security News (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 12:18:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
+<item>
+<title>heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!</title>
+<link>https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html</link>
+<guid isPermaLink="false">c08b413af2</guid>
+<pubDate>Thu, 31 Dec 2026 17:30:00 +0000</pubDate>
+<description><![CDATA[Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/1/4/0/shutterstock_4230724269-7704b380829a2824.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>NIST verkürzt Fristen: Aus für P-256 und Ed25519 bereits Ende 2027</title>
+<link>https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html</link>
+<guid isPermaLink="false">c2817650a9</guid>
+<pubDate>Thu, 31 Dec 2026 12:37:00 +0000</pubDate>
+<description><![CDATA[Nach ihrer ersten Liste Anfang Dezember kategorisieren US-Behörden nun, welche Verschlüsselung zuerst weg muss. NIST zieht das Aus für P-256 auf 2027 vor.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/2/7/2/shutterstock_2267597197-97d749b9272accd3.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you</title>
 <link>https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html</link>

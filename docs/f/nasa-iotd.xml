@@ -4,7 +4,15 @@
 <title>NASA Image of the Day</title>
 <link>https://www.nasa.gov/feeds/iotd-feed/</link>
 <description>NASA Image of the Day (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 12:18:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
+<item>
+<title>Artemis III SLS Short Stack Rolls Out</title>
+<link>https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/</link>
+<guid isPermaLink="false">ad62d61ef5</guid>
+<pubDate>Thu, 31 Dec 2026 15:38:00 +0000</pubDate>
+<description><![CDATA[NASA’s Artemis III SLS (Space Launch System) rocket is seen in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.]]></description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Snowy Chicago</title>
 <link>https://www.nasa.gov/image-detail/iss075e0327335/</link>
@@ -100,14 +108,6 @@
 <pubDate>Fri, 11 Dec 2026 15:18:00 +0000</pubDate>
 <description><![CDATA[Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.]]></description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Replica Spacesuit at Embassy of Italy</title>
-<link>https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/</link>
-<guid isPermaLink="false">079f9aaf71</guid>
-<pubDate>Thu, 10 Dec 2026 16:13:00 +0000</pubDate>
-<description><![CDATA[A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

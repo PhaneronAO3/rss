@@ -4,7 +4,15 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 12:18:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
+<item>
+<title>Ocypus Sigma F12 ARGB 120 mm Fan Review</title>
+<link>https://www.techpowerup.com/review/ocypus-sigma-f12-120-mm-argb-fan/</link>
+<guid isPermaLink="false">48e94e2c2a</guid>
+<pubDate>Thu, 31 Dec 2026 19:00:01 +0000</pubDate>
+<description><![CDATA[The Ocypus Sigma F12 is an RGB fan that manages to provide strong performance and a clean light show without letting the bling factor take over completely. It offers good build quality, daisy-chaining support, and lots of customizable LED zones despite an opaque impeller. It costs less than you might think, too.]]></description>
+<enclosure url="https://www.techpowerup.com/review/ocypus-sigma-f12-120-mm-argb-fan/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Dockcase Chizha Mount Ling 2 Pro Handheld Docking Station Review</title>
 <link>https://www.techpowerup.com/review/chizha-mount-ling-2-pro-handheld-docking-station-with-capture-card/</link>
@@ -124,14 +132,6 @@
 <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
 <description><![CDATA[G.SKILL Trident Z5 NeoX RGB 6000 CL36 32 GB uses EXPO ULL tuning to turn a relatively plain CL36 kit into a sharp Ryzen match, with easy plug-and-play stability and a useful fallback EXPO profile. On AMD it can beat seemingly faster kits, while Intel systems still get a very solid DDR5-6000 option.]]></description>
 <enclosure url="https://www.techpowerup.com/review/g-skill-trident-z5-neox-rgb-6000-cl36-32-gb/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Teclast V16Q Review - A Big, Fast and Reasonably Priced Second Screen</title>
-<link>https://www.techpowerup.com/review/teclast-v16q/</link>
-<guid isPermaLink="false">7e3101a881</guid>
-<pubDate>Thu, 10 Dec 2026 19:56:47 +0000</pubDate>
-<description><![CDATA[The Teclast V16Q is a $130 16-inch portable monitor with a 2560×1600 IPS panel, a 144 Hz refresh rate, FreeSync, and a built-in kickstand. It gets very bright and impressively accurate once tuned, but there's no power adapter in the box. With very low input lag and a laptop-friendly 16:10 format, it's a jack of all trades.]]></description>
-<enclosure url="https://www.techpowerup.com/review/teclast-v16q/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>
