@@ -4,7 +4,23 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Wed, 30 Dec 2026 20:47:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:18:39 +0000</lastBuildDate>
+<item>
+<title>Recht auf Reparatur ist vielen noch unbekannt</title>
+<link>https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">588937c05c</guid>
+<pubDate>Thu, 31 Dec 2026 11:54:00 +0000</pubDate>
+<description><![CDATA[Ein halbes Jahr nach Einführung des Rechts auf Reparatur wissen viele Verbraucher noch nicht über die Regelungen Bescheid. Dabei könnten sie viel Geld sparen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/2/8/2/shutterstock_377577979-fd0f78b9265599dd.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Berlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb</title>
+<link>https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">9b2b5070bd</guid>
+<pubDate>Thu, 31 Dec 2026 08:08:00 +0000</pubDate>
+<description><![CDATA[Alle 14 Brennstoffzellen-Fahrzeuge der BSR stehen still, in Leipzig und Heidelberg gibt es Pannen. Der Bund streicht die Förderung, Städte setzen auf Batterie.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/1/8/7/LetsgoBluepower-1024x683-4a584f67731bae4a-b36ac1bc5af31c27.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn</title>
 <link>https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
@@ -1188,22 +1204,6 @@
 <pubDate>Mon, 21 Dec 2026 06:08:00 +0000</pubDate>
 <description><![CDATA[„Ich kann mir vorstellen, dass der Wunsch, selbst Dinge auf Kameras zu installieren, Hersteller zu einem offenen System ermutigt“, sagt Christine Bruns.]]></description>
 <enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/6/7/0/AdobeStock_402599065_1Credit_STD__ohenze_____stock.adobe.com_-a64d30c055e01dc3.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Starship-Testflug verschoben – Problem am Boden</title>
-<link>https://www.heise.de/news/Starship-Testflug-verschoben-Problem-am-Boden-11567456.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">5e44af2d78</guid>
-<pubDate>Mon, 21 Dec 2026 06:02:00 +0000</pubDate>
-<description><![CDATA[Elon Musk will den Mars erschließen. Jetzt sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/0/1/2/shutterstock_2586194623-17ed853542b63746.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>heise+ | Elektroauto Hyundai Ioniq 3 Prime im Test: Was kann der ID. Polo-Konkurrent?</title>
-<link>https://www.heise.de/tests/Elektroauto-Hyundai-Ioniq-3-Prime-im-Test-Was-kann-der-ID-Polo-Konkurrent-11557515.html?wt_mc=rss.red.ho.ho.rdf.beitrag_plus.beitrag_plus</link>
-<guid isPermaLink="false">fd71144fc9</guid>
-<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[Der Hyundai Ioniq 3 Prime tritt gegen den VW ID. Polo an: mehr Radstand, mehr Reichweite, viel Komfort. Ein ausführlicher Praxistest.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/0/0/6/HYD01-40c99efe75669f72.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

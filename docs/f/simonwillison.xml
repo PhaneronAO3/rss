@@ -4,7 +4,7 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Wed, 30 Dec 2026 20:47:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:18:39 +0000</lastBuildDate>
 <item>
 <title>Jarvis</title>
 <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
@@ -1022,81 +1022,6 @@ sqlite-utils add-column creatures.db \
     
         <p>Tags: <a href="https://simonwillison.net/tags/sqlite-utils">sqlite-utils</a>, <a href="https://simonwillison.net/tags/schema-migrations">schema-migrations</a>, <a href="https://simonwillison.net/tags/sqlite">sqlite</a></p>]]></description>
 <enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>PSF Fundraiser campaign for 2026</title>
-<link>https://simonwillison.net/2026/Dec/10/donate/</link>
-<guid isPermaLink="false">6993e4e3bd</guid>
-<pubDate>Thu, 10 Dec 2026 01:39:20 +0000</pubDate>
-<description><![CDATA[<p><strong><a href="https://donate.python.org/">PSF Fundraiser campaign for 2026</a></strong></p>
-Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p>
-<p>Here's mine - I decided to recreate myself as a karaoke snake:</p>
-<p><img alt="It's a light purple snake with a dark purple bandana, sunglasses, and a hairstyle that looks like how I want my hair to be - on a dance floor with disco lighting and a mirror ball" src="https://static.simonwillison.net/static/2026/karaoke-snake.webp" /></p>
-<p>Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should <a href="https://donate.python.org/">head over there</a>, make your own snake, and donate some money to help support Python and the Python ecosystem!
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/psf">psf</a></p>]]></description>
-<enclosure url="https://static.simonwillison.net/static/2026/karaoke-snake.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
-<link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
-<guid isPermaLink="false">9fa88b0005</guid>
-<pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
-<description><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=_cUd4W6HMXI">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p>
-<a href="https://github.com/datasette/datasette-llama-server">datasette-llama-server</a> is a brand new plugin for Datasette that uses a <code>llama-server</code> subprocess (from <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>) to serve local models that can then be prompted through <a href="https://agent.datasette.io/">Datasette Agent</a>.</p>
-<p>In this video I demonstrate the new plugin running both <a href="https://huggingface.co/Qwen/Qwen3.5-4B">Qwen 3.5 4B</a> (2.7 GB) and <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen 4 35B-A3B</a> (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using <a href="https://github.com/datasette/datasette-apps">Datasette Apps</a>.</p>
-<p>Since these are local models, all of this can run entirely offline once the models themselves have been installed.</p>
-<p>Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of <code>llama-server</code>):</p>
-<pre><code>uvx --with datasette-apps \
-  --with datasette-llama-server-mac \
-  --with datasette-agent \
-  datasette content.db --root --internal internal.db
-</code></pre>
-<p>You can grab the <code>content.db</code> database I used with:</p>
-<pre><code>wget https://datasette.io/content.db
-</code></pre>
-<p><lite-youtube videoid="_cUd4W6HMXI" js-api="js-api"
-  title="Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-  playlabel="Play: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-> </lite-youtube>
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/local-llms">local-llms</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/qwen">qwen</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a></p>]]></description>
-<enclosure url="https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>datasette-llama-server-mac 1.1.1a0</title>
-<link>https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</link>
-<guid isPermaLink="false">7a4cd58ba9</guid>
-<pubDate>Wed, 09 Dec 2026 22:58:54 +0000</pubDate>
-<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0">datasette-llama-server-mac 1.1.1a0</a></p>
-        <p>A cheeky little plugin that bundles the latest complied macOS binary of <code>llama-server</code> from <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> - I built this so I could include this <code>uvx</code> one-liner in my <a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">demo video</a> and have it start a working Datasette + Datasette Agent + <code>llama-server</code> combination with a single command:</p>
-<pre><code>uvx --with datasette-llama-server-mac \
-  --with datasette-apps --with datasette-agent \
-  datasette --root --internal internal.db
-</code></pre>
-<p>Running that command on a Mac should bring up a Datasette server that runs the bundled <code>llama-server</code> binary and provides a UI for installing and running local models.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/llama-cpp">llama-cpp</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/uv">uv</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>datasette-llama-server 0.1a0</title>
-<link>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</link>
-<guid isPermaLink="false">f8fc850920</guid>
-<pubDate>Wed, 09 Dec 2026 22:49:53 +0000</pubDate>
-<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0">datasette-llama-server 0.1a0</a></p>
-        <p>The <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md">llama-server</a> binary from the <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.</p>
-<p>The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin.</p>
-<p>Install <code>datasette-llama-server</code> and Datasette gains a new page for managing a <code>llama-server</code> subprocess, including selecting which models are loading and even installing new ones from Hugging Face:</p>
-<p><img alt="Screenshot of a Models management page. A disk space bar shows 158.4 GB free of 2.0 TB. Below are two model cards, unsloth/Qwen3.5-4B-GGUF (2.7 GB) and unsloth/Qwen3.6-27B-GGUF (16.8 GB), both Q4_K_M, Not loaded, 262,144 context, tagged tool calling and vision. Each card has an &quot;Available to Datasette Agent&quot; toggle, switched on for the first model and off for the second, plus Load and Delete buttons." src="https://static.simonwillison.net/static/2026/datasette-llama-server.webp" /></p>
-<p>There's a full demo of the plugin in <a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">the latest Datasette Advent calendar video</a>.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a>, <a href="https://simonwillison.net/tags/llama-cpp">llama-cpp</a>, <a href="https://simonwillison.net/tags/llm">llm</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/hugging-face">hugging-face</a></p>]]></description>
-<enclosure url="https://static.simonwillison.net/static/2026/datasette-llama-server.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,15 @@
 <title>Hardwareluxx</title>
 <link>https://www.hardwareluxx.de/hwl.feed</link>
 <description>Hardwareluxx (gefiltert)</description>
-<lastBuildDate>Wed, 30 Dec 2026 20:47:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:18:39 +0000</lastBuildDate>
+<item>
+<title>Schwebe-Optik für Sparfüchse: ESGAMING stellt das Micro-ATX-Gehäuse FLOAT M240 vor</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/gehaeuse/71440-schwebe-optik-fuer-sparfuechse-esgaming-stellt-das-micro-atx-gehaeuse-float-m240-vor.html</link>
+<guid isPermaLink="false">9fef38f51e</guid>
+<pubDate>Thu, 31 Dec 2026 09:58:51 +0000</pubDate>
+<description><![CDATA[ESGAMING lässt auch zum Jahresende nicht locker. Nachdem der Hersteller in den vergangenen Wochen bereits das ZERO MAX, das EDGEFLOW und das ENKIDO NEO gezeigt hatte, folgt nun mit dem FLOAT M240 das nächste Gehäuse.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/lavish_frontend_qj/esgaming_float_m240_news_000_680px.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Bis zu 71 % mehr Shader: Ältere GeForce-Grafikkarten profitieren von Freischaltung</title>
 <link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71439-bis-zu-71-mehr-shader-aeltere-geforce-grafikkarten-profitieren-von-freischaltung.html</link>
@@ -1172,38 +1180,6 @@
 <pubDate>Thu, 10 Dec 2026 13:37:57 +0000</pubDate>
 <description><![CDATA[Die hohen Investitionskosten für den Ausbau von KI-Infrastrukturen sorgen offenbar zunehmend für Schwierigkeiten bei deren Finanzierung.]]></description>
 <enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/nimble_data_g3/monarch_compute_campus_west_virginia_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Nach fast zwei Jahren: NVIDIA Reflex 2 mit Frame Warp ist endlich verfügbar</title>
-<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71250-nach-fast-zwei-jahren-nvidia-reflex-2-mit-frame-warp-ist-endlich-verfuegbar.html</link>
-<guid isPermaLink="false">cc332d843b</guid>
-<pubDate>Thu, 10 Dec 2026 10:00:11 +0000</pubDate>
-<description><![CDATA[Fast zwei Jahre sind seit der Ankündigung von Reflex 2 vergangen. Nun endlich wird die Technik in THE FINALS zum Einsatz kommen.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/better_theorem_px/slide_1_latency_pipeline_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Drei 8-Pin-EPS-Anschlüsse: Seasonic macht seine PRIME-Netzteile fit für Nova Lake-S</title>
-<link>https://www.hardwareluxx.de/index.php/news/hardware/netzteile/71257-drei-8-pin-eps-anschluesse-seasonic-macht-seine-prime-netzteile-fit-fuer-nova-lake-s.html</link>
-<guid isPermaLink="false">27351d973b</guid>
-<pubDate>Thu, 10 Dec 2026 08:56:35 +0000</pubDate>
-<description><![CDATA[Nicht nur die Mainboard-Hersteller bereiten sich auf die Einführung von Intels nächster Desktop-Plattform Nova Lake-S vor, sondern auch die Hersteller von Netzteilen.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/snazzy_analyst_ff/5c888359c5c4c1f6fbe1c641f734dc29334454303_png_1052w__web_dynamic_680px.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Mehr Kapazitäten für klassischen DRAM: SK hynix plant Backend-Fertigung in Malaysia</title>
-<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71256-mehr-kapazitaeten-fuer-klassischen-dram-sk-hynix-plant-backend-fertigung-in-malaysia.html</link>
-<guid isPermaLink="false">21274f01e0</guid>
-<pubDate>Thu, 10 Dec 2026 08:55:58 +0000</pubDate>
-<description><![CDATA[Angesichts der hohen Nachfrage nach DRAM und der damit verbundenen Ausweitung der Fertigungskapazitäten plant SK hynix offenbar auch einen erheblichen Ausbau der nachgelagerten Produktionsschritte.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Feb/warm_branch_8c/sk_hynix_yongin_semiconductor_cluster_fab_1_1_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>European Sovereign Cloud: Amazon plant weiteres Großrechenzentrum in Brandenburg</title>
-<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71255-european-sovereign-cloud-amazon-plant-weiteres-grossrechenzentrum-in-brandenburg.html</link>
-<guid isPermaLink="false">f8fce76ab5</guid>
-<pubDate>Thu, 10 Dec 2026 08:39:14 +0000</pubDate>
-<description><![CDATA[Mit dem Ausbau seiner Cloud-Infrastruktur in Europa plant Amazon Web Services (AWS) die Errichtung eines weiteren großen Rechenzentrums in Brandenburg.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/bright_robotics_fs/aws_rechenzentrum_maelardalen_680px.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
