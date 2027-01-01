@@ -4,7 +4,15 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<item>
+<title>Linux-Jahresrückblick 2026: Gaming-Leistung, Steam Machine, Fortnite &amp; Anti-Cheat</title>
+<link>https://www.computerbase.de/artikel/betriebssysteme/linux-jahresrueckblick-2026.100925/</link>
+<guid isPermaLink="false">2306ebceca</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/6/2/7-03607e96063cfb6c/article-640x360.0c74180b.jpg"><p>Auch 2026 ist wieder viel rund um Linux geschehen. Wir werfen einen Blick auf die Meilensteine des freien Betriebssystems mit Community-Bezug. Darunter: Die Steam Machine ist da, doch der RAM fehlt. Fortnite läuft, doch nicht unter SteamOS. AMD geht auf Augenhöhe mit Windows und Nvidia hinkt weiterhin hinterher.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/6/2/7-03607e96063cfb6c/article-640x360.0c74180b.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>SLI-Comeback: Zwei GeForce RTX 5090 brechen den 3DMark-Grafikrekord</title>
 <link>https://www.computerbase.de/news/grafikkarten/sli-comeback-zwei-geforce-rtx-5090-brechen-den-3dmark-grafikrekord.101051/</link>
@@ -1196,14 +1204,6 @@
 <pubDate>Wed, 16 Dec 2026 18:45:00 +0000</pubDate>
 <description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/5/0-b23b8c33265bd945/article-640x360.48ee1f3e.jpg"><p>Letzter CB-Funk mit Fabian und Jan! – für dieses Jahr. Also ganz entspannt bleiben! Jan kommt direkt vom Nikolaus und kann davon berichten, wie es hinter den Kulissen so herging. Und warum der Hauptgewinn noch nicht steht! Danach gibt's noch einmal Themen satt: Die erste Wahl zum Spiel des Jahres in der Community.</p>]]></description>
 <enclosure url="https://pics.computerbase.de/1/2/6/5/5/0-b23b8c33265bd945/article-640x360.48ee1f3e.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Xbox: USK verlängert Anerkennung um weitere drei Jahre</title>
-<link>https://www.computerbase.de/news/gaming/xbox-usk-verlaengert-anerkennung-um-weitere-drei-jahre.100867/</link>
-<guid isPermaLink="false">e5317a3faf</guid>
-<pubDate>Wed, 16 Dec 2026 18:22:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/5/4-b48b3e56bfe32eca/article-640x360.5d7dca49.jpg"><p>Die USK hat das Jugendschutz­system der Xbox One sowie der Xbox Series X und S für weitere drei Jahre anerkannt. Über ein Kinderkonto können Eltern den Zugriff auf Spiele nach Altersfreigabe einschränken, Spielzeiten begrenzen, Ausgaben kontrollieren und festlegen, mit wem ihre Kinder online kommunizieren dürfen.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/5/4-b48b3e56bfe32eca/article-640x360.5d7dca49.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

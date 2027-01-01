@@ -4,7 +4,23 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<item>
+<title>Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0</title>
+<link>https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">300b103b0a</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description><![CDATA[Die asynchrone Runtime, die CoreCLR für Android, iOS und Mac Catalyst und eine Projektvorlage für MCP-Server sind neu in .NET 11.0.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/9/9/5/dotnet-sign-6f751b3d1088dffe.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?</title>
+<link>https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">aea67ee6ea</guid>
+<pubDate>Fri, 01 Jan 2027 07:08:00 +0000</pubDate>
+<description><![CDATA[Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/1/3/2/Dusty-f8a6a04663bcc4ac.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
 <item>
 <title>heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!</title>
 <link>https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
@@ -1188,22 +1204,6 @@
 <pubDate>Mon, 21 Dec 2026 09:47:00 +0000</pubDate>
 <description><![CDATA[Eine Studie der Uni Örebro systematisiert riskante Fahrfehler im Mischverkehr: von knappen Spurwechseln bis zur Provokation autonomer Fahrzeuge.]]></description>
 <enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/1/7/4/shutterstock_2599448947-7162b180eed1bb7a.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>YouTube-App für Apple TV: Fix für nerviges Watchlist-Problem</title>
-<link>https://www.heise.de/news/YouTube-App-fuer-Apple-TV-Fix-fuer-nerviges-Watchlist-Problem-11558663.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">f8eba8feb5</guid>
-<pubDate>Mon, 21 Dec 2026 09:24:00 +0000</pubDate>
-<description><![CDATA[YouTube gehört zu den beliebtesten Apps auf Apple-TV-Geräten. Google hat nun eine fehlende Funktion nachgereicht. Erledigt wurde das serverseitig.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/5/8/7/shutterstock_2266619553-beb186d216b754ad.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Max-Planck-Institut: Roboterbein reagiert in 0,1 bis 0,2 Millisekunden</title>
-<link>https://www.heise.de/news/Max-Planck-Institut-Roboterbein-reagiert-in-0-1-bis-0-2-Millisekunden-11567570.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">17c0076bf7</guid>
-<pubDate>Mon, 21 Dec 2026 08:43:00 +0000</pubDate>
-<description><![CDATA[Ein Roboterbein soll möglichst schnell und selbstständig auf äußere Einflüsse reagieren können. Das funktioniert durch elektromechanische Reflexe.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/0/6/9/Roboterbein-3083e86632f57be2.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

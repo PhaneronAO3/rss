@@ -4,7 +4,34 @@
 <title>gHacks</title>
 <link>https://www.ghacks.net/feed/</link>
 <description>gHacks (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<item>
+<title>Ladybird Browser Alpha Arrives on Windows With Direct3D Rendering and a Sandbox for Web Content</title>
+<link>https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/</link>
+<guid isPermaLink="false">cd41a3f6f8</guid>
+<pubDate>Fri, 01 Jan 2027 12:18:10 +0000</pubDate>
+<description><![CDATA[<p>The Ladybird browser is now available for Windows as an alpha, starting with version 2026.53.0. Andreas Kling announced the Windows build on December 30, and a second release&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/">Ladybird Browser Alpha Arrives on Windows With Direct3D Rendering and a Sandbox for Web Content</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2027/01/ladybird-browser-alpha-windows-download.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>Second Seat Turns One Windows 11 PC Into Two Gaming Seats Sharing One Graphics Card</title>
+<link>https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/</link>
+<guid isPermaLink="false">abbc6b4694</guid>
+<pubDate>Fri, 01 Jan 2027 11:41:11 +0000</pubDate>
+<description><![CDATA[<p>Second Seat is a free, open source tool that lets two people use one Windows 11 PC at the same time, each with their own monitor, keyboard, mouse,&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/">Second Seat Turns One Windows 11 PC Into Two Gaming Seats Sharing One Graphics Card</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2027/01/second-seat-windows-11-two-users-one-pc.webp" length="0" type="image/webp"/>
+</item>
+<item>
+<title>Thick as Thieves Goes Open Source, and the Full 27.5GB Game Content Is on GitHub</title>
+<link>https://www.ghacks.net/2027/01/01/thick-as-thieves-open-source-github/</link>
+<guid isPermaLink="false">2a8baae05c</guid>
+<pubDate>Fri, 01 Jan 2027 11:23:43 +0000</pubDate>
+<description><![CDATA[<p>Thick as Thieves, the stealth heist game from Warren Spector's studio OtherSide Entertainment, is now open source.</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2027/01/01/thick-as-thieves-open-source-github/">Thick as Thieves Goes Open Source, and the Full 27.5GB Game Content Is on GitHub</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2027/01/thick-as-thieves-open-source-github.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch</title>
 <link>https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/</link>

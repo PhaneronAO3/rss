@@ -4,7 +4,72 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Thu, 31 Dec 2026 20:56:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<item>
+<title>unkernel</title>
+<link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+<guid isPermaLink="false">0418d5678b</guid>
+<pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+<description><![CDATA[<p><strong><a href="https://github.com/pithings/unkernel">unkernel</a></strong></p>
+unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from <a href="https://github.com/pi0">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href="https://nitro.build/">Nitro</a>, <a href="https://h3.dev/">H3</a>, and <a href="https://github.com/unjs">UnJS</a>.</p>
+<p>I've previously experimented with <a href="">v86</a> for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.</p>
+<p>The project launched <a href="https://x.com/_pi0_/status/2122108016845566358">in November</a> but is already attracting a flurry of activity.</p>
+<p>It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.</p>
+<p><a href="https://github.com/NJannasch/unkernel-rs">unkernel-rs</a> offers a Rust and Python package for running Linux 7.x micro-VMs, using <a href="https://wasmtime.dev">Wasmtime</a> as the WebAssembly engine.</p>
+<p>Here's a <code>uv</code> one-liner to try that out:</p>
+<pre><code>uv run --with unkernel-rs python -c '
+import unkernel_rs
+print(unkernel_rs.Vm().shell("uname -a").stdout_text)'
+</code></pre>
+<p>I get this output:</p>
+<p><code>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux</code></p>
+<p>I came across unkernel while digging into <a href="https://github.com/southpolesteve/computerplease">computerplease</a> by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/javascript">javascript</a>, <a href="https://simonwillison.net/tags/linux">linux</a>, <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/sandboxing">sandboxing</a>, <a href="https://simonwillison.net/tags/rust">rust</a>, <a href="https://simonwillison.net/tags/cloudflare">cloudflare</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/uv">uv</a></p>]]></description>
+<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
+</item>
+<item>
+<title>Grok 5 and River-1-Base</title>
+<link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+<guid isPermaLink="false">ff58586938</guid>
+<pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
+<description><![CDATA[<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p>
+<p>SpaceX Super Intelligence (they embraced the <a href="https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/">"SI" embarrassment</a> by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service <a href="https://spacexsi.com/legal/terms-of-service/previous-2026-10-12">on October 12th</a>) just <a href="https://spacexsi.com/news/grok-5">announced Grok 5</a>.</p>
+<p>Their internal benchmarks rank it highly:</p>
+<blockquote>
+<p>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.</p>
+</blockquote>
+<p>Artificial Analysis <a href="https://artificialanalysis.ai/articles/grok-5">score it equal to Gemini 4 Neon</a>, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.</p>
+<p>The SpaceXSI announcement has more details than we usually get from a closed frontier lab:</p>
+<blockquote>
+<p>Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]</p>
+<p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]</p>
+</blockquote>
+<p>They even talked about their power usage during training:</p>
+<blockquote>
+<p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.</p>
+</blockquote>
+
+<p>I got access to the Grok-5 beta in Grok Build. Here's <a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F7ced94037555476a3e8cdf778839dced#assistant">a transcript for Generate an SVG of a pelican riding a bicycle</a>.</p>
+
+<p><img src="https://static.simonwillison.net/static/2026/grok-5-pelican.webp" alt="It's very good - legs either side of the pelicans, recognizable pelican, good background." /></p>
+
+
+<h4>And River-1-Base from a former-xAI co-founder</h4>
+<p>In related news, also releasing today is <a href="https://river.ai/river-1-base">River-1-Base</a> from newcomer River. River's CEO and co-founder is <a href="https://twitter.com/ibab">Igor Babuschkin</a>, who previously co-founded xAI.</p>
+<p>River-1-Base <a href="https://twitter.com/river_ai_inc/status/2138699333369495631">is a</a> "2.66T-parameter open-weight model (52.8B active, 1M context)":</p>
+<blockquote>
+<p>Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]</p>
+<p>the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)</p>
+</blockquote>
+<p>2.66T parameters works out as <a href="https://huggingface.co/riverai-org/River-1-Base">5.32 TB</a> on Hugging Face, where it's released under <a href="https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE">an open weight license</a> that requires that any downstream model clearly carry “River” in its name.</p>
+<p>I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.</p>
+<p>It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.</p>
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/training-data">training-data</a>, <a href="https://simonwillison.net/tags/grok">grok</a>, <a href="https://simonwillison.net/tags/llm-release">llm-release</a>, <a href="https://simonwillison.net/tags/xai">xai</a></p>]]></description>
+<enclosure url="https://static.simonwillison.net/static/2026/grok-5-pelican.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Jarvis</title>
 <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
@@ -970,57 +1035,6 @@ Presumably OpenAI's last flagship model of 2026? It looks like it's a really goo
     
     
         <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/graphql">graphql</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Unpatched critical vulnerabilities in orjson</title>
-<link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link>
-<guid isPermaLink="false">9fb88744b9</guid>
-<pubDate>Fri, 11 Dec 2026 08:30:19 +0000</pubDate>
-<description><![CDATA[<p><strong><a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">Unpatched critical vulnerabilities in orjson</a></strong></p>
-Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. </p>
-<p>If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new <a href="https://github.com/trailofbits/meteorjson">meteorjson</a> fork are two good options.</p>
-<p>You should also check that none of the software or libraries you use depend on <code>orjson</code>. <a href="https://gitranks.com/package/pypi/orjson">According to gitranks</a> it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more.
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/json">json</a>, <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/security">security</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</title>
-<link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</link>
-<guid isPermaLink="false">05caa567aa</guid>
-<pubDate>Thu, 10 Dec 2026 23:29:13 +0000</pubDate>
-<description><![CDATA[<p><strong><a href="https://www.youtube.com/watch?v=cHWTj4e5B2Q">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p>
-I added database migrations to <a href="https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-0">sqlite-utils in version 4</a> in July, then today I extended them to add CLI commands for creating new migrations in <a href="https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-3">version 4.3</a>. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a <code>migrations.py</code> file that can then be applied to other copies of the same database. Here's <a href="https://sqlite-utils.datasette.io/en/stable/migrations.html#migrations-record">the relevant documentation</a>.</p>
-<p><lite-youtube videoid="cHWTj4e5B2Q" js-api="js-api"
-  title="sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
-  playlabel="Play: sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
-> </lite-youtube>
-
-
-    <p>Tags: <a href="https://simonwillison.net/tags/schema-migrations">schema-migrations</a>, <a href="https://simonwillison.net/tags/sqlite">sqlite</a>, <a href="https://simonwillison.net/tags/sqlite-utils">sqlite-utils</a></p>]]></description>
-<enclosure url="https://img.youtube.com/vi/cHWTj4e5B2Q/maxresdefault.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>sqlite-utils 4.3</title>
-<link>https://simonwillison.net/2026/Dec/10/sqlite-utils/</link>
-<guid isPermaLink="false">1037a2bb6b</guid>
-<pubDate>Thu, 10 Dec 2026 23:17:18 +0000</pubDate>
-<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/sqlite-utils/releases/tag/4.3">sqlite-utils 4.3</a></p>
-        <p>As is increasingly the case this month, recording <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">an advent calendar video</a> about migrations in <code>sqlite-utils</code> inspired me to add a new feature: you can now create and update migration files <a href="https://sqlite-utils.datasette.io/en/latest/migrations.html#creating-migrations-from-the-cli">using the CLI</a>. Here's an example:</p>
-<pre><code>sqlite-utils create-table creatures.db \
-  creatures id integer name text --pk id -R
-sqlite-utils add-column creatures.db \
-  creatures weight float --record
-</code></pre>
-<p><code>-R</code> is short for <code>--record</code> - in both cases it means that instead of applying the specified change to the database that change should instead be written to a <code>migrations.py</code> file.</p>
-<p>Having constructed that file, you can apply those migrations to a database like this:</p>
-<pre><code>sqlite-utils migrate creatures.db
-</code></pre>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/sqlite-utils">sqlite-utils</a>, <a href="https://simonwillison.net/tags/schema-migrations">schema-migrations</a>, <a href="https://simonwillison.net/tags/sqlite">sqlite</a></p>]]></description>
 <enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
 </item>
 </channel>
