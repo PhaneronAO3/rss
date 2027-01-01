@@ -4,7 +4,23 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<item>
+<title>Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €</title>
+<link>https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag#id-16-15-xiaomi-mi-scooter-pro-2</link>
+<guid isPermaLink="false">aafbdf7db9</guid>
+<pubDate>Fri, 01 Jan 2027 19:00:00 +0000</pubDate>
+<description><![CDATA[Ein guter E-Scooter muss nicht teuer sein. Wir haben über 100 Modelle getestet und zeigen die drei besten günstigen E-Roller bis 300 Euro mit Straßenzulassung.]]></description>
+<enclosure url="https://ocdn.eu/pulscms-transforms/1/Eo1k9kpTURBXy81ZGIzN2U1ZTQ1ODY0OTFmODVmODA4ZDViZDYwYWFjNC5qcGeRlQLNBLDNAnbDw94AAaEwAg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Tesla zeigt Optimus 3: Bis Fußballbundesliga-Niveau ist's noch ein Stück</title>
+<link>https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">0f5e851ccc</guid>
+<pubDate>Fri, 01 Jan 2027 13:17:00 +0000</pubDate>
+<description><![CDATA[Tesla hat Videos veröffentlicht, in denen Modelle des humanoiden Roboters Optimus Gen 3 Fußball spielen. Die Bewegungen wirken recht geschmeidig.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/3/6/8/tesla-optimus-3-fussball-763626ef421d448a.jpeg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0</title>
 <link>https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
@@ -1188,22 +1204,6 @@
 <pubDate>Mon, 21 Dec 2026 10:05:00 +0000</pubDate>
 <description><![CDATA[Am Sonntag hat Linus Torvalds den Linux-Kernel 7.4 freigegeben. Änderungen seien umfangreich, aber lediglich „mehr vom Gleichen“.]]></description>
 <enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/1/0/4/2025-05-26-Tux-by_Larry_Ewing_GIMP-Aufmacher-5fbbc2d804a5fe98.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
-</item>
-<item>
-<title>Bundesumweltminister: Elektromobilität bleibt auf Wachstumskurs</title>
-<link>https://www.heise.de/news/Bundesumweltminister-Elektromobilitaet-bleibt-auf-Wachstumskurs-11567760.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">531e422506</guid>
-<pubDate>Mon, 21 Dec 2026 10:03:00 +0000</pubDate>
-<description><![CDATA[Die Nachfrage nach E-Autos war zuletzt hoch. Umweltminister Schneider blickt auch auf das kommende Jahr optimistisch.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/1/6/5/KIA_EV3-ff3650e3df162732.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Zu viel Vertrauen, zu wenig Respekt: Wie Menschen Robo-Autos ausnutzen</title>
-<link>https://www.heise.de/news/Zu-viel-Vertrauen-zu-wenig-Respekt-Wie-Menschen-Robo-Autos-ausnutzen-11567776.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">2292868292</guid>
-<pubDate>Mon, 21 Dec 2026 09:47:00 +0000</pubDate>
-<description><![CDATA[Eine Studie der Uni Örebro systematisiert riskante Fahrfehler im Mischverkehr: von knappen Spurwechseln bis zur Provokation autonomer Fahrzeuge.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/1/7/4/shutterstock_2599448947-7162b180eed1bb7a.jpg?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

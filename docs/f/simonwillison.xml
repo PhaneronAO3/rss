@@ -4,7 +4,7 @@
 <title>Simon Willison</title>
 <link>https://simonwillison.net/atom/everything/</link>
 <description>Simon Willison (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
 <item>
 <title>unkernel</title>
 <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
@@ -1019,23 +1019,6 @@ Presumably OpenAI's last flagship model of 2026? It looks like it's a really goo
 
     <p>Tags: <a href="https://simonwillison.net/tags/ai">ai</a>, <a href="https://simonwillison.net/tags/openai">openai</a>, <a href="https://simonwillison.net/tags/generative-ai">generative-ai</a>, <a href="https://simonwillison.net/tags/llms">llms</a>, <a href="https://simonwillison.net/tags/pelican-riding-a-bicycle">pelican-riding-a-bicycle</a>, <a href="https://simonwillison.net/tags/llm-release">llm-release</a>, <a href="https://simonwillison.net/tags/gpt">gpt</a></p>]]></description>
 <enclosure url="https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>datasette-graphql 3.2a0</title>
-<link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
-<guid isPermaLink="false">2b8f455b04</guid>
-<pubDate>Fri, 11 Dec 2026 21:16:05 +0000</pubDate>
-<description><![CDATA[<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette-graphql/releases/tag/3.2a0">datasette-graphql 3.2a0</a></p>
-        <blockquote>
-<ul>
-<li>Optional integration with <a href="https://agent.datasette.io/">Datasette Agent</a>. If you install <code>datasette-graphql</code> alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. <a href="https://github.com/simonw/datasette-graphql/pull/110">#110</a></li>
-</ul>
-</blockquote>
-<p>Demonstrated in <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">my latest advent video</a>.</p>
-    
-    
-        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/graphql">graphql</a></p>]]></description>
-<enclosure url="https://phaneronao3.github.io/rss/img/placeholder.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

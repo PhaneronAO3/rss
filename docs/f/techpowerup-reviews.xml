@@ -4,7 +4,15 @@
 <title>TechPowerUp Reviews</title>
 <link>https://www.techpowerup.com/rss/reviews</link>
 <description>TechPowerUp Reviews (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<item>
+<title>Corsair iCUE Link RX120 II RGB 120 mm Fan Review</title>
+<link>https://www.techpowerup.com/review/corsair-icue-link-r120-ii-rgb-fan/</link>
+<guid isPermaLink="false">98826c463b</guid>
+<pubDate>Fri, 01 Jan 2027 19:00:01 +0000</pubDate>
+<description><![CDATA[Corsair refines its successful iCUE Link RX RGB fans with the RX II series. This now includes a new impeller and stator vane design for similar performance at lower noise levels, a built-in thermal probe for precise fan curves, and of course iCUE Link support for easy multi-fan connection and linking.]]></description>
+<enclosure url="https://www.techpowerup.com/review/corsair-icue-link-r120-ii-rgb-fan/images/small.png" length="0" type="image/png"/>
+</item>
 <item>
 <title>Ocypus Sigma F12 ARGB 120 mm Fan Review</title>
 <link>https://www.techpowerup.com/review/ocypus-sigma-f12-120-mm-argb-fan/</link>
@@ -124,14 +132,6 @@
 <pubDate>Mon, 14 Dec 2026 16:36:02 +0000</pubDate>
 <description><![CDATA[The ARCTIC BioniX P12 ARGB 120 mm fan has a long and linear RPM response, zero-RPM mode, minimal sample variation, good performance without being noisy, addressable RGB lighting, and clean aesthetics. The design allows for multiple fans to be connected cleanly together, all for a budget-friendly price.]]></description>
 <enclosure url="https://www.techpowerup.com/review/arctic-bionix-p12-argb-120-mm-fan/images/small.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>G.SKILL Trident Z5 NeoX RGB 6000 CL36 32 GB Review - EXPO ULL</title>
-<link>https://www.techpowerup.com/review/g-skill-trident-z5-neox-rgb-6000-cl36-32-gb/</link>
-<guid isPermaLink="false">4fa9a547e8</guid>
-<pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
-<description><![CDATA[G.SKILL Trident Z5 NeoX RGB 6000 CL36 32 GB uses EXPO ULL tuning to turn a relatively plain CL36 kit into a sharp Ryzen match, with easy plug-and-play stability and a useful fallback EXPO profile. On AMD it can beat seemingly faster kits, while Intel systems still get a very solid DDR5-6000 option.]]></description>
-<enclosure url="https://www.techpowerup.com/review/g-skill-trident-z5-neox-rgb-6000-cl36-32-gb/images/small.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

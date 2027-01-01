@@ -4,7 +4,18 @@
 <title>Deskmodder.de</title>
 <link>https://www.deskmodder.de/blog/feed/</link>
 <description>Deskmodder.de (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<item>
+<title>Home Assistant OS 19.0: Neuer Linux-Kernel, Docker-Update und kleinere Systemabbilder</title>
+<link>https://www.deskmodder.de/blog/2027/01/01/home-assistant-os-19-0-neuer-linux-kernel-docker-update-und-kleinere-systemabbilder/</link>
+<guid isPermaLink="false">233556b51e</guid>
+<pubDate>Fri, 01 Jan 2027 14:04:49 +0000</pubDate>
+<description><![CDATA[<div style="float: center;"><img width="500" height="241" src="https://www.deskmodder.de/blog/wp-content/uploads/2026/01/home-assistant-logo-500x241.jpg" class="attachment-medium size-medium wp-post-image" alt="" style="margin-bottom:10px;" decoding="async" srcset="https://www.deskmodder.de/blog/wp-content/uploads/2026/01/home-assistant-logo-500x241.jpg 500w, https://www.deskmodder.de/blog/wp-content/uploads/2026/01/home-assistant-logo-810x390.jpg 810w, https://www.deskmodder.de/blog/wp-content/uploads/2026/01/home-assistant-logo-306x147.jpg 306w, https://www.deskmodder.de/blog/wp-content/uploads/2026/01/home-assistant-logo.jpg 1501w" sizes="(max-width: 500px) 100vw, 500px" /></div>
+<p>Während sich Home Assistant Core 2027.1 noch in der Betaphase befindet, steht mit Home Assistant OS 19.0 bereits ein größeres Update für das zugrunde liegende Betriebssystem bereit. Die Entwickler haben sowohl die technischen Grundlagen modernisiert als auch den Speicherbedarf reduziert.&#8230; </p>
+<p>Der Beitrag <a href="https://www.deskmodder.de/blog/2027/01/01/home-assistant-os-19-0-neuer-linux-kernel-docker-update-und-kleinere-systemabbilder/">Home Assistant OS 19.0: Neuer Linux-Kernel, Docker-Update und kleinere Systemabbilder</a> erschien zuerst auf <a href="https://www.deskmodder.de/blog">Deskmodder.de</a>. Tipp: Nutze <a href="https://www.google.com/preferences/source?q=deskmodder.de" target="_blank">Deskmodder als bevorzugte Quelle</a> in der Google-Suche.</p>
+<p><a href="https://www.amazon.de/gp/angebote?tag=deskmodderde-21" rel="noopener" target="_blank"><b>Amazon Blitzangebote:</b> Immer die aktuellen Angebote im Überblick. Bei einem Kauf über diesen Link unterstützt ihr uns ohne weitere Kosten.</a></p>]]></description>
+<enclosure url="https://www.deskmodder.de/blog/wp-content/uploads/2026/01/home-assistant-logo-500x241.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Home Assistant 2027.1: Fernwärme, Fixkosten und native Bambu Lab-Integration</title>
 <link>https://www.deskmodder.de/blog/2027/01/01/home-assistant-2027-1-fernwaerme-fixkosten-und-native-bambu-lab-integration/</link>

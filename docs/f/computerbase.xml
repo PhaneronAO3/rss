@@ -4,7 +4,15 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<item>
+<title>Nach Microslop: Wie Microsoft Windows 11 verbessert hat. Und wo es hakt</title>
+<link>https://www.computerbase.de/news/betriebssysteme/design-ki-kontenzwang-wo-microsoft-windows-11-verbessert-hat-und-wo-es-hakt.101057/</link>
+<guid isPermaLink="false">4884bdff36</guid>
+<pubDate>Fri, 01 Jan 2027 16:30:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/7/4-8d0c815986528db8/article-640x360.44cd67f5.jpg"><p>Anfang 2026 trendete der Begriff Microslop. Bei Windows 11 knarzte es an so vielen Stellen, dass sich die Reputation des Betriebssystems auf einem Tiefpunkt befand. Microsoft versprach eine Kurskorrektur und ein Jahr später lässt sich sagen: Bedienung und Tempo sind besser, problematisch bleiben KI-Aspekte und das Ökosystem.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/7/4-8d0c815986528db8/article-640x360.44cd67f5.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Linux-Jahresrückblick 2026: Gaming-Leistung, Steam Machine, Fortnite &amp; Anti-Cheat</title>
 <link>https://www.computerbase.de/artikel/betriebssysteme/linux-jahresrueckblick-2026.100925/</link>
@@ -1196,14 +1204,6 @@
 <pubDate>Wed, 16 Dec 2026 21:23:00 +0000</pubDate>
 <description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/2/1-68111d2db46ff0ce/article-640x360.0efb8a23.jpg"><p>Geht mehr RGB? Viel Luft zumindest ist nicht mehr bei MSIs Strike 700, die Licht eigentlich in fast alle Richtungen entlässt. Die Mini-Tastatur folgt ansonsten dem üblichen Bauschema ihrer Klasse. Nur mit mehr Licht.</p>]]></description>
 <enclosure url="https://pics.computerbase.de/1/2/6/5/2/1-68111d2db46ff0ce/article-640x360.0efb8a23.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>CB-Funk-Podcast #197: Wir haken das Jahr 2026 ab und sagen Tschüss</title>
-<link>https://www.computerbase.de/news/gaming/cb-funk-podcast-197-wir-haken-das-jahr-2026-ab-und-sagen-tschuess.100863/</link>
-<guid isPermaLink="false">dcc3faf14d</guid>
-<pubDate>Wed, 16 Dec 2026 18:45:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/5/0-b23b8c33265bd945/article-640x360.48ee1f3e.jpg"><p>Letzter CB-Funk mit Fabian und Jan! – für dieses Jahr. Also ganz entspannt bleiben! Jan kommt direkt vom Nikolaus und kann davon berichten, wie es hinter den Kulissen so herging. Und warum der Hauptgewinn noch nicht steht! Danach gibt's noch einmal Themen satt: Die erste Wahl zum Spiel des Jahres in der Community.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/5/0-b23b8c33265bd945/article-640x360.48ee1f3e.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,16 @@
 <title>gHacks</title>
 <link>https://www.ghacks.net/feed/</link>
 <description>gHacks (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<item>
+<title>Android Developer Verification Goes Global in January 2027: What Changes for App Installs</title>
+<link>https://www.ghacks.net/2027/01/01/android-developer-verification-global-2027/</link>
+<guid isPermaLink="false">9f31845637</guid>
+<pubDate>Fri, 01 Jan 2027 14:50:59 +0000</pubDate>
+<description><![CDATA[<p>Android developer verification goes global in January 2027. Google's worldwide rollout starts with seven app distributors, and Google says the protections will expand to all countries and all&#8230;</p>
+<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2027/01/01/android-developer-verification-global-2027/">Android Developer Verification Goes Global in January 2027: What Changes for App Installs</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
+<enclosure url="https://www.ghacks.net/wp-content/uploads/2027/01/android-developer-verification-global-2027-scaled.webp" length="0" type="image/webp"/>
+</item>
 <item>
 <title>Ladybird Browser Alpha Arrives on Windows With Direct3D Rendering and a Sandbox for Web Content</title>
 <link>https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/</link>
@@ -607,42 +616,6 @@
 <description><![CDATA[<p>Microsoft has fixed the Bluetooth hands-free calling bug that the December 2026 security update introduced on Windows 11. The fix comes with KB5143899, an update released on December&#8230;</p>
 <p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/13/windows-11-kb5143899-fixes-bluetooth-calling-but-task-manager-still-shows-the-wrong-cpu-speed/">Windows 11 KB5143899 Fixes Bluetooth Calling, but Task Manager Still Shows the Wrong CPU Speed</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
 <enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-13T233809.631.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Nvidia Reflex 2 Is Finally Out: Frame Warp Cuts Latency by up to 74% in The Finals</title>
-<link>https://www.ghacks.net/2026/12/11/nvidia-reflex-2-with-frame-warp-is-out-in-the-finals-and-cuts-pc-latency-by-up-to-74/</link>
-<guid isPermaLink="false">cd42dd5062</guid>
-<pubDate>Fri, 11 Dec 2026 16:33:56 +0000</pubDate>
-<description><![CDATA[<p>Nvidia has released Reflex 2 with Frame Warp, nearly two years after announcing it at CES 2025. The first game to support it is Embark Studios' free-to-play shooter&#8230;</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/11/nvidia-reflex-2-with-frame-warp-is-out-in-the-finals-and-cuts-pc-latency-by-up-to-74/">Nvidia Reflex 2 Is Finally Out: Frame Warp Cuts Latency by up to 74% in The Finals</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T232715.602.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Linux Is Going to Space: Linux Foundation Backs a Common OS for Satellites and Spacecraft</title>
-<link>https://www.ghacks.net/2026/12/11/linux-foundation-launches-space-grade-linux-foundation-to-build-a-common-linux-for-spacecraft/</link>
-<guid isPermaLink="false">6bfe1e62e6</guid>
-<pubDate>Fri, 11 Dec 2026 16:33:34 +0000</pubDate>
-<description><![CDATA[<p>The Linux Foundation has launched the Space Grade Linux Foundation, a new home for Space Grade Linux.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/11/linux-foundation-launches-space-grade-linux-foundation-to-build-a-common-linux-for-spacecraft/">Linux Is Going to Space: Linux Foundation Backs a Common OS for Satellites and Spacecraft</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T233245.095.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>Cloudflare Will Switch Off 1.1.1.1 DNS in Belgium on January 2: What to Use Instead</title>
-<link>https://www.ghacks.net/2026/12/11/cloudflare-will-shut-off-1-1-1-1-dns-in-belgium-on-january-2-after-a-piracy-blocking-order/</link>
-<guid isPermaLink="false">7802b272de</guid>
-<pubDate>Fri, 11 Dec 2026 16:32:19 +0000</pubDate>
-<description><![CDATA[<p>Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium on January 2, 2027. The company says the move is the result of a court order that&#8230;</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/11/cloudflare-will-shut-off-1-1-1-1-dns-in-belgium-on-january-2-after-a-piracy-blocking-order/">Cloudflare Will Switch Off 1.1.1.1 DNS in Belgium on January 2: What to Use Instead</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/1-cloudflare-will-shut-off-1-1-1-1-dns-in-belgium-on-option1.webp" length="0" type="image/webp"/>
-</item>
-<item>
-<title>BioShock Is Back: 2K Announces a 2028 Remake, New Game Memento Mori and a Free Legacy Update</title>
-<link>https://www.ghacks.net/2026/12/11/bioshock-returns-with-a-2028-remake-new-game-memento-mori-and-a-free-legacy-collection-update/</link>
-<guid isPermaLink="false">efd1eaac3a</guid>
-<pubDate>Fri, 11 Dec 2026 16:29:12 +0000</pubDate>
-<description><![CDATA[<p>BioShock is back.</p>
-<p>Thank you for being a Ghacks reader. The post <a href="https://www.ghacks.net/2026/12/11/bioshock-returns-with-a-2028-remake-new-game-memento-mori-and-a-free-legacy-collection-update/">BioShock Is Back: 2K Announces a 2028 Remake, New Game Memento Mori and a Free Legacy Update</a> appeared first on <a href="https://www.ghacks.net">gHacks</a>.</p>]]></description>
-<enclosure url="https://www.ghacks.net/wp-content/uploads/2026/12/gHacks-articles-2026-12-11T232637.712.webp" length="0" type="image/webp"/>
 </item>
 </channel>
 </rss>

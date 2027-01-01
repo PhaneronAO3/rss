@@ -4,7 +4,7 @@
 <title>NASA Image of the Day</title>
 <link>https://www.nasa.gov/feeds/iotd-feed/</link>
 <description>NASA Image of the Day (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
 <item>
 <title>Artemis III SLS Short Stack Rolls Out</title>
 <link>https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/</link>
@@ -100,14 +100,6 @@
 <pubDate>Mon, 14 Dec 2026 19:09:00 +0000</pubDate>
 <description><![CDATA[Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026.]]></description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Close Black Hole Pair Confirmed by Chandra</title>
-<link>https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/</link>
-<guid isPermaLink="false">52a1d728d9</guid>
-<pubDate>Fri, 11 Dec 2026 15:18:00 +0000</pubDate>
-<description><![CDATA[Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.]]></description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

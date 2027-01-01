@@ -4,7 +4,23 @@
 <title>Hardwareluxx</title>
 <link>https://www.hardwareluxx.de/hwl.feed</link>
 <description>Hardwareluxx (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<item>
+<title>RDNA 5 mit bis zu 192 Compute Units: AMD testet offenbar erste Alpha-Trion-GPUs</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71442-rdna-5-mit-bis-zu-192-compute-units-amd-testet-offenbar-erste-alpha-trion-gpus.html</link>
+<guid isPermaLink="false">39640947f4</guid>
+<pubDate>Fri, 01 Jan 2027 14:22:46 +0000</pubDate>
+<description><![CDATA[In den vergangenen Tagen sind weitere Informationen zur kommenden RDNA-5-Architektur von AMD aufgetaucht.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2024/May/fine_script_4p/amd_rdna_5_geruchten_001_680px.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>SLI-Comeback für Blackwell: Zwei GeForce RTX 5090 stellen neuen 3DMark-Rekord auf</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71441-sli-comeback-fuer-blackwell-zwei-geforce-rtx-5090-stellen-neuen-3dmark-rekord-auf.html</link>
+<guid isPermaLink="false">ffc48b03f4</guid>
+<pubDate>Fri, 01 Jan 2027 13:22:49 +0000</pubDate>
+<description><![CDATA[Mit der Einführung der GeForce-RTX-40-Serie verabschiedete sich NVIDIA endgültig von der Möglichkeit, zwei GeForce-Grafikkarten über eine NVLink-Brücke miteinander zu verbinden.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2027/Jan/cute_connection_z3/havhz3qxmaen23y_680px.jpeg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Schwebe-Optik für Sparfüchse: ESGAMING stellt das Micro-ATX-Gehäuse FLOAT M240 vor</title>
 <link>https://www.hardwareluxx.de/index.php/news/hardware/gehaeuse/71440-schwebe-optik-fuer-sparfuechse-esgaming-stellt-das-micro-atx-gehaeuse-float-m240-vor.html</link>
@@ -1004,94 +1020,6 @@
 <pubDate>Fri, 11 Dec 2026 22:53:06 +0000</pubDate>
 <description><![CDATA[Keine vier Wochen nach der Vorstellung von GPT-6.2 Astra hat OpenAI am Abend mit Version 6.3 nachgelegt und ermöglicht damit erstmals die direkte Verarbeitung von Audio und Video bei seinen Spitzenmodellen.]]></description>
 <enclosure url="https://www.hardwareluxx.de/tmpl/android-chrome-192x192.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>hrdwreblog x Hardwareluxx #9: Hyper-Threading zwischen Fehler und Comeback, Speicherkrise und NVIDIA Reflex 2</title>
-<link>https://www.hardwareluxx.de/index.php/news/allgemein/hardwareluxx/71253-hrdwreblog-x-hardwareluxx-9-hyper-threading-zwischen-fehler-und-comeback-speicherkrise-und.html</link>
-<guid isPermaLink="false">4acbf1a8e6</guid>
-<pubDate>Fri, 11 Dec 2026 18:45:38 +0000</pubDate>
-<description><![CDATA[Auch in der neunten Folge von hrdwreblog x Hardwareluxx beschäftigen sich Mark und Andreas mit den wichtigsten Hardware-News der vergangenen Tage.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/freed_domain_b3/whatsapp_image_2026_12_11_at_18_52_24_680px.jpeg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Integrierte Chipkühlung: TRUMPF fertigt Mikrostrukturen mittels Ultrakurzpulslasern</title>
-<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71280-integrierte-chipkuehlung-trumpf-fertigt-mikrostrukturen-mittels-ultrakurzpulslasern.html</link>
-<guid isPermaLink="false">166c03fd4e</guid>
-<pubDate>Fri, 11 Dec 2026 18:06:57 +0000</pubDate>
-<description><![CDATA[Mit der zunehmenden Leistungsaufnahme von KI-Beschleunigern und dem Einsatz komplexer Packaging-Technologien steigen auch die Anforderungen an die Kühlung der Chips.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/fond_robotics_cx/trumpf_semicon_chip_cooling_01_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>11 Tage nach dem Start: Arkheron gibt Ende des Spiels und des Studios bekannt</title>
-<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71270-11-tage-nach-dem-start-arkheron-gibt-ende-des-spiels-und-des-studios-bekannt.html</link>
-<guid isPermaLink="false">fbfcecd895</guid>
-<pubDate>Fri, 11 Dec 2026 16:02:16 +0000</pubDate>
-<description><![CDATA[Mit den Bonfire Studios hatte Rob Pardo sein eigenes Entwicklerstudio gegründet.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2025/Sep/funny_stack_qp/bonfire_studio_arkheron_001_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Deutsche Bahn: ICE testet ab 2027 Satelliteninternet mit Starlink</title>
-<link>https://www.hardwareluxx.de/index.php/news/software/browser-und-internet/71275-deutsche-bahn-ice-testet-ab-2027-satelliteninternet-mit-starlink.html</link>
-<guid isPermaLink="false">242cc5b1f0</guid>
-<pubDate>Fri, 11 Dec 2026 15:44:37 +0000</pubDate>
-<description><![CDATA[Die Deutsche Bahn will Anfang 2027 erstmals einen ICE mit Satelliteninternet im Fahrgastbetrieb einsetzen.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/faster_frontend_d4/db312288_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>The Game Awards 2026: Das sind die Gewinner</title>
-<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71279-the-game-awards-2026-das-sind-die-gewinner.html</link>
-<guid isPermaLink="false">1a44691505</guid>
-<pubDate>Fri, 11 Dec 2026 15:35:24 +0000</pubDate>
-<description><![CDATA[Die Game Awards 2026 wurden heute Nacht vergeben.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/lean_heap_8v/the_game_awards_2026_016_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Statt Netzsperren: Cloudflare schaltet öffentlichen DNS am 2. Januar in Belgien ab</title>
-<link>https://www.hardwareluxx.de/index.php/news/software/browser-und-internet/71276-statt-netzsperren-cloudflare-schaltet-1-1-1-1-am-2-januar-in-belgien-ab.html</link>
-<guid isPermaLink="false">b35b5756ba</guid>
-<pubDate>Fri, 11 Dec 2026 15:24:08 +0000</pubDate>
-<description><![CDATA[Wer in Belgien den öffentlichen DNS-Resolver von Cloudflare nutzt, muss sich bis Neujahr nach einer Alternative umsehen.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/regal_space_j8/cloudflare_dns_belgien_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Lian Li Vector U100R im Test: Schwebend, leuchtend, gläsern – und wandelbar</title>
-<link>https://www.hardwareluxx.de/index.php/artikel/hardware/gehaeuse/71240-lian-li-vector-u100r-im-test-schwebend-leuchtend-glaesern-und-wandelbar.html</link>
-<guid isPermaLink="false">9dcee29d79</guid>
-<pubDate>Fri, 11 Dec 2026 15:12:47 +0000</pubDate>
-<description><![CDATA[Das Lian Li Vector U100R ist auf den ersten Blick ein weiteres Showgehäuse mit Glas auf drei Seiten und mit umfangreichem Beleuchtungssystem.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/luxury_media_1t/lian_li_vector_u100r_01_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>USB-C bis 80 Gbit/s und 10 GbE: Maxsun teasert das iCraft Z990 Vertex an</title>
-<link>https://www.hardwareluxx.de/index.php/news/hardware/mainboards/71278-usb-c-bis-80-gbit-s-und-10-gbe-maxsun-teasert-das-icraft-z990-vertex-an.html</link>
-<guid isPermaLink="false">be129f8ab7</guid>
-<pubDate>Fri, 11 Dec 2026 14:28:01 +0000</pubDate>
-<description><![CDATA[Nachdem in den vergangenen Tagen bereits MSI, ASUS und Gigabyte erste Z990-Mainboards angeteasert hatten, legt nun auch Maxsun auf dem offiziellen X-Account nach.]]></description>
-<enclosure url="https://www.hardwareluxx.de/tmpl/android-chrome-192x192.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Neue Infos und Überraschungen: Diese Spiele wurden bei den Game Awards 2026 vorgestellt</title>
-<link>https://www.hardwareluxx.de/index.php/news/software/spiele/71277-neue-infos-und-ueberraschungen-diese-spiele-wurden-bei-den-game-awards-2026-vorgestellt.html</link>
-<guid isPermaLink="false">541226c31b</guid>
-<pubDate>Fri, 11 Dec 2026 13:46:44 +0000</pubDate>
-<description><![CDATA[Die Game Awards 2026 sind zu Ende.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/kindly_chip_4h/the_game_awards_2026_008_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Headset im Lesertest: Das sind die Tester des Endorfy Viro Wireless!</title>
-<link>https://www.hardwareluxx.de/index.php/news/hardware/multimedia/71271-headset-im-lesertest-das-sind-die-tester-des-endorfy-viro-wireless.html</link>
-<guid isPermaLink="false">b21d9c79a3</guid>
-<pubDate>Fri, 11 Dec 2026 13:37:40 +0000</pubDate>
-<description><![CDATA[Im Oktober riefen wir unsere Leser und Community-Mitglieder auf, sich für unseren neusten Lesertest in Zusammenarbeit mit ENDORFY zu bewerben.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Sep/brave_analyst_m7/ey1a009_endorfy_viro_wireless_01a_webp_l_680px.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>Lambda 51°: Volkswagen plant eine Chipfamilie für softwaredefinierte Fahrzeuge</title>
-<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71273-lambda-51-volkswagen-plant-eine-chipfamilie-fuer-softwaredefinierte-fahrzeuge.html</link>
-<guid isPermaLink="false">b8ddebdbf8</guid>
-<pubDate>Fri, 11 Dec 2026 13:07:32 +0000</pubDate>
-<description><![CDATA[Volkswagen will gemeinsam mit internationalen Technologiepartnern eine Familie von Fahrzeugchips entwickeln, deren Aufbau auf die Anforderungen der Konzernsoftware abgestimmt ist.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/sleek_component_fp/vwlambda51_000_680px.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

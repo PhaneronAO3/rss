@@ -4,7 +4,15 @@
 <title>Universe Today</title>
 <link>https://www.universetoday.com/rss.xml</link>
 <description>Universe Today (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:47:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<item>
+<title>Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It</title>
+<link>https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it</link>
+<guid isPermaLink="false">da32599cae</guid>
+<pubDate>Fri, 01 Jan 2027 15:49:15 +0000</pubDate>
+<description><![CDATA[<p><img src="https://www.universetoday.com/article_images/Wow_signal_1_20261231_142414.jpg" alt="The famous printout of the &quot;Wow!&quot; signal, which can never be disproven. Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory" width="1280" height="720" /></p><p>It’s become a recurring theme in recent years: scientists find something that might indicate that there’s life on another planet. The media goes crazy, other scientists start arguing about the claims in public, then the press cycle moves on, the excitement fades away, and most people are unclear about whether we actually discovered anything in the first place. A new paper from Jacob Haqq-Misra of the Blue Marble Space Institute of Science, posted in preprint form on arXiv, explains why these debates seem to keep stalling out, and offers an alternative path to potentially finally resolving at least some of them. But unfortunately, after cataloging 11 different claims of extraterrestrial life over the past 100+ years, not a single one of them can be said to be “proven.”</p>]]></description>
+<enclosure url="https://www.universetoday.com/article_images/Wow_signal_1_20261231_142414.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Voyager 1 Sends Science Data Again After 33-Day Blackout</title>
 <link>https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout</link>
@@ -536,22 +544,6 @@ Licence type Attribution (CC BY 4.0)" width="1280" height="720" /></p><p>One day
 <pubDate>Sat, 12 Dec 2026 02:05:59 +0000</pubDate>
 <description><![CDATA[<p><img src="https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg" alt="An image captured by a camera aboard China's Tianwen-2 spacecraft shows the probe's sampling device withdrawing from an asteroid called Kamoʻoalewa with material harvested from the surface. (Credit: CNSA)" width="1280" height="720" /></p><p>China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.</p>]]></description>
 <enclosure url="https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>The Roman's Detailed View of a Changing Galaxy</title>
-<link>https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy</link>
-<guid isPermaLink="false">14c4e5c1eb</guid>
-<pubDate>Fri, 11 Dec 2026 17:09:18 +0000</pubDate>
-<description><![CDATA[<p><img src="https://www.universetoday.com/article_images/Roman_Fornax_A_20261211_165940.jpg" alt="Other telescopes would need months of observations to capture an image like this. But the Roman needed only nine hours to capture this detailed image of Fornax A (NGC 1316) and its close neighbout the smaller NGC 1317. Fornax is shaped by its ongoing merger with the larger Fornax Cluster, which began around 3 billion years ago. Image Credit: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)" width="1280" height="720" /></p><p>NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fornax A galaxy, proves the point.</p>]]></description>
-<enclosure url="https://www.universetoday.com/article_images/Roman_Fornax_A_20261211_165940.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet</title>
-<link>https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet</link>
-<guid isPermaLink="false">42b399c766</guid>
-<pubDate>Fri, 11 Dec 2026 14:29:30 +0000</pubDate>
-<description><![CDATA[<p><img src="https://www.universetoday.com/article_images/1-PIA26821_Clipper_ETHEMIS_20261210_214349.jpg" alt="During its recent flyby of Earth, the Europa Clipper captured captured dozens of infrared images of Earth with its infrared E-THEMIS instrument which were then compiled into these images. The image on the left shows Earth's heat radiation captured in two wavelengths. South America is clearly visible. The image on the right is a longer wavelength, where blue is cool and red is warm. Image Credit: NASA/JPL-Caltech/ASU" width="1280" height="720" /></p><p>The Europa Clipper has completed its gravity-assist maneuvers and is now on its way to the Jovian system to study the icy ocean moon Europa. It captured images of Earth during its last flyby a few days ago. It was an opportunity for the spacecraft to test its instruments.</p>]]></description>
-<enclosure url="https://www.universetoday.com/article_images/1-PIA26821_Clipper_ETHEMIS_20261210_214349.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
