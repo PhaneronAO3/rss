@@ -4,7 +4,15 @@
 <title>heise online News</title>
 <link>https://www.heise.de/rss/heise.rdf</link>
 <description>heise online News (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:28:43 +0000</lastBuildDate>
+<item>
+<title>Ein Jahr Digital Independence Day – live vom 40C3 | c’t uplink</title>
+<link>https://www.heise.de/news/Ein-Jahr-Digital-Independence-Day-live-vom-40C3-c-t-uplink-11574185.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
+<guid isPermaLink="false">15dd6eb72f</guid>
+<pubDate>Sat, 02 Jan 2027 05:30:00 +0000</pubDate>
+<description><![CDATA[Seit einem Jahr helfen Freiwillige beim Umstieg auf unabhängige Software und Dienste. Im c’t uplink live vom 40C3 berichten sie von ihren Erfahrungen.]]></description>
+<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/3/8/1/uplink_40C3-thumb-8478d1e7a7205fd6.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
+</item>
 <item>
 <title>Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €</title>
 <link>https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag#id-16-15-xiaomi-mi-scooter-pro-2</link>
@@ -1196,14 +1204,6 @@
 <pubDate>Mon, 21 Dec 2026 10:11:00 +0000</pubDate>
 <description><![CDATA[Snaps verwalten, Updates zurücknehmen, Neustarts planen: Der neue Ubuntu Core Manager bündelt wichtige Admin-Aufgaben in einer grafischen Konsole.]]></description>
 <enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/1/7/9/ubuntucoremanager_ausschnitt-a92d95b2036462be.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
-</item>
-<item>
-<title>Linux-Kernel 7.4 erschienen</title>
-<link>https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag</link>
-<guid isPermaLink="false">5107dc7db5</guid>
-<pubDate>Mon, 21 Dec 2026 10:05:00 +0000</pubDate>
-<description><![CDATA[Am Sonntag hat Linus Torvalds den Linux-Kernel 7.4 freigegeben. Änderungen seien umfangreich, aber lediglich „mehr vom Gleichen“.]]></description>
-<enclosure url="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/1/0/4/2025-05-26-Tux-by_Larry_Ewing_GIMP-Aufmacher-5fbbc2d804a5fe98.png?func=bound&amp;height=1200&amp;org_if_sml=1&amp;q=85&amp;width=1200" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

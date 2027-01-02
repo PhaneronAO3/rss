@@ -4,7 +4,31 @@
 <title>Hardwareluxx</title>
 <link>https://www.hardwareluxx.de/hwl.feed</link>
 <description>Hardwareluxx (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:28:43 +0000</lastBuildDate>
+<item>
+<title>67 Codezeilen weniger: Linux 7.5 beschleunigt Speicherfreigabe auf AMD-Prozessoren</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71446-67-codezeilen-weniger-linux-7-5-beschleunigt-speicherfreigabe-auf-amd-prozessoren.html</link>
+<guid isPermaLink="false">58daff5d5b</guid>
+<pubDate>Sat, 02 Jan 2027 10:57:20 +0000</pubDate>
+<description><![CDATA[Mit dem kommenden Linux-Kernel 7.5 können Nutzer von AMD-Prozessoren auf Basis der Zen-1- bis Zen-4-Architektur von einer effizienteren Speicherverwaltung profitieren.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2022/Apr/neat_theorem_um/amd-ryzen7-5800x3d-artikel-01_680px.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>4-nm-Strukturen ohne EUV: Chinesische Forscher setzen auf diffuse Elektronen</title>
+<link>https://www.hardwareluxx.de/index.php/news/allgemein/wirtschaft/71443-4-nm-strukturen-ohne-euv-chinesische-forscher-setzen-auf-diffuse-elektronen.html</link>
+<guid isPermaLink="false">47223bb611</guid>
+<pubDate>Sat, 02 Jan 2027 09:31:51 +0000</pubDate>
+<description><![CDATA[Wissenschaftler der Universität Peking und der Southeast University in Nanjing haben ein Lithografieverfahren vorgestellt, das die hohe Auflösung der Elektronenstrahllithografie mit dem hohen Durchsatz einer flächigen Belichtung kombinieren soll.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2027/Jan/proven_lab_iz/darstellung_diffuse_electron_projection_lithography_680px.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Sockel AM4 im elften Jahr: AMD plant längeren Support und mehr Einstiegsprodukte</title>
+<link>https://www.hardwareluxx.de/index.php/news/hardware/prozessoren/71444-sockel-am4-im-elften-jahr-amd-plant-laengeren-support-und-mehr-einstiegsprodukte.html</link>
+<guid isPermaLink="false">ef13c65c40</guid>
+<pubDate>Sat, 02 Jan 2027 08:03:55 +0000</pubDate>
+<description><![CDATA[Der Sockel AM4 ist inzwischen in seinem elften Jahr angekommen und ein Ende ist offenbar weiterhin nicht in Sicht.]]></description>
+<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2022/Apr/neat_theorem_um/amd-ryzen7-5800x3d-artikel-01_680px.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>RDNA 5 mit bis zu 192 Compute Units: AMD testet offenbar erste Alpha-Trion-GPUs</title>
 <link>https://www.hardwareluxx.de/index.php/news/hardware/grafikkarten/71442-rdna-5-mit-bis-zu-192-compute-units-amd-testet-offenbar-erste-alpha-trion-gpus.html</link>
@@ -1004,22 +1028,6 @@
 <pubDate>Sat, 12 Dec 2026 13:50:19 +0000</pubDate>
 <description><![CDATA[Bereits im September riefen wir unsere Leser und Community-Mitglieder auf, sich für unseren neusten Lesertest in Zusammenarbeit mit Lian Li zu bewerben.]]></description>
 <enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/May/eager_bot_9x/lian_li_hydroshift_ii_oled_curved__360p28_00_680px.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>IEEE P802.3dj verabschiedet: Ethernet macht den Sprung von 800 Gbit/s auf 1,6 Tbit/s</title>
-<link>https://www.hardwareluxx.de/index.php/news/hardware/netzwerk/71282-ieee-p802-3dj-verabschiedet-ethernet-macht-den-sprung-von-800-gbit-s-auf-1-6-tbit-s.html</link>
-<guid isPermaLink="false">f90709faa1</guid>
-<pubDate>Sat, 12 Dec 2026 08:50:21 +0000</pubDate>
-<description><![CDATA[Laut einem Bericht von The Register hat die IEEE-Standards-Association den Standard P802.3dj verabschiedet und Ethernet damit offiziell bis auf 1,6 Tbit/s gebracht.]]></description>
-<enclosure url="https://www.hardwareluxx.de/images/cdn02/uploads/2026/Dec/deft_circuit_ov/ieee_p802_3dj_1_6_tbit_ethernet_680px.png" length="0" type="image/png"/>
-</item>
-<item>
-<title>GPT-6.3 Astra: OpenAI bringt Audio- und Videoverständnis in sein Spitzenmodell</title>
-<link>https://www.hardwareluxx.de/index.php/news/software/anwendungsprogramme/71281-gpt-6-3-astra-openai-bringt-audio-und-videoverstaendnis-in-sein-spitzenmodell.html</link>
-<guid isPermaLink="false">084521e88f</guid>
-<pubDate>Fri, 11 Dec 2026 22:53:06 +0000</pubDate>
-<description><![CDATA[Keine vier Wochen nach der Vorstellung von GPT-6.2 Astra hat OpenAI am Abend mit Version 6.3 nachgelegt und ermöglicht damit erstmals die direkte Verarbeitung von Audio und Video bei seinen Spitzenmodellen.]]></description>
-<enclosure url="https://www.hardwareluxx.de/tmpl/android-chrome-192x192.png" length="0" type="image/png"/>
 </item>
 </channel>
 </rss>

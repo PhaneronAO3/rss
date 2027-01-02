@@ -4,7 +4,23 @@
 <title>ComputerBase</title>
 <link>https://www.computerbase.de/rss/news.xml</link>
 <description>ComputerBase (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:28:43 +0000</lastBuildDate>
+<item>
+<title>NZXT H7 RGB+ im Test: Drei Glaselemente für ein RGB-Halleluja</title>
+<link>https://www.computerbase.de/artikel/gehaeuse/nzxt-h7-rgb-test.100783/</link>
+<guid isPermaLink="false">2cf952bfdc</guid>
+<pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/4/4/9-b68339b9e8ca0267/article-640x360.2f1fd404.jpg"><p>Mit dem H7 RGB+ setzt NZXT auf eine besonders auffällige Präsentation der verbauten Hardware. Gebogenes Glas, Reverse-Lüfter und eine umfangreiche RGB-Beleuchtung sollen nicht nur optisch überzeugen. Ob das Gehäuse aber auch sonst überzeugen kann klärt der Test.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/4/4/9-b68339b9e8ca0267/article-640x360.2f1fd404.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>Im Test vor 15 Jahren: Star Wars The Old Republic wollte WoW vom Thron stoßen</title>
+<link>https://www.computerbase.de/news/gaming/im-test-vor-15-jahren-star-wars-the-old-republic-wollte-wow-vom-thron-stossen.101055/</link>
+<guid isPermaLink="false">86e466d28c</guid>
+<pubDate>Sat, 02 Jan 2027 07:00:00 +0000</pubDate>
+<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/7/7/2-1cac09da820bf7eb/article-640x360.fa7d66d6.jpg"><p>Star Wars: The Old Republic galt im Dezember 2011 als einer der aussichtsreichsten Konkurrenten für World of Warcraft. Im Test vor 15 Jahren überzeugte das MMORPG mit seinen Geschichten und der Vertonung, die dem Spiel sogar einen Guinness-Weltrekord einbrachte.</p>]]></description>
+<enclosure url="https://pics.computerbase.de/1/2/6/7/7/2-1cac09da820bf7eb/article-640x360.fa7d66d6.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Nach Microslop: Wie Microsoft Windows 11 verbessert hat. Und wo es hakt</title>
 <link>https://www.computerbase.de/news/betriebssysteme/design-ki-kontenzwang-wo-microsoft-windows-11-verbessert-hat-und-wo-es-hakt.101057/</link>
@@ -1188,22 +1204,6 @@
 <pubDate>Thu, 17 Dec 2026 05:30:00 +0000</pubDate>
 <description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/5/5-ca2a2db4a8a07d50/article-640x360.9f0f7ef6.jpg"><p>Kioxia bringt eine neue SSD-Serie für OEM-PCs heraus. Die EG8 folgt auf die EG7 und bietet unter anderem durch den Wechsel auf PCIe 5.0 noch etwas mehr Leistung. Erneut spricht der Hersteller von „Kosteneffizienz“ und setzt auf QLC-Speicher. Bei der Leistung pro Watt soll der Vorgänger um bis zu 40 Prozent geschlagen werden.</p>]]></description>
 <enclosure url="https://pics.computerbase.de/1/2/6/5/5/5-ca2a2db4a8a07d50/article-640x360.9f0f7ef6.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Duschen mit Nvidia: Zwei GeForce RTX 4090 sorgen für warmes Wasser</title>
-<link>https://www.computerbase.de/news/grafikkarten/duschen-mit-nvidia-zwei-geforce-rtx-4090-sorgen-fuer-warmes-wasser.100871/</link>
-<guid isPermaLink="false">98a26dd2ab</guid>
-<pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/5/8-8f2f98c1fb20e0ed/article-640x360.c41917c4.jpg"><p>Superheat hatte zur CES 2026 einen Warmwasserbereiter mit integriertem Bitcoin-Miner vorgestellt. Ein Jahr später will das US-Unternehmen seinen Kunden mit dem Superheat I2C nun einen KI-Server für den heimischen Hauswirtschaftsraum schmackhaft machen.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/5/8-8f2f98c1fb20e0ed/article-640x360.c41917c4.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Maximum RGB: MSIs Strike 700 Tastatur leuchtet stark durch HE-Taster</title>
-<link>https://www.computerbase.de/news/tastaturen/maximum-rgb-msis-strike-700-tastatur-leuchtet-stark-durch-he-taster.100836/</link>
-<guid isPermaLink="false">bd14c88fc3</guid>
-<pubDate>Wed, 16 Dec 2026 21:23:00 +0000</pubDate>
-<description><![CDATA[<img src="https://pics.computerbase.de/1/2/6/5/2/1-68111d2db46ff0ce/article-640x360.0efb8a23.jpg"><p>Geht mehr RGB? Viel Luft zumindest ist nicht mehr bei MSIs Strike 700, die Licht eigentlich in fast alle Richtungen entlässt. Die Mini-Tastatur folgt ansonsten dem üblichen Bauschema ihrer Klasse. Nur mit mehr Licht.</p>]]></description>
-<enclosure url="https://pics.computerbase.de/1/2/6/5/2/1-68111d2db46ff0ce/article-640x360.0efb8a23.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

@@ -4,7 +4,15 @@
 <title>Universe Today</title>
 <link>https://www.universetoday.com/rss.xml</link>
 <description>Universe Today (gefiltert)</description>
-<lastBuildDate>Fri, 01 Jan 2027 21:20:37 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:28:43 +0000</lastBuildDate>
+<item>
+<title>5 Survival Strategies for Life on Mars</title>
+<link>https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars</link>
+<guid isPermaLink="false">b6d8f8b8d7</guid>
+<pubDate>Fri, 01 Jan 2027 21:37:00 +0000</pubDate>
+<description><![CDATA[<p><img src="https://www.universetoday.com/article_images/261230-hypolith_20261230_014526.jpg" alt="An overturned piece of translucent quartzite rock from Chile's extremely arid Atacama Desert reveals a green patch of cyanobacteria living on the underside, where they are protected from ultraviolet radiation and obtain water from the atmosphere. (Credit: Dirk Schulze-Makuch via PNAS Nexus)" width="1280" height="720" /></p><p>Astrobiologists have laid out five adaptation strategies that life forms could use to survive under the harsh conditions on Mars — and have even described a hypothetical microbe capable of combining several of those strategies.</p>]]></description>
+<enclosure url="https://www.universetoday.com/article_images/261230-hypolith_20261230_014526.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It</title>
 <link>https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it</link>
@@ -536,14 +544,6 @@ Licence type Attribution (CC BY 4.0)" width="1280" height="720" /></p><p>One day
 <pubDate>Sat, 12 Dec 2026 22:33:34 +0000</pubDate>
 <description><![CDATA[<p><img src="https://www.universetoday.com/article_images/STScI-01FMN264HYQDPA4QV6T8T17G98_20250910_182442_20261212_221748.jpg" alt="This artist's illustration shows an AGN emitting jets and radiation as it accretes gas. Credit: NASA/ESA/CSA/Joseph Olmsted (STScI)" width="1280" height="720" /></p><p>Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.</p>]]></description>
 <enclosure url="https://www.universetoday.com/article_images/STScI-01FMN264HYQDPA4QV6T8T17G98_20250910_182442_20261212_221748.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?</title>
-<link>https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next</link>
-<guid isPermaLink="false">138de733a9</guid>
-<pubDate>Sat, 12 Dec 2026 02:05:59 +0000</pubDate>
-<description><![CDATA[<p><img src="https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg" alt="An image captured by a camera aboard China's Tianwen-2 spacecraft shows the probe's sampling device withdrawing from an asteroid called Kamoʻoalewa with material harvested from the surface. (Credit: CNSA)" width="1280" height="720" /></p><p>China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.</p>]]></description>
-<enclosure url="https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
